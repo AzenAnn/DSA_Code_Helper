@@ -122,13 +122,34 @@ export async function publishStudentBankZip(
     await engine.admin.exportStudentBank(tmpExportDir);
     await createZipFromDirectory(tmpExportDir, zipPath);
 
+    let exportedProblemCount = Object.keys(manifest.problems).length;
+    let exportedChapterCount = manifest.chapters.length;
+    try {
+      const exportedManifestRaw = await fs.promises.readFile(
+        path.join(tmpExportDir, 'manifest.json'),
+        'utf8'
+      );
+      const exportedManifest = JSON.parse(exportedManifestRaw) as {
+        problems?: Record<string, unknown>;
+        chapters?: unknown[];
+      };
+      if (exportedManifest.problems) {
+        exportedProblemCount = Object.keys(exportedManifest.problems).length;
+      }
+      if (Array.isArray(exportedManifest.chapters)) {
+        exportedChapterCount = exportedManifest.chapters.length;
+      }
+    } catch {
+      // fallback to full manifest count
+    }
+
     const stat = await fs.promises.stat(zipPath);
     const release: CampusBankRelease = {
       version: manifest.bank_version,
       changelog: manifest.changelog,
       publishedAt: new Date().toISOString(),
-      problemCount: Object.keys(manifest.problems).length,
-      chapterCount: manifest.chapters.length,
+      problemCount: exportedProblemCount,
+      chapterCount: exportedChapterCount,
       zipSizeBytes: stat.size,
     };
 

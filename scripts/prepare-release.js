@@ -23,34 +23,41 @@ const ELECTRON_DIR = path.join(REPO_ROOT, 'packages', 'desktop-electron');
 const JUNK_NAMES = new Set(['.ds_store', 'thumbs.db']);
 const JUNK_EXTS = new Set(['.exe', '.o', '.obj', '.pyc']);
 
-function shouldSkipEntry(name, isDir, stripEditorial) {
+function shouldSkipEntry(name, isDir, isUser, relPrefix) {
   const lower = name.toLowerCase();
   if (JUNK_NAMES.has(lower)) return true;
   if (isDir) {
     if (lower === '__pycache__') return true;
-    if (stripEditorial && lower === 'editorial') return true;
+    if (isUser && lower === 'editorial') return true;
+    if (isUser && relPrefix === 'chapters' && lower.startsWith('99_')) return true;
     return false;
   }
   if (lower === 'a.out') return true;
+  if (isUser && relPrefix === 'exams' && lower.endsWith('.json')) return true;
   const ext = path.extname(lower);
   if (JUNK_EXTS.has(ext)) return true;
   return false;
 }
 
-function copyFilteredDir(srcDir, destDir, stripEditorial, stats) {
+function copyFilteredDir(srcDir, destDir, isUser, stats, relPrefix = '') {
   fs.mkdirSync(destDir, { recursive: true });
   const entries = fs.readdirSync(srcDir, { withFileTypes: true });
   for (const entry of entries) {
-    if (shouldSkipEntry(entry.name, entry.isDirectory(), stripEditorial)) {
+    if (shouldSkipEntry(entry.name, entry.isDirectory(), isUser, relPrefix)) {
       if (entry.isDirectory() && entry.name.toLowerCase() === 'editorial') {
         stats.strippedEditorialDirs++;
+      } else if (entry.isDirectory() && relPrefix === 'chapters' && entry.name.toLowerCase().startsWith('99_')) {
+        stats.strippedPrivateChapters++;
+      } else if (entry.isFile() && relPrefix === 'exams' && entry.name.toLowerCase().endsWith('.json')) {
+        stats.strippedExamBlueprints++;
       }
       continue;
     }
     const srcPath = path.join(srcDir, entry.name);
     const destPath = path.join(destDir, entry.name);
+    const nextRel = relPrefix ? `${relPrefix}/${entry.name}` : entry.name;
     if (entry.isDirectory()) {
-      copyFilteredDir(srcPath, destPath, stripEditorial, stats);
+      copyFilteredDir(srcPath, destPath, isUser, stats, nextRel);
     } else if (entry.isFile()) {
       fs.copyFileSync(srcPath, destPath);
       stats.copiedFiles++;
@@ -58,26 +65,67 @@ function copyFilteredDir(srcDir, destDir, stripEditorial, stats) {
   }
 }
 
-function assertNoEditorialPresent(rootDir) {
-  const found = [];
-  function walk(dir) {
+function sanitizeUserManifest(stagedDir) {
+  const manifestPath = path.join(stagedDir, 'manifest.json');
+  if (!fs.existsSync(manifestPath)) return;
+  try {
+    const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    if (Array.isArray(manifest.chapters)) {
+      manifest.chapters = manifest.chapters.filter((ch) => !String(ch).startsWith('99_'));
+    }
+    if (manifest.problems && typeof manifest.problems === 'object') {
+      const filtered = {};
+      for (const [pid, entry] of Object.entries(manifest.problems)) {
+        if (!pid.startsWith('99_')) {
+          filtered[pid] = entry;
+        }
+      }
+      manifest.problems = filtered;
+    }
+    fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
+  } catch {
+    // ignore malformed manifest
+  }
+}
+
+function assertStudentBankSanitized(rootDir) {
+  const foundEditorial = [];
+  const foundPrivate = [];
+  function walk(dir, relPrefix = '') {
     const entries = fs.readdirSync(dir, { withFileTypes: true });
     for (const entry of entries) {
+      const full = path.join(dir, entry.name);
+      const nextRel = relPrefix ? `${relPrefix}/${entry.name}` : entry.name;
       if (entry.isDirectory()) {
-        const full = path.join(dir, entry.name);
         if (entry.name.toLowerCase() === 'editorial') {
-          found.push(full);
+          foundEditorial.push(full);
+        } else if (relPrefix === 'chapters' && entry.name.toLowerCase().startsWith('99_')) {
+          foundPrivate.push(full);
         } else {
-          walk(full);
+          walk(full, nextRel);
         }
+      } else if (entry.isFile() && relPrefix === 'exams' && entry.name.toLowerCase().endsWith('.json')) {
+        foundPrivate.push(full);
       }
     }
   }
   walk(rootDir);
-  if (found.length > 0) {
+  if (foundEditorial.length > 0) {
     throw new Error(
-      `SECURITY ABORT: editorial/ folders detected in student staged bank:\n${found.join('\n')}`
+      `SECURITY ABORT: editorial/ folders detected in student staged bank:\n${foundEditorial.join('\n')}`
     );
+  }
+  if (foundPrivate.length > 0) {
+    throw new Error(
+      `SECURITY ABORT: private exam pool / blueprint files detected in student staged bank:\n${foundPrivate.join('\n')}`
+    );
+  }
+  const manifestPath = path.join(rootDir, 'manifest.json');
+  if (fs.existsSync(manifestPath)) {
+    const txt = fs.readFileSync(manifestPath, 'utf8');
+    if (txt.includes('99_exam_pool')) {
+      throw new Error('SECURITY ABORT: 99_exam_pool reference leaked into student manifest.json');
+    }
   }
 }
 
@@ -110,17 +158,23 @@ function main() {
   removePathSync(archivePath);
   removePathSync(metaPath);
 
-  const stats = { copiedFiles: 0, strippedEditorialDirs: 0 };
+  const stats = {
+    copiedFiles: 0,
+    strippedEditorialDirs: 0,
+    strippedPrivateChapters: 0,
+    strippedExamBlueprints: 0,
+  };
   copyFilteredDir(BANK_SRC, stagedDir, isUser, stats);
 
   if (isUser) {
-    assertNoEditorialPresent(stagedDir);
+    sanitizeUserManifest(stagedDir);
+    assertStudentBankSanitized(stagedDir);
     console.log(
-      `[prepare-release] USER staged bank filtered: ${stats.copiedFiles} files; strictly stripped ${stats.strippedEditorialDirs} editorial/ directories.`
+      `[prepare-release] USER staged bank filtered: ${stats.copiedFiles} files; strictly stripped ${stats.strippedEditorialDirs} editorial/ dirs, ${stats.strippedPrivateChapters} private exam-pool chapters, ${stats.strippedExamBlueprints} exam blueprint JSONs.`
     );
-    console.log('[prepare-release] Verified: ZERO editorial/ folders in DSA-User.exe resources.');
+    console.log('[prepare-release] Verified: ZERO editorial/, 99_exam_pool/, or exams/*.json in DSA-User.exe resources.');
   } else {
-    console.log(`[prepare-release] ADMIN staged bank filtered: ${stats.copiedFiles} files (full bank with editorials).`);
+    console.log(`[prepare-release] ADMIN staged bank filtered: ${stats.copiedFiles} files (full bank with editorials & exam pool).`);
     console.log('');
     console.log('========================================================================');
     console.log('⚠️ PRIVATE ADMIN BUILD -> release-admin/ (严禁上传至公开 GitHub Release!)');

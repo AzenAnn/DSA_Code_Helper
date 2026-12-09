@@ -45,16 +45,25 @@ async function isDirectory(p: string): Promise<boolean> {
 async function copyDirExcluding(
   srcDir: string,
   destDir: string,
-  excludedNames: Set<string>
+  excludedNames: Set<string>,
+  relPrefix = ''
 ): Promise<void> {
   await fs.promises.mkdir(destDir, { recursive: true });
   const entries = await fs.promises.readdir(srcDir, { withFileTypes: true });
   for (const entry of entries) {
     if (excludedNames.has(entry.name)) continue;
+    const relPath = relPrefix ? `${relPrefix}/${entry.name}` : entry.name;
+    // Strictly exclude private exam pool chapters (chapters/99_*) and private exam blueprints (exams/*.json)
+    if (entry.isDirectory() && relPrefix === 'chapters' && entry.name.startsWith('99_')) {
+      continue;
+    }
+    if (entry.isFile() && relPrefix === 'exams' && entry.name.toLowerCase().endsWith('.json')) {
+      continue;
+    }
     const srcPath = path.join(srcDir, entry.name);
     const destPath = path.join(destDir, entry.name);
     if (entry.isDirectory()) {
-      await copyDirExcluding(srcPath, destPath, excludedNames);
+      await copyDirExcluding(srcPath, destPath, excludedNames, relPath);
     } else if (entry.isFile()) {
       await fs.promises.copyFile(srcPath, destPath);
     }
@@ -667,7 +676,28 @@ if __name__ == "__main__":
       throw new Error('导出目录不能与源 bank 目录相同');
     }
     await fs.promises.rm(resolvedOut, { recursive: true, force: true }).catch(() => undefined);
-    await copyDirExcluding(this.bankDir, resolvedOut, new Set(['editorial', '.git']));
+    await copyDirExcluding(this.bankDir, resolvedOut, new Set(['editorial', '.git', '99_exam_pool']));
+
+    // Recompute manifest.json inside the exported student bank so private 99_* exam pools never leak into manifest
+    let prevVersion: string | undefined;
+    let prevChangelog: string | undefined;
+    try {
+      const raw = await fs.promises.readFile(path.join(this.bankDir, 'manifest.json'), 'utf8');
+      const parsed = JSON.parse(raw) as Partial<BankManifest>;
+      if (typeof parsed.bank_version === 'string') prevVersion = parsed.bank_version;
+      if (typeof parsed.changelog === 'string') prevChangelog = parsed.changelog;
+    } catch {
+      // ignore
+    }
+    const cleanManifest = await computeManifest(resolvedOut, {
+      version: prevVersion,
+      changelog: prevChangelog,
+    });
+    await fs.promises.writeFile(
+      path.join(resolvedOut, 'manifest.json'),
+      JSON.stringify(cleanManifest, null, 2) + '\n',
+      'utf8'
+    );
     return resolvedOut;
   }
 

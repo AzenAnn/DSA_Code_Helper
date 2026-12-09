@@ -18,6 +18,11 @@ release-user/
 release-admin/
 packages/desktop-electron/staged-bank*/
 
+# Private teacher materials & unseen exam candidate bank (STRICTLY LOCAL ONLY - NEVER push to public GitHub!)
+admin-materials/
+bank/chapters/99_exam_pool/
+bank/exams/*.json
+
 # Compiled binaries & temp files (keep bank/**/tests/**/*.out!)
 *.exe
 *.o
@@ -27,6 +32,3 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
-packages/desktop-electron/bundle/
-packages/desktop-electron/staged-bank*.tar.gz
-packages/desktop-electron/staged-bank*-meta.json

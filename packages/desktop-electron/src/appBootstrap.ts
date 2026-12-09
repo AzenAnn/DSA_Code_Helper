@@ -9,6 +9,8 @@ interface BundledBankMeta {
   bank_version?: string;
   mode?: string;
   problem_count?: number;
+  file_count?: number;
+  built_at?: string;
 }
 
 async function isDir(targetPath: string): Promise<boolean> {
@@ -214,11 +216,20 @@ export async function bootstrapEngine(
     const localManifest = await readJsonSafe<{ bank_version?: string }>(
       path.join(bankDir, 'manifest.json')
     );
+    const localBundledMeta = await readJsonSafe<BundledBankMeta>(
+      path.join(bankDir, '.bundled-meta.json')
+    );
     const hasLocalBank = await isFile(path.join(bankDir, 'syllabus.json'));
 
     const bundledVer = bundledMeta?.bank_version || '3.0.0';
     const localVer = localManifest?.bank_version || '0.0.0';
-    const needsExtract = !hasLocalBank || compareSemver(bundledVer, localVer) > 0;
+    const verCmp = compareSemver(bundledVer, localVer);
+    const bundledNewerSameVer =
+      verCmp === 0 &&
+      Boolean(bundledMeta?.built_at) &&
+      bundledMeta?.built_at !== localBundledMeta?.built_at &&
+      (bundledMeta?.file_count ?? 0) > (localBundledMeta?.file_count ?? 0);
+    const needsExtract = !hasLocalBank || verCmp > 0 || bundledNewerSameVer;
 
     if (needsExtract) {
       const countHint = bundledMeta?.problem_count ? `（${bundledMeta.problem_count} 题）` : '';
@@ -228,6 +239,15 @@ export async function bootstrapEngine(
       } else if (await isDir(bundledLooseDir)) {
         onStatus?.(`首次初始化内置题库 v${bundledVer}${countHint}...`);
         await copyDirRecursive(bundledLooseDir, bankDir);
+      }
+      if (bundledMeta) {
+        await fs.promises
+          .writeFile(
+            path.join(bankDir, '.bundled-meta.json'),
+            JSON.stringify(bundledMeta, null, 2) + '\n',
+            'utf8'
+          )
+          .catch(() => undefined);
       }
     }
   }
