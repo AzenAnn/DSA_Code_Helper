@@ -1,0 +1,7 @@
+[
+  { "id": "01", "score": 15, "label": "经典约瑟夫环（n=7, m=3）", "visibility": "full" },
+  { "id": "02", "score": 20, "label": "单人边界（n=1, m=10）", "visibility": "hint" },
+  { "id": "03", "score": 20, "label": "顺序出列边界（n=20, m=1）", "visibility": "hint" },
+  { "id": "04", "score": 20, "label": "m 远大于 n 多圈绕行（n=13, m=100）", "visibility": "hint" },
+  { "id": "05", "score": 25, "label": "最大规模性能测试（n=2000, m=1999）", "visibility": "status_only" }
+]

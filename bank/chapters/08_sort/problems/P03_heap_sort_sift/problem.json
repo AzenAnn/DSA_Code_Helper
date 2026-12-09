@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "08_sort/P03_heap_sort_sift",
+  "code": "P0803",
+  "title": "大根堆建堆与堆排序",
+  "difficulty": "medium",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K08-02"
+  ],
+  "source": "《数据结构机试手册》8.3.3 筛选与建堆 / 8.3.4 堆排序（课件例题）",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 2048
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

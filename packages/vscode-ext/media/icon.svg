@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Edges from root to second level -->
+  <line x1="10.2" y1="6.8" x2="7.5" y2="10.5" />
+  <line x1="13.8" y1="6.8" x2="16.5" y2="10.5" />
+  <!-- Edges from second level to leaf nodes -->
+  <line x1="5.2" y1="14.7" x2="4.1" y2="17.8" />
+  <line x1="6.8" y1="14.7" x2="7.9" y2="17.8" />
+  <line x1="17.2" y1="14.7" x2="16.1" y2="17.8" />
+  <line x1="18.8" y1="14.7" x2="19.9" y2="17.8" />
+  <!-- Root node -->
+  <circle cx="12" cy="5" r="2.5" />
+  <!-- Second level nodes -->
+  <circle cx="6" cy="12.5" r="2.3" />
+  <circle cx="18" cy="12.5" r="2.3" />
+  <!-- Leaf nodes -->
+  <circle cx="3.5" cy="19.5" r="1.8" />
+  <circle cx="8.5" cy="19.5" r="1.8" />
+  <circle cx="15.5" cy="19.5" r="1.8" />
+  <circle cx="20.5" cy="19.5" r="1.8" />
+</svg>

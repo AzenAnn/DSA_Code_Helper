@@ -1,0 +1,7 @@
+[
+  { "id": "01", "score": 15, "label": "基础交错合并测试", "visibility": "full" },
+  { "id": "02", "score": 20, "label": "双空表边界（EMPTY）", "visibility": "hint" },
+  { "id": "03", "score": 20, "label": "单侧空表边界", "visibility": "hint" },
+  { "id": "04", "score": 20, "label": "负数、大量重复与完全不相交区间", "visibility": "hint" },
+  { "id": "05", "score": 25, "label": "大规模双指针性能测试（n=100000, m=100000）", "visibility": "status_only" }
+]

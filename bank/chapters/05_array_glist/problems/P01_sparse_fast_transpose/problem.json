@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "05_array_glist/P01_sparse_fast_transpose",
+  "code": "P0501",
+  "title": "稀疏矩阵三元组快速转置",
+  "difficulty": "medium",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K05-01"
+  ],
+  "source": "数据结构机试手册 5.3.2",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 8192
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

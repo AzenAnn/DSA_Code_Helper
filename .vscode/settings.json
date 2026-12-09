@@ -1,0 +1,14 @@
+{
+  "files.encoding": "utf8",
+  "files.autoGuessEncoding": false,
+  "files.eol": "\n",
+  "files.exclude": {
+    "**/.ds-judge/build_cache": true,
+    "**/dist": true
+  },
+  "search.exclude": {
+    "**/.ds-judge/build_cache": true,
+    "**/dist": true,
+    "**/node_modules": true
+  }
+}

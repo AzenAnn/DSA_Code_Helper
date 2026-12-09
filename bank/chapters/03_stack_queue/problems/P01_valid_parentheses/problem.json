@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "03_stack_queue/P01_valid_parentheses",
+  "code": "P0301",
+  "title": "括号序列合法性检验",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K03-01"
+  ],
+  "source": "数据结构机试手册 3.3.1",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "c",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "c": {
+      "template": "templates/solution.c",
+      "driver": null,
+      "target_filename": "solution.c"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

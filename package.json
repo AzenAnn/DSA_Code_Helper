@@ -1,0 +1,25 @@
+{
+  "name": "dsa-code-helper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Data Structures & Algorithms Local Training, Judging, and Problem Bank Platform",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @dsa/core && npm run build -w @dsa/cli && npm run build -w @dsa/vscode-ext",
+    "build:core": "npm run build -w @dsa/core",
+    "build:cli": "npm run build -w @dsa/cli",
+    "build:ext": "npm run build -w @dsa/vscode-ext",
+    "bundle:ext": "npm run bundle -w @dsa/vscode-ext",
+    "test:regression": "node scripts/regression-test.js",
+    "judge": "node packages/cli/dist/ds-judge.js",
+    "admin": "node packages/cli/dist/ds-admin.js",
+    "sync": "node packages/cli/dist/ds-judge.js sync --apply",
+    "verify": "node packages/cli/dist/ds-admin.js verify"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

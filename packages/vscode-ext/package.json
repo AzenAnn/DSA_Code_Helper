@@ -1,0 +1,184 @@
+{
+  "name": "@dsa/vscode-ext",
+  "displayName": "DSA 期末上机备考助手",
+  "description": "面向高校数据结构课程期末上机考试的本地评测、题库同步与薄弱考点备考助手",
+  "version": "1.0.0",
+  "publisher": "dsa-helper",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Education",
+    "Testing"
+  ],
+  "activationEvents": [
+    "workspaceContains:bank/syllabus.json",
+    "onView:dsaChaptersView",
+    "onCommand:dsaHelper.judgeCurrent",
+    "onCommand:dsaHelper.startExam"
+  ],
+  "main": "./dist/extension.js",
+  "scripts": {
+    "build": "tsc",
+    "bundle": "esbuild src/extension.ts --bundle --outfile=dist/extension.js --external:vscode --format=cjs --platform=node --target=node20 --sourcemap",
+    "package:vsix": "npm run bundle && npx @vscode/vsce package --no-dependencies"
+  },
+  "dependencies": {
+    "@dsa/core": "*"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "esbuild": "^0.24.2"
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "dsa-helper-sidebar",
+          "title": "数据结构上机",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "dsa-helper-sidebar": [
+        {
+          "id": "dsaChaptersView",
+          "name": "章节与题库"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "dsaHelper.refresh",
+        "title": "刷新题库视图",
+        "category": "DSA",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "dsaHelper.syncBank",
+        "title": "一键更新最新题库",
+        "category": "DSA",
+        "icon": "$(cloud-download)"
+      },
+      {
+        "command": "dsaHelper.judgeCurrent",
+        "title": "评测当前题目 (全部测试点)",
+        "category": "DSA",
+        "icon": "$(play)"
+      },
+      {
+        "command": "dsaHelper.judgeSamples",
+        "title": "运行公开样例",
+        "category": "DSA",
+        "icon": "$(debug-start)"
+      },
+      {
+        "command": "dsaHelper.openProblem",
+        "title": "打开题目与题面",
+        "category": "DSA"
+      },
+      {
+        "command": "dsaHelper.openChapterNotes",
+        "title": "打开本章考点笔记",
+        "category": "DSA"
+      },
+      {
+        "command": "dsaHelper.resetTemplate",
+        "title": "重置本题代码模板",
+        "category": "DSA",
+        "icon": "$(discard)"
+      },
+      {
+        "command": "dsaHelper.openDashboard",
+        "title": "打开期末备考看板 (薄弱考点)",
+        "category": "DSA",
+        "icon": "$(graph)"
+      },
+      {
+        "command": "dsaHelper.switchLanguage",
+        "title": "切换默认作答语言 (C++/C/Python)",
+        "category": "DSA"
+      },
+      {
+        "command": "dsaHelper.startExam",
+        "title": "模拟考试模式 (限时独立训练)",
+        "category": "DSA",
+        "icon": "$(watch)"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "dsaHelper.syncBank",
+          "when": "view == dsaChaptersView",
+          "group": "navigation@1"
+        },
+        {
+          "command": "dsaHelper.openDashboard",
+          "when": "view == dsaChaptersView",
+          "group": "navigation@2"
+        },
+        {
+          "command": "dsaHelper.startExam",
+          "when": "view == dsaChaptersView",
+          "group": "navigation@3"
+        },
+        {
+          "command": "dsaHelper.refresh",
+          "when": "view == dsaChaptersView",
+          "group": "navigation@4"
+        }
+      ],
+      "editor/title": [
+        {
+          "command": "dsaHelper.judgeSamples",
+          "when": "resourceExtname =~ /\\.(cpp|c|py)$/",
+          "group": "navigation@1"
+        },
+        {
+          "command": "dsaHelper.judgeCurrent",
+          "when": "resourceExtname =~ /\\.(cpp|c|py)$/",
+          "group": "navigation@2"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "dsaHelper.resetTemplate",
+          "when": "viewItem == dsaProblem",
+          "group": "inline@1"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "DSA 期末上机备考助手",
+      "properties": {
+        "dsaHelper.defaultLanguage": {
+          "type": "string",
+          "enum": [
+            "cpp",
+            "c",
+            "py"
+          ],
+          "enumDescriptions": [
+            "C++ (g++)",
+            "C (gcc)",
+            "Python 3"
+          ],
+          "default": "cpp",
+          "description": "默认作答编程语言 (C++/C/Python)"
+        },
+        "dsaHelper.autoSaveBeforeJudge": {
+          "type": "boolean",
+          "default": true,
+          "description": "运行样例或提交评测前自动保存当前文件"
+        },
+        "dsaHelper.showCodeLens": {
+          "type": "boolean",
+          "default": true,
+          "description": "在题目代码文件顶部显示快捷操作 CodeLens"
+        }
+      }
+    }
+  }
+}

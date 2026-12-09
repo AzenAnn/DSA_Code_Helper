@@ -1,0 +1,193 @@
+{
+  "bank_version": "2.0.0",
+  "generated_at": "2026-12-09T07:50:02.416Z",
+  "changelog": "完整对齐《数据结构机试手册》10大章节29道核心题，新增Windows MLE内存监测、断点调试、esbuild打包及Exam限时考模式预留",
+  "chapters": [
+    "00_basics",
+    "01_stl_simulation",
+    "02_linear_list",
+    "03_stack_queue",
+    "04_string",
+    "05_array_glist",
+    "06_tree_binary_tree",
+    "07_graph",
+    "08_sort",
+    "09_search"
+  ],
+  "problems": {
+    "00_basics/P01_gcd_algorithms": {
+      "hash": "5e2fac37bd82e5719e7a234ee4d4d46e454a0d80a695920bacb4a130ac3984b8",
+      "template_hash": "eac86f5a5f63e5ec8c64707be423c02a68506362b874638cd2e4e249a61c10d8",
+      "tests_hash": "8e724a1fc9cb3a997b508fab604cf79e801eef31ef54b7861db79445525a2c97",
+      "updated_at": "2026-12-09T07:16:35.000Z"
+    },
+    "00_basics/P02_line_sum_format": {
+      "hash": "5fb4c24253a671d1b48a846848e0df55a55e374104a87678c02c3ef23b3cd22e",
+      "template_hash": "5cddd002596ffdbc2ccde2701a4058408e00973032df50d72d2e8846777fdc25",
+      "tests_hash": "370776794f963449c88af6e21e264820a475064408a0a8b02799ba86677023be",
+      "updated_at": "2026-12-09T07:16:37.000Z"
+    },
+    "01_stl_simulation/P01_multi_key_sort": {
+      "hash": "d373e467f2edaff44769d81850ecac161b0b1499f641cd1f795135012b14a369",
+      "template_hash": "6164924580f521471ff76f799d36e75e6a26e0a9df3457d91220e3b0bb2464e4",
+      "tests_hash": "9ef3bcbdcc581ebd843297bc2ad3098f6bc6d6d22dc3a3736317f1d26ec95b7a",
+      "updated_at": "2026-12-09T07:16:39.000Z"
+    },
+    "01_stl_simulation/P02_word_freq_stats": {
+      "hash": "a6deb0121474e88e465e79760eb0c4d8f72e069771204881362bc9a40241ef01",
+      "template_hash": "85ead273de9e521ec3767a75dc2e7f240a0e6e337946d53e53e50eb1248cd743",
+      "tests_hash": "e6e879308a51cfd133db9e2dec6703b801c53221e436d8bf43a206d611a748fb",
+      "updated_at": "2026-12-09T07:16:41.000Z"
+    },
+    "01_stl_simulation/P03_lru_cache": {
+      "hash": "34e23f7bb90d2055cc441ccb604f18ebdd7a6f6601fabd7a7ff90f76f13c7bb4",
+      "template_hash": "abc5459837318d9bc35d74f6d71389aac77a9b0d5352c5bf5495319b7c7e654c",
+      "tests_hash": "87af875d769ff18165dfc8c29b2b7e3e0a4cc66e44bd9740c205017acee46f7d",
+      "updated_at": "2026-12-09T07:16:44.000Z"
+    },
+    "02_linear_list/P01_reverse_linked_list": {
+      "hash": "2ef13f0212e849ae804a28e5e85ca355b8affb623d00a73b8cfe6c2852ecee8c",
+      "template_hash": "6c4b4645d78b9665d955c9462125efd9c89a9f6c407d05d4b4456dd303230b7f",
+      "tests_hash": "88e0a7de6721ffd2c2291bbd0627d1eb7f04f2aab9dd18af25410c649f3a454e",
+      "updated_at": "2026-12-09T07:16:45.000Z"
+    },
+    "02_linear_list/P02_merge_sorted_arrays": {
+      "hash": "b4c4024b8b6ba4d4aeaa5aa4f7b1af3a05a0e5f6a2d19043f3fdbdb96bf86daa",
+      "template_hash": "89e4587b7ac041e99ccda4d772c36d8f6b763e7dcf678ed2fccabc1bb70e8b86",
+      "tests_hash": "7e88affaa8dead9307cacbabb8eba2eaf4c136a56fd0e93e1d989e2eda11e83e",
+      "updated_at": "2026-12-09T07:16:47.000Z"
+    },
+    "02_linear_list/P03_merge_sorted_lists": {
+      "hash": "b6de5a82e1f234bd68f29aad3d903359b7b04799b01ed1ed456afa6264f6b971",
+      "template_hash": "e77f65fa02734dfa13c8a6eafadaca6626734a3fa236d63c9dae2cc7ca20ce4d",
+      "tests_hash": "5195febe69a3f345167402a74895862469fbbc7de5056ba46800b5987995248d",
+      "updated_at": "2026-12-09T07:16:48.000Z"
+    },
+    "02_linear_list/P04_josephus_circle": {
+      "hash": "749d3326cf30f1bf3d8074c8a8b89b78dcba396908d35a11714a9086c3914efd",
+      "template_hash": "ed1598d1076240bb7aee08fef0fe40a6525b74b831be7bd7badf65cc1b53b661",
+      "tests_hash": "ad98abc4830ede1868d79566e375d05b7ca936617a2bd2e6b4b161aac0402006",
+      "updated_at": "2026-12-09T07:16:49.000Z"
+    },
+    "03_stack_queue/P01_valid_parentheses": {
+      "hash": "a3157fcf93e0cfd53e7cb08209c542a7618376d63d6f22c6fa290ad3e7ae21ce",
+      "template_hash": "065f3d2380e6c14caf6b2c6c8d372d2de4a914b5a91c27c6504d12f09c9eb69d",
+      "tests_hash": "8468dac8e207563441a50ac74897dc2fd28c925ff6f1491c7ea588a7e5f67d62",
+      "updated_at": "2026-12-09T07:15:57.000Z"
+    },
+    "03_stack_queue/P02_infix_eval": {
+      "hash": "f2de90d0552ad3a034a7cf75727ca02c1ae79ecf6ac6d59b3d606be7ada6a329",
+      "template_hash": "1610dac7bacd03ce6b175816c7ed2ea43f4123d54a63848798a4fa82933534e6",
+      "tests_hash": "d44b5769cbd669009729c5806019fb66991d03c945653b95033e389f658ab539",
+      "updated_at": "2026-12-09T07:15:58.000Z"
+    },
+    "03_stack_queue/P03_maze_shortest_bfs": {
+      "hash": "f6b2f01747b359579c5a6937b67a954b568c6dd7ca073e6199946face8335bdd",
+      "template_hash": "65d6b817f60345cdc7483779bcdb718fe1196bbd2a3ef99eefbe5fd3cbd36394",
+      "tests_hash": "8ffe822a991a3bd2da9a9823b23ed69f7ab343001dd2c4a01aca387f8147bfd8",
+      "updated_at": "2026-12-09T07:16:00.000Z"
+    },
+    "03_stack_queue/P04_sliding_window_max": {
+      "hash": "632ea991fc2be0376038dd63ad479a3a70beb4dd96f09b3bbde0a5a2086b37db",
+      "template_hash": "0115ecb04013729f3b302ac88477b90c9eaab7f4928148470bc8a2e5824ecdb9",
+      "tests_hash": "66543d0387ad8d1215debe5298cf27b1af79d383e7c25ce36d05c640e083d0ad",
+      "updated_at": "2026-12-09T07:16:01.000Z"
+    },
+    "04_string/P01_kmp_match": {
+      "hash": "d3c6db8e878b82d6d6a16e6439f60af17f22073e2bb800ef64d100c1f0dd76a1",
+      "template_hash": "23a629b5180abb3eea01a013ab78d1ef4fae1d8a9f46c42113641e9e6712354e",
+      "tests_hash": "1df169dd7cc52709615fdf549161c4f016c62ebb27feace885ef606528e312df",
+      "updated_at": "2026-12-09T07:16:02.000Z"
+    },
+    "04_string/P02_longest_palindrome": {
+      "hash": "ca3d01d408272126bcef238eba110d72142ef51eb2ed11875ba29de83a38cba0",
+      "template_hash": "e0770e0986189e00c3f14b86e483e454858f67322620e3ab2bfed941b0b75ebb",
+      "tests_hash": "d69bb7758f192660ff23c8e25fd78ea4ad3de64429ff520913e1469d6e20aed3",
+      "updated_at": "2026-12-09T07:16:03.000Z"
+    },
+    "05_array_glist/P01_sparse_fast_transpose": {
+      "hash": "ff7ec91259c775819a633b14a3991751cc7b9e4d7769957c65acc24b6eadc406",
+      "template_hash": "ea4b64fdfadd316cba2ef96c741500041e6e860aa5f0225a4b5627a885846bf8",
+      "tests_hash": "5b7bf5351caf09a0ff0a83a5add7122d9dab45d8bc60af2206dfdf96be967e6b",
+      "updated_at": "2026-12-09T07:16:05.000Z"
+    },
+    "05_array_glist/P02_spiral_matrix": {
+      "hash": "2138d6c08b331b11f154c5470a90d6942907451069675041dafb25928c200581",
+      "template_hash": "6e02cbe7c1316ac976dfd85d02e1ab1b80092028d1d91519f52a0018fbe36e39",
+      "tests_hash": "e1b6d53337237503d52b6f30c6a0957bbed70f4da5964339ad6e1ada2b809373",
+      "updated_at": "2026-12-09T07:16:07.000Z"
+    },
+    "06_tree_binary_tree/P01_build_tree_pre_in": {
+      "hash": "e5315312512836ed3d7073ba40914674eadfb993afc50126d83a440aa694488c",
+      "template_hash": "12e44027f12df2a98f1924fc219f1c9bd15c05249f22aa3aca1bbaa076caeca5",
+      "tests_hash": "7a3f0e8ce9773019b74728a6a3141935419886a8395eec18eafbce018041db8d",
+      "updated_at": "2026-12-09T07:14:34.000Z"
+    },
+    "06_tree_binary_tree/P02_iter_traversals": {
+      "hash": "8e5acc6ec3b87eb6f82fcb4950e48e258a667f6981cffe10c53d739681a12028",
+      "template_hash": "ee2f12175a50b83cb783e88e1db8a8303ca28fbebbdeef5dc330b5eee33b01dd",
+      "tests_hash": "d4358f6256e400840bb88b6932dadf9d828c2f363720efc2785cc693cca02be6",
+      "updated_at": "2026-12-09T07:14:35.000Z"
+    },
+    "06_tree_binary_tree/P03_bst_operations": {
+      "hash": "3eccf0f1f623ca9902e3cb1b56d6eb54ee0a2f9fd1e48e3bc48c939a9928fa38",
+      "template_hash": "87449748616f52ae927b623d45c086f4d1557b959151352182fb45690f1eecb0",
+      "tests_hash": "1b9130707d92f84da548180d584103fccc5a4f5329e5560584b25fbae026c35e",
+      "updated_at": "2026-12-09T07:14:37.000Z"
+    },
+    "06_tree_binary_tree/P04_huffman_wpl": {
+      "hash": "b07914baa147fc593c9e1fb081da6c74e5cdcd37c8f21fcd99ae95295c786dd9",
+      "template_hash": "cbc0266db4bdb1084e25b781adde468aacf23bedb8543d52273a8af664d47852",
+      "tests_hash": "03d6ae8e44abf68921f95aa50b2a8442ba890ca48e2aaada8c7f1fc8585510e8",
+      "updated_at": "2026-12-09T07:14:39.000Z"
+    },
+    "07_graph/P01_topo_sort": {
+      "hash": "070c261c347669de421dcc0857720778d36afbe42fba1cb4f9c463f0bbdc7919",
+      "template_hash": "c1d6c9b9cc49a6ab04bc109acc813fe1164f48c176fc4aca84c51e73a1a04c50",
+      "tests_hash": "38c4d1fa1edba604fb774037921150303bc2610d045130f958b0d50fabbfbfbd",
+      "updated_at": "2026-12-09T07:14:41.000Z"
+    },
+    "07_graph/P02_mst_kruskal": {
+      "hash": "af63c190667032f7507adaae64425af9aac3941ea7a7e7d576a6eb99430153d0",
+      "template_hash": "d742171b363fa753baea899fb75232fdee71a73ffcb309c48e111d4065c7735f",
+      "tests_hash": "73becaa0e40510bd0b0f822f789dbd99e8c24044786d1b60cbd2c40969efc866",
+      "updated_at": "2026-12-09T07:14:45.000Z"
+    },
+    "07_graph/P03_dijkstra_shortest": {
+      "hash": "54443ec5256b114857068e6f2e9847d8ff6849d87b90766bfeefaed7c3c150d3",
+      "template_hash": "89a373f3c397454055900e23468e1a3ddd7a795327665331822e052c9c004faf",
+      "tests_hash": "a79c0793c6eee28f9a13666cf91ccc21a98046b454e48c5701792e9ec9e7a495",
+      "updated_at": "2026-12-09T07:14:49.000Z"
+    },
+    "08_sort/P01_kth_largest": {
+      "hash": "0f72cc87b36f1048cc0aa114d1bcb22adae61c2db5cecce405a12b9090052712",
+      "template_hash": "3da43441af9cee33f63af19b6fbabee1214433f4ab8ba6229639b0c7edc73b68",
+      "tests_hash": "7611d1598d2414c10eb21183664050ace860a332d0f733d836409cb111a73da7",
+      "updated_at": "2026-12-09T07:14:15.000Z"
+    },
+    "08_sort/P02_merge_inversions": {
+      "hash": "e9ce9d9aa45da5f7d887e11760f2392814fe41b6faa4b55c6f5b41d59758974c",
+      "template_hash": "2eff4e049666ea598980046adfad761fdb217681a5f08f490c6947c578363762",
+      "tests_hash": "1ea17d3b507078f3e4734dd2bb1cec97014d837e47249308c9ff509f2653518b",
+      "updated_at": "2026-12-09T07:14:16.000Z"
+    },
+    "08_sort/P03_heap_sort_sift": {
+      "hash": "788be01af7fe43bbadc2265a868fb7e28b857c38053bf8e5f7b5ba7d95361f75",
+      "template_hash": "81105e845eaaa3fd8f13512d316d93b38bbfe727d9aa7cb2cc3213592a8fb114",
+      "tests_hash": "942f7ffab7dcba8663bf5cdc4b592842e83c3ace9f24a1525f6b0af2f2031eff",
+      "updated_at": "2026-12-09T07:14:17.000Z"
+    },
+    "09_search/P01_binary_search_bounds": {
+      "hash": "4b664b97b13a2c537ec510efd9d81f64c2e5cbe893cfe5ea6151a6014aa2327b",
+      "template_hash": "da3bab13eac3f978ad737ddbfb1f7cce7b6708bbe356d6a6931ad84951320ede",
+      "tests_hash": "0ed698cd2a4c210bfaa6dc585ba641217a1a5bd836753ccc7772f3734c13aec0",
+      "updated_at": "2026-12-09T07:14:18.000Z"
+    },
+    "09_search/P02_hash_linear_asl": {
+      "hash": "90c20c334b545afd5889e8f054d5ee5f7b1f41533a6b086667bef58a3ffd07a7",
+      "template_hash": "b116331e6469f286a958bd9503479c99f56c915ce9e95440d6118b040f329874",
+      "tests_hash": "71ec02eb0039176bcea2a6f1a6f9836930bb2e208e81366706c7051a3fcf9f85",
+      "updated_at": "2026-12-09T07:14:20.000Z"
+    }
+  }
+}

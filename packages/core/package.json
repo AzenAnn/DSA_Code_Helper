@@ -1,0 +1,10 @@
+{
+  "name": "@dsa/core",
+  "version": "1.0.0",
+  "description": "Core judging, repository scanning, sync, progress, and admin engine for DSA_Code_Helper",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  }
+}

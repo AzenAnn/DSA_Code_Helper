@@ -1,0 +1,7 @@
+[
+  { "id": "01", "score": 15, "label": "基础多结点链表", "visibility": "full" },
+  { "id": "02", "score": 20, "label": "空链表边界（n=0）", "visibility": "hint" },
+  { "id": "03", "score": 20, "label": "单结点与双结点边界", "visibility": "hint" },
+  { "id": "04", "score": 20, "label": "负数、极值与重复元素", "visibility": "hint" },
+  { "id": "05", "score": 25, "label": "大规模链表（n=100000，测试迭代与防爆栈）", "visibility": "status_only" }
+]

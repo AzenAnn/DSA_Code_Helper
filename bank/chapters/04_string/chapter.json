@@ -1,0 +1,10 @@
+{
+  "id": "04_string",
+  "order": 4,
+  "title": "第4章 字符串",
+  "description": "掌握串的朴素 BF 匹配与 KMP 算法（0-based 约定 next[0] = -1 与改进的 nextval）、STL string::find 查找全部匹配位置、中心扩展法求最长回文子串以及高精度加法等核心题型。",
+  "knowledge_points": [
+    "K04-01",
+    "K04-02"
+  ]
+}

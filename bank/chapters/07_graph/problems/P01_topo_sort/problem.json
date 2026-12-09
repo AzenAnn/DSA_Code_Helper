@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "07_graph/P01_topo_sort",
+  "code": "P0701",
+  "title": "有向无环图（DAG）拓扑排序",
+  "difficulty": "medium",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K07-01",
+    "K07-04"
+  ],
+  "source": "数据结构机试手册 7.5.1",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 2048
+  },
+  "compare": {
+    "type": "spj",
+    "float_eps": null,
+    "spj_script": "checker/spj.py"
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

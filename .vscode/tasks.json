@@ -1,0 +1,126 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "DSA: 评测当前题目 (全部测试点)",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/packages/cli/dist/ds-judge.js",
+        "run",
+        "--file",
+        "${file}",
+        "--mode",
+        "all"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "DSA: 仅运行公开样例",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/packages/cli/dist/ds-judge.js",
+        "run",
+        "--file",
+        "${file}",
+        "--mode",
+        "samples"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "DSA: 一键更新最新题库",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/packages/cli/dist/ds-judge.js",
+        "sync",
+        "--apply"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "DSA: 查看考点薄弱报告",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/packages/cli/dist/ds-judge.js",
+        "report",
+        "--weak-points"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "DSA: 校验题库质量 (管理员)",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/packages/cli/dist/ds-admin.js",
+        "verify"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "DSA: 准备当前题目断点调试 (编译 -g)",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/packages/cli/dist/ds-judge.js",
+        "debug-prepare",
+        "--file",
+        "${file}"
+      ],
+      "presentation": {
+        "reveal": "silent",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "DSA: 重新编译工程",
+      "type": "shell",
+      "command": "npm",
+      "args": [
+        "run",
+        "build"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "09_search/P02_hash_linear_asl",
+  "code": "P0902",
+  "title": "除留余数法线性探测散列表建表与 ASL 计算",
+  "difficulty": "medium",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K09-02"
+  ],
+  "source": "《数据结构机试手册》9.4.2 除留余数法＋线性探测（课件例题）",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

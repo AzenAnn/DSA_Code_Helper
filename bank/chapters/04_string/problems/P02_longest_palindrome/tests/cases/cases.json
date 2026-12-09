@@ -1,0 +1,7 @@
+[
+  { "id": "01", "score": 20, "label": "基础奇数回文与并列取最早", "visibility": "hint" },
+  { "id": "02", "score": 20, "label": "偶数长度回文子串", "visibility": "hint" },
+  { "id": "03", "score": 20, "label": "单字符与无重复字符边界", "visibility": "hint" },
+  { "id": "04", "score": 20, "label": "大小写敏感与多并列回文", "visibility": "status_only" },
+  { "id": "05", "score": 20, "label": "长度 5000 全相同与长回文压力测试", "visibility": "status_only" }
+]

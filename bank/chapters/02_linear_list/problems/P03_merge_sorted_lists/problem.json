@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "02_linear_list/P03_merge_sorted_lists",
+  "code": "P0203",
+  "title": "合并两个递增有序单链表",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K02-02"
+  ],
+  "source": "数据结构机试手册 2.2.5",
+  "judge_mode": "function",
+  "languages": [
+    "cpp"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": "harness/driver.cpp",
+      "target_filename": "solution.cpp"
+    }
+  }
+}

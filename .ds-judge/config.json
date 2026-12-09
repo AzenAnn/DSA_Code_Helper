@@ -1,0 +1,47 @@
+{
+  "defaultLanguage": "cpp",
+  "compilers": {
+    "cpp": {
+      "command": "g++",
+      "args": [
+        "-O2",
+        "-std=c++17",
+        "-Wall",
+        "-Wno-unused-result",
+        "{src}",
+        "-o",
+        "{bin}"
+      ],
+      "isCompiled": true
+    },
+    "c": {
+      "command": "gcc",
+      "args": [
+        "-O2",
+        "-std=c11",
+        "-Wall",
+        "{src}",
+        "-o",
+        "{bin}"
+      ],
+      "isCompiled": true
+    },
+    "py": {
+      "command": "python",
+      "args": [
+        "-m",
+        "py_compile",
+        "{src}"
+      ],
+      "runCommand": "python",
+      "runArgs": [
+        "{src}"
+      ],
+      "isCompiled": false
+    }
+  },
+  "sync": {
+    "type": "local",
+    "localPath": ""
+  }
+}

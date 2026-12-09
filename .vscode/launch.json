@@ -1,0 +1,52 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "DSA: 运行/调试 VS Code 插件",
+      "type": "extensionHost",
+      "request": "launch",
+      "args": [
+        "--extensionDevelopmentPath=${workspaceFolder}/packages/vscode-ext",
+        "${workspaceFolder}"
+      ],
+      "outFiles": [
+        "${workspaceFolder}/packages/vscode-ext/dist/**/*.js"
+      ]
+    },
+    {
+      "name": "DSA: 断点调试当前题目 (自动重定向样例输入)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/.ds-judge/build_cache/debug_target.exe",
+      "args": [
+        "<",
+        "${workspaceFolder}/.ds-judge/build_cache/debug_input.txt"
+      ],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "setupCommands": [
+        {
+          "description": "为 gdb 启用整齐打印",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ],
+      "preLaunchTask": "DSA: 准备当前题目断点调试 (编译 -g)",
+      "windows": {
+        "program": "${workspaceFolder}/.ds-judge/build_cache/debug_target.exe",
+        "MIMode": "gdb"
+      },
+      "linux": {
+        "program": "${workspaceFolder}/.ds-judge/build_cache/debug_target",
+        "MIMode": "gdb"
+      },
+      "osx": {
+        "program": "${workspaceFolder}/.ds-judge/build_cache/debug_target",
+        "MIMode": "lldb"
+      }
+    }
+  ]
+}

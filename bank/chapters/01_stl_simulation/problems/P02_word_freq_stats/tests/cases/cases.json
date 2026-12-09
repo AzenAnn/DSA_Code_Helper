@@ -1,0 +1,7 @@
+[
+  { "id": "01", "score": 15, "label": "基础多行文本与标点大小写", "visibility": "full" },
+  { "id": "02", "score": 20, "label": "特殊分隔符（连字符/数字/撇号/文件尾无换行）", "visibility": "hint" },
+  { "id": "03", "score": 20, "label": "无有效单词边界（EMPTY）", "visibility": "hint" },
+  { "id": "04", "score": 20, "label": "K 大于不同单词数与大量同频字典序", "visibility": "hint" },
+  { "id": "05", "score": 25, "label": "大规模文本性能测试（约30万字符）", "visibility": "status_only" }
+]

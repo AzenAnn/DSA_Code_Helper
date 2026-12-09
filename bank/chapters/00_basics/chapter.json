@@ -1,0 +1,11 @@
+{
+  "id": "00_basics",
+  "order": 0,
+  "title": "第0章 机试基本功",
+  "description": "掌握禁用万能头时的标准头文件、复杂度估算、防溢出、快读与 EOF、多组数据、getline+stringstream、格式化输出，以及链表、二叉树和图的标准读入建构模板。",
+  "knowledge_points": [
+    "K00-01",
+    "K00-02",
+    "K00-03"
+  ]
+}

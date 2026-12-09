@@ -1,0 +1,6 @@
+[
+  { "id": "01", "score": 20, "label": "多解 DAG + 重边与孤立点", "visibility": "hint" },
+  { "id": "02", "score": 20, "label": "含环与自环判定", "visibility": "hint" },
+  { "id": "03", "score": 30, "label": "大规模隐藏环图 (n=50000)", "visibility": "hint" },
+  { "id": "04", "score": 30, "label": "大规模随机 DAG (n=100000)", "visibility": "status_only" }
+]

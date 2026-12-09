@@ -1,0 +1,7 @@
+[
+  { "id": "01", "score": 15, "label": "基础多行与多余空格", "visibility": "full" },
+  { "id": "02", "score": 20, "label": "空行与纯空格行边界", "visibility": "hint" },
+  { "id": "03", "score": 20, "label": "负数、零和与非整除小数", "visibility": "hint" },
+  { "id": "04", "score": 20, "label": "大整数求和防 int 溢出", "visibility": "hint" },
+  { "id": "05", "score": 25, "label": "大规模综合测试（2000行）", "visibility": "status_only" }
+]

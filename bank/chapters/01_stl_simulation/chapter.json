@@ -1,0 +1,11 @@
+{
+  "id": "01_stl_simulation",
+  "order": 1,
+  "title": "第1章 STL 与大模拟",
+  "description": "掌握 C++ STL 常用容器选型、多关键字排序、unique+erase 去重、lower_bound/upper_bound 二分、priority_queue 自定义比较、map 词频统计与遍历删除、stringstream/getline 字符串切分，以及大模拟题的拆函数与双容器组合技巧。",
+  "knowledge_points": [
+    "K01-01",
+    "K01-02",
+    "K01-03"
+  ]
+}

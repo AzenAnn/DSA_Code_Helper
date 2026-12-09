@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "02_linear_list/P02_merge_sorted_arrays",
+  "code": "P0202",
+  "title": "合并两个有序顺序表",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K02-01"
+  ],
+  "source": "数据结构机试手册 2.1.7",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "c",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "c": {
+      "template": "templates/solution.c",
+      "driver": null,
+      "target_filename": "solution.c"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

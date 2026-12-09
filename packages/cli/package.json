@@ -1,0 +1,15 @@
+{
+  "name": "@dsa/cli",
+  "version": "1.0.0",
+  "description": "Command-line tools (ds-judge & ds-admin) for DSA Code Helper",
+  "bin": {
+    "ds-judge": "dist/ds-judge.js",
+    "ds-admin": "dist/ds-admin.js"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@dsa/core": "*"
+  }
+}

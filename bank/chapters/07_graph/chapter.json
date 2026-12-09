@@ -1,0 +1,12 @@
+{
+  "id": "07_graph",
+  "order": 7,
+  "title": "第7章 图",
+  "description": "掌握图的邻接矩阵与邻接表存储、DFS/BFS 遍历与连通分量、并查集（路径压缩）、Prim 与 Kruskal 最小生成树、朴素与堆优化 Dijkstra 单源最短路、Floyd 多源最短路以及 Kahn 拓扑排序与有向图判环。",
+  "knowledge_points": [
+    "K07-01",
+    "K07-02",
+    "K07-03",
+    "K07-04"
+  ]
+}
