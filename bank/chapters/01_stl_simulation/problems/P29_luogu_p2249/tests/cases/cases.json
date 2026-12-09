@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "基础样例：重复元素首次出现与未命中",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "边界测试：首元素、尾元素、小于最小值、大于最大值",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "单元素数组命中与未命中（n=1）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "全相等数组查询（均应返回 1 或 -1）",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "含 0 与 10^9 极值边界查询",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "大段连续重复块左边界精确检测",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "全部查询均未命中（穿插在间隙中）",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "中大规模随机有序查询（n=8000, m=8000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "大规模高重复块查询（n=15000, m=12000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "大规模密集二分查找压测（n=20000, m=12000）",
+      "visibility": "status_only"
+    }
+  ]
+}

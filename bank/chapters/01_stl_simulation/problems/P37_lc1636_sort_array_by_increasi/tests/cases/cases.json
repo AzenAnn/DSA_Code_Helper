@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "基础样例（频率各不相同）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "同频率按数值降序排列（力扣示例 2）",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "含负数、零与正数混合（力扣示例 3）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "单元素 n=1 与全相同元素数组",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "全员频率为 1（退化为纯降序排序）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "极值边界（-10000、0、10000 与多组平频）",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "阶梯频次分布（1..30 次出现且多值同频）",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "较大规模窄值域多重复（n=15000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "较大规模高平频冲突分布（n=20000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "大规模随机性能压测（n=25000）",
+      "visibility": "status_only"
+    }
+  ]
+}

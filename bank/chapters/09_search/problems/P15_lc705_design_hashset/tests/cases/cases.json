@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "力扣 705 官方样例",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "空集合查询与删除不存在元素边界",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "极值键 0 与 10^6 增删查边界",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "同义词冲突链中段删除专项（检验懒删除）",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "墓碑后重复 add 同一键防双副本专项",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "小集合反复增删查周转测试",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "中等规模随机增删查混合（q=1500）",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "大冲突聚簇链高频增删查（q=5000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "大规模随机全值域操作（q=10000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "极限高频周转性能压测（q=12000）",
+      "visibility": "status_only"
+    }
+  ]
+}

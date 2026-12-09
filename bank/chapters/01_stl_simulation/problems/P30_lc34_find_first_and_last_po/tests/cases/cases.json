@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "基础样例：中间位置多次出现",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "基础样例：目标值不存在返回 -1 -1",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "空数组边界测试（n=0）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "单元素数组命中与未命中（n=1）",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "目标值仅出现一次（first == last）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "目标值占据最左端前缀区间（含负数）",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "目标值占据最右端后缀区间（含 10^9 极值）",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "全数组均为 target（输出 0 n-1，n=15000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "大规模负数到正数长区间精准定位（n=18000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "大规模有序数组目标不存在（落入微小间隙，n=20000）",
+      "visibility": "status_only"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "洛谷 B3631 经典样例",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "单节点尾查询 0 与删后归零边界",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "头插法连续在 1 后建表与查链",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "尾插法建表并从头依次清空后继",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "最大值边界 1000000 与删尾节点",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "链表中部插删断链重接检验",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "中等规模随机插删查（q=1000）",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "长链尾部连续操作卡 O(n) 遍历（q=5000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "较大规模全值域 10^6 随机操作（q=8000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "极限规模性能压测（q=12000）",
+      "visibility": "status_only"
+    }
+  ]
+}

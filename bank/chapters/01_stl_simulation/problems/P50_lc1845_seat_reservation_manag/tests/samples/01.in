@@ -1,0 +1,8 @@
+5 7
+reserve
+reserve
+unreserve 2
+reserve
+reserve
+reserve
+unreserve 5

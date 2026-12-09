@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "力扣样例 1：首字符即唯一（leetcode）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "力扣样例 2：中间位置唯一（loveleetcode）",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "力扣样例 3：无唯一字符返回 -1（aabb）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "单字符最小边界",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "唯一字符出现在最后一个位置",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "多个唯一字符取最早出现下标",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "全部 26 字母几乎均重复仅保留一个唯一字符",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "大规模唯一字符位于末位（n=100000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "大规模无唯一字符（n=100000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "满规模随机分布唯一字符压测（n=100000）",
+      "visibility": "status_only"
+    }
+  ]
+}

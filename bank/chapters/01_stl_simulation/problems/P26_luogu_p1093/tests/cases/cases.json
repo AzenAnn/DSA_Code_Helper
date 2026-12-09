@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "基础样例：总分互不相同（n=6 最小边界）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "基础样例：总分与语文均存在并列（n=8）",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "全员总分完全相同，仅靠语文成绩区分",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "全员总分与语文均相同，仅靠学号升序决胜",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "全零分与全满分极值边界混合",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "前五名集中在输入末尾的逆序情况",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "第 5 名与第 6~10 名激烈并列卡位",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "中等规模随机成绩分布（n=100）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "高并列密度（总分集中在 240~260，n=200）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "满规模综合排序测试（n=300）",
+      "visibility": "status_only"
+    }
+  ]
+}

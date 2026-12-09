@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "经典样例 1",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "经典样例 2（含重复元素检验单元素删除）",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "limit=0 专项测试（等价于最长连续相等段）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "n=1 单元素与超大 limit 全数组合法边界",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "所有相邻元素差均大于 limit（答案为 1）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "密集重复元素高频删窗（严查 ms.erase(val) 误用）",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "极值跨度 1 到 10^9 与大 limit 边界",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "中等规模随机游走波形测试（n=5000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "分段平台与突变峰值测试（n=12000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "大规模滑动窗口性能压测（n=20000）",
+      "visibility": "status_only"
+    }
+  ]
+}

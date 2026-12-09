@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "09_search/P03_ab_pairs_binary",
+  "code": "P0903",
+  "title": "A-B 数对（二分上下界 / 哈希统计）",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K09-01"
+  ],
+  "source": "洛谷 P1102",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

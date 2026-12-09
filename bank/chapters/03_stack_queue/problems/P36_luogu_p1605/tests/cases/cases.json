@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "基础样例 2x2 含 1 障碍（1 条路径）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "无障碍 2x2 对角路径（2 条路径）",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "起点与终点重合边界（1 条路径）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "终点被设为障碍的坑点测试（0 条路径）",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "完全被障碍隔离无解（0 条路径）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "3x3 无障碍全连通计数（12 条路径）",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "4x4 含中心障碍路径计数",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "4x4 无障碍全路径统计（184 条路径）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "5x5 含多个障碍路径统计",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "最大规模 5x5 无障碍全路径计数（8512 条路径）",
+      "visibility": "status_only"
+    }
+  ]
+}

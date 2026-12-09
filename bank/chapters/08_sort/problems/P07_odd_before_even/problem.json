@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "08_sort/P07_odd_before_even",
+  "code": "P0807",
+  "title": "奇偶分组调整（保持组内相对顺序）",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K08-01"
+  ],
+  "source": "力扣 LCR 139 / 905",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

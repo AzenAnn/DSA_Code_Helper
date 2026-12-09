@@ -17,7 +17,7 @@ def gen_expr(depth: int, rng: random.Random) -> tuple[str, int]:
     re, rv = gen_expr(depth - 1, rng)
     if op == "/":
         if rv == 0:
-            re, rv = str(rng.randint(1, 15)), rng.randint(1, 15)
+            rv = rng.randint(1, 15)
             re = str(rv)
         val = trunc_div(lv, rv)
     elif op == "*":
@@ -51,7 +51,7 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     rng = random.Random(20260302)
 
-    # Case 01: basic arithmetic & precedence
+    # 01: basic arithmetic & precedence
     write_case(out_dir, "01", [
         "0",
         "42",
@@ -61,7 +61,7 @@ def main() -> None:
         "100 / 3 / 2",
     ])
 
-    # Case 02: deep parentheses & left associativity
+    # 02: deep parentheses & left associativity
     write_case(out_dir, "02", [
         "10 - 3 - 2 - 1",
         "100 / 2 / 5 / 2",
@@ -71,7 +71,7 @@ def main() -> None:
         "2*3*4*5 / (2*3) - 10",
     ])
 
-    # Case 03: negative truncation toward zero & 64-bit values
+    # 03: negative truncation toward zero & 64-bit values
     write_case(out_dir, "03", [
         "(0 - 7) / 2",
         "7 / (0 - 2)",
@@ -82,36 +82,88 @@ def main() -> None:
         "((0 - 1000000000000) / 3) * 3",
     ])
 
-    # Case 04: random nested expressions (40 lines)
-    c4 = []
+    # 04: single numbers, zero ops, compact no-space expressions
+    write_case(out_dir, "04", [
+        "0+0*0",
+        "0/(1+2+3)",
+        "999999999999",
+        "(((0)))",
+        "1+2*3-4/2+5*6-7/3",
+        "(100-99)*(98-97)*(96-95)",
+        "1000-1-2-3-4-5-6-7-8-9-10",
+    ])
+
+    # 05: redundant spaces & alternating * / left-associativity traps
+    write_case(out_dir, "05", [
+        "   100   /   3   *   4   /   2   *   5   ",
+        "  (  50  -  20  +  10  -  5  )  *  (  8  /  3  *  3  )  ",
+        "1000 / 7 * 7 / 5 * 5 / 3 * 3",
+        "1 + 2 - 3 + 4 - 5 + 6 - 7 + 8 - 9 + 10",
+        "20 / 3 * 3 + 20 / (3 * 3)",
+        "(0 - 100) / 3 * 3 - (0 - 100) / 7 * 7",
+    ])
+
+    # 06: random nested expressions (40 lines)
+    c6 = []
     for _ in range(40):
         e, _ = gen_expr(rng.randint(2, 5), rng)
-        c4.append(e)
-    write_case(out_dir, "04", c4)
+        c6.append(e)
+    write_case(out_dir, "06", c6)
 
-    # Case 05: long expressions stress test
-    c5 = []
-    # 1. long alternating chain of + - * /
-    terms = [str(rng.randint(1, 100)) for _ in range(400)]
-    ops = [rng.choice(["+", "-", "*"]) for _ in range(399)]
-    # Keep values small by making * rare
+    # 07: 64-bit arithmetic & negative truncation stress
+    c7 = [
+        "1000000000 * 1000000000 / 1000000000",
+        "(0 - 1000000000) * 1000000000 / 3",
+        "(0 - 999999999999999) / 1000000000",
+        "(1000000000000 - 2000000000000) / (0 - 7)",
+        "123456789 * 987654321 - 987654321 * 123456789",
+        "((1000000 * 1000000) - 1) / 999999",
+    ]
+    for _ in range(24):
+        a = rng.randint(10**8, 10**9)
+        b = rng.randint(10**8, 10**9)
+        c = rng.randint(2, 99)
+        c7.append(f"((0 - {a}) * {b}) / {c} + {a} * {b} / (0 - {c})")
+    write_case(out_dir, "07", c7)
+
+    # 08: deep parentheses (depth 600) & long +/- chain (length ~1800)
+    c8 = []
+    c8.append("(" * 600 + "123456789 + 987654321" + ")" * 600)
+    c8.append("(" * 500 + "1000000000 - 999999999" + ")" * 500)
+    parts8 = []
+    for i in range(450):
+        parts8.append(str(rng.randint(1, 99)))
+        if i < 449:
+            parts8.append("+" if i % 3 != 0 else "-")
+    c8.append(" ".join(parts8))
+    # nested left-heavy chain
+    expr_l = "1000000"
+    for i in range(1, 200):
+        op = "+" if i % 2 == 0 else "-"
+        expr_l = f"({expr_l}{op}{i})"
+    c8.append(expr_l)
+    write_case(out_dir, "08", c8)
+
+    # 09: max T=100 mixed precedence
+    c9 = []
+    for _ in range(100):
+        e, _ = gen_expr(rng.randint(2, 4), rng)
+        c9.append(e)
+    write_case(out_dir, "09", c9)
+
+    # 10: long expressions stress test
+    c10 = []
     expr_parts = []
     for i in range(400):
-        expr_parts.append(terms[i])
+        expr_parts.append(str(rng.randint(1, 100)))
         if i < 399:
-            op = "+" if i % 2 == 0 else "-"
-            expr_parts.append(op)
-    c5.append(" ".join(expr_parts))
-
-    # 2. deeply nested parentheses: (((...1+1...)))
-    nested = "(" * 400 + "1000000 + 234567" + ")" * 400
-    c5.append(nested)
-
-    # 3. 30 random depth-5 expressions
-    for _ in range(30):
+            expr_parts.append("+" if i % 2 == 0 else "-")
+    c10.append(" ".join(expr_parts))
+    c10.append("(" * 400 + "1000000 + 234567" + ")" * 400)
+    for _ in range(40):
         e, _ = gen_expr(5, rng)
-        c5.append(e)
-    write_case(out_dir, "05", c5)
+        c10.append(e)
+    write_case(out_dir, "10", c10)
 
 
 if __name__ == "__main__":

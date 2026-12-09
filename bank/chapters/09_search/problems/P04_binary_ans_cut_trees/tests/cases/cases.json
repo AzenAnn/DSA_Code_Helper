@@ -1,0 +1,62 @@
+[
+  {
+    "id": "01",
+    "score": 10,
+    "label": "样例 1 基础测试",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "经典样例 2 测试",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "单棵树边界测试",
+    "visibility": "hint"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "下界 H=0 全部砍伐边界",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "极小需求 M=1 上界测试",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "等高森林整除/非整除边界",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "大高度 64 位累加防溢出测试",
+    "visibility": "status_only"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "含零高度与偏斜高度分布",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "大值域压力测试 (n=20000, h<=1e9)",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "满规模性能测试 (n=50000)",
+    "visibility": "status_only"
+  }
+]

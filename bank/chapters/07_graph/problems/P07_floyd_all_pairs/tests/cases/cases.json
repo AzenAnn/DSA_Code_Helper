@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础经典小图与并列取最大编号", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "单城市边界 (n=1, m=0)", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "阈值为 0 与全并列测试", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "重边取最小权与自环干扰", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "非连通图含多座孤立城市", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "精确阈值边界 (<= threshold)", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "多跳中转优于直连边测试", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "大边权与长路径累积", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "中等规模稠密随机图 (n=100)", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "满规模压力测试 (n=150, m=8000)", "visibility": "status_only" }
+]

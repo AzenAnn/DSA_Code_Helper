@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "基础样例（力扣官方示例）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "初始数组为空 n=0, k=1 边界",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "初始长度恰好 k-1（首次追加凑齐 k 个）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "全负数与极值 -10^6 / 10^6 边界",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "追加元素全小于当前第 k 大（堆顶恒定）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "严格递增数据流（每次追加都刷新第 k 大）",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "严格递减与全相等数据流",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "较大规模小 k 高频刷新（k=10, n=5000, q=15000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "较大规模大 k 边界（k=5000, n=8000, q=12000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "大规模随机性能压测（k=1000, n=10000, q=15000）",
+      "visibility": "status_only"
+    }
+  ]
+}

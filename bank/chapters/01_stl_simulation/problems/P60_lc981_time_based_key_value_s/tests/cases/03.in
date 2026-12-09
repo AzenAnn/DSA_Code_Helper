@@ -1,0 +1,13 @@
+12
+SET a v1 2
+SET b u1 5
+SET a v2 10
+GET a 1
+GET a 2
+GET a 9
+GET a 10
+GET b 4
+GET b 5
+SET b u2 12
+GET b 11
+GET b 12

@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "力扣样例 1：单个整数原子（324）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "力扣样例 2：多层嵌套列表（[123,[456,[789]]]）",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "空列表边界（[]）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "多层纯空列表嵌套（[[],[[]],[]]）",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "负数、零与极值整数混合列表",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "同层多分支不对称深度广义表",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "中等规模随机嵌套广义表（约 300 节点）",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "深层线性嵌套防递归爆栈测试（深度 2000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "极宽扁平列表（5000 个整数同层）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "满规模复杂嵌套广义表综合压测（|s|≈30000）",
+      "visibility": "status_only"
+    }
+  ]
+}

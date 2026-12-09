@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "触发 RR 与 LR 旋转的基础样例 (n=5)", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "空树边界测试 (n=0)", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "LL/RR/LR/RL 四种旋转全覆盖 (n=10)", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "严格递增序列纯 RR 建树 (n=15)", "visibility": "status_only" },
+  { "id": "05", "score": 10, "label": "严格递减序列纯 LL 建树 (n=15)", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "高低交替密集触发双旋 (n=200)", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "含负数与 int 极值随机序列 (n=1000)", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "大规模严格递增序列防退化 (n=15000)", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大规模严格递减序列防退化 (n=15000)", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模随机插入建树 (n=20000)", "visibility": "status_only" }
+]

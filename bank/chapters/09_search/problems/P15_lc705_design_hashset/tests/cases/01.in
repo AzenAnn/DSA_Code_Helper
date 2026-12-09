@@ -1,0 +1,9 @@
+8
+add 1
+add 2
+contains 1
+contains 3
+add 2
+contains 2
+remove 2
+contains 2

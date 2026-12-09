@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "05_array_glist/P14_luogu_p3390",
+  "code": "P0514",
+  "title": "【模板】矩阵快速幂",
+  "difficulty": "medium",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K05-02",
+    "K00-01"
+  ],
+  "source": "洛谷 P3390",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

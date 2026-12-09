@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "02_linear_list/P07_rotate_array",
+  "code": "P0207",
+  "title": "顺序表循环左移 p 位（三次翻转）",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K02-01"
+  ],
+  "source": "力扣 189 / 408真题",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

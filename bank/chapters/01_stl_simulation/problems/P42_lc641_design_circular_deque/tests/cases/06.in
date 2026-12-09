@@ -1,0 +1,24 @@
+10 23
+insertLast 1
+insertLast 2
+insertLast 3
+insertLast 4
+insertLast 5
+insertLast 6
+insertLast 7
+insertLast 8
+insertLast 9
+insertLast 10
+isFull
+insertFront 999
+insertLast 888
+getFront
+getRear
+deleteFront
+insertFront 777
+getFront
+getRear
+deleteLast
+insertLast 666
+getFront
+getRear

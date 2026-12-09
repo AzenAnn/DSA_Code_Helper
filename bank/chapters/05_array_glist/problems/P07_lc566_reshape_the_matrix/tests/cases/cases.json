@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "力扣样例 1：合法重塑（2x2 -> 1x4）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "力扣样例 2：非法重塑输出原矩阵（2x2 -> 2x4）",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "单元素矩阵边界（1x1 -> 1x1）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "行向量重塑为列向量（1x6 -> 6x1）",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "列向量重塑为矩形矩阵（12x1 -> 3x4）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "同维重塑含负数与零（4x5 -> 4x5）",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "元素总数接近但不等的非法重塑（10x10 -> 9x11）",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "中等规模矩形重塑（30x40 -> 24x50）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "满规模非法重塑保留原阵（100x100 -> 99x101）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "满规模合法重塑压测（100x100 -> 50x200）",
+      "visibility": "status_only"
+    }
+  ]
+}

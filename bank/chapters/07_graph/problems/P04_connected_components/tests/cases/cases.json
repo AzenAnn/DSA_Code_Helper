@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础多连通分量小图", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "单顶点无边边界 (n=1, m=0)", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "全孤立点无边图", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "已完全连通的树结构", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "大量重边与自环干扰", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "环、链与孤立点混合图", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "中等规模随机稀疏图", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "长链防递归爆栈测试", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "多稠密子团与孤立点混合", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模稀疏图压力测试", "visibility": "status_only" }
+]

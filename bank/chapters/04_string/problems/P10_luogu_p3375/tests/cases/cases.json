@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "基础样例（重叠匹配 + Border 数组）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "无匹配情况（仅输出 Border 数组）",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "模式串长于文本串边界",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "单字符全重叠匹配测试",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "完全相等单次匹配与复杂 Border 串",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "斐波那契串高频多层回退 Border 测试",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "周期串高密度重叠匹配检验",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "大规模随机文本多处匹配（|s1|=100000, |s2|=5000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "反朴素匹配压测：极长全同前缀无匹配（|s1|=150000, |s2|=25000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "反朴素匹配压测：极长全同前缀多处命中（|s1|=140000, |s2|=20000）",
+      "visibility": "status_only"
+    }
+  ]
+}

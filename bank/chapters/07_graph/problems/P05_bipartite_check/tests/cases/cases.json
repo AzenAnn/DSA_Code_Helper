@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础偶环、奇环与树多组测试", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "单点、零边、自环与重边边界", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "非连通图（奇环藏在后序分量）", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "多种长度奇环与偶环混合", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "完全二分图与加一条同部冲突边", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "自环与大量重边混合非连通图", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "中等随机二分图与非二分图混合", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "长奇环与长偶环（防递归爆栈）", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大规模网格图与随机二分森林", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模多组混合压力测试", "visibility": "status_only" }
+]

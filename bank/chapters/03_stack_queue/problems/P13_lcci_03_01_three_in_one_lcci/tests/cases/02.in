@@ -1,0 +1,14 @@
+2 13
+push 0 1
+push 0 2
+push 0 3
+pop 0
+pop 0
+pop 0
+peek 0
+push 1 10
+push 2 20
+peek 1
+peek 2
+isEmpty 1
+isEmpty 0

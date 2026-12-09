@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "01_stl_simulation/P11_student_registry_map",
+  "code": "P0111",
+  "title": "学籍管理（map 增删改查大模拟）",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K01-02"
+  ],
+  "source": "洛谷 P5266",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

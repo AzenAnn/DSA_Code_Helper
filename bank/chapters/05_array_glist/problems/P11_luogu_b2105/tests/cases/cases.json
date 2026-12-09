@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "洛谷官方样例（3x2 乘 2x3 全 1 矩阵）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "含负数的小规模一般矩阵乘法（2x3 乘 3x2）",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "单元素矩阵乘法最小边界（1x1 乘 1x1）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "行向量乘列向量得标量（1x10 乘 10x1）",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "列向量乘行向量得秩 1 矩阵（10x1 乘 1x10）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "单位矩阵与零矩阵乘法验证（10x10）",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "极值元素 ±1000 累加验证（20x100 乘 100x20）",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "大规模稀疏矩阵乘法（100x100, 约 5% 非零元）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "大规模非方阵乘法（80x100 乘 100x60）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "满规模稠密矩阵乘法压测（100x100 乘 100x100）",
+      "visibility": "status_only"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础样例（常规目录、连续斜杠、返回上级）", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "根目录边界（全斜杠、根目录反复 .. 与 .）", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "点号目录名陷阱（...、..hidden、a.b、.env）", "visibility": "full" },
+  { "id": "04", "score": 10, "label": "深层入栈后逐级回退至根目录", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "含数字、下划线、连字符与大小写混合路径", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "高频交替前进与返回上级（dir/.. 链）", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "大量连续冗余斜杠与尾随斜杠", "visibility": "hint" },
+  { "id": "08", "score": 10, "label": "单条超长路径性能测试（约 180KB）", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "多组中等深度随机路径（T=2000）", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模综合压力测试（T=5000，含各种边界）", "visibility": "status_only" }
+]

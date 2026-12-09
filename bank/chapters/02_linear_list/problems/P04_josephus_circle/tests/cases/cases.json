@@ -1,7 +1,62 @@
 [
-  { "id": "01", "score": 15, "label": "经典约瑟夫环（n=7, m=3）", "visibility": "full" },
-  { "id": "02", "score": 20, "label": "单人边界（n=1, m=10）", "visibility": "hint" },
-  { "id": "03", "score": 20, "label": "顺序出列边界（n=20, m=1）", "visibility": "hint" },
-  { "id": "04", "score": 20, "label": "m 远大于 n 多圈绕行（n=13, m=100）", "visibility": "hint" },
-  { "id": "05", "score": 25, "label": "最大规模性能测试（n=2000, m=1999）", "visibility": "status_only" }
+  {
+    "id": "01",
+    "score": 10,
+    "label": "经典约瑟夫环（n=7, m=3）",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "单人边界（n=1, m=10）",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "顺序出列边界（n=20, m=1）",
+    "visibility": "full"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "m 远大于 n 多圈绕行（n=13, m=100）",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "经典二倍步长（n=16, m=2）",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "两人大步长奇偶绕行（n=2, m=2000）",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "步长等于人数边界（n=50, m=50）",
+    "visibility": "hint"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "中等规模素数步长（n=500, m=97）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "大步长满负荷测试（n=1500, m=2000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "最大规模性能测试（n=2000, m=1999）",
+    "visibility": "status_only"
+  }
 ]

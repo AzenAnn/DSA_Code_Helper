@@ -1,0 +1,11 @@
+10
+add 0
+add 1000000
+contains 0
+contains 1000000
+contains 500000
+remove 0
+contains 0
+contains 1000000
+add 0
+contains 0

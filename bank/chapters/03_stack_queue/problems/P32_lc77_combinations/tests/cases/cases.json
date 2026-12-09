@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "基础样例 n=4, k=2（6 组组合）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "极小边界 n=1, k=1",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "边界 k=1（全单元素组合 n=8）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "边界 k=n（仅 1 组全选组合 n=10）",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "对称中等规模 n=7, k=3（35 组）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "中等规模 n=10, k=4（210 组）",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "高 k 值剪枝测试 n=15, k=13（105 组）",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "较大规模 n=16, k=4（1820 组）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "大 n 大 k 剪枝压测 n=20, k=17（1140 组）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "最大输出压测 n=15, k=7（6435 组）",
+      "visibility": "status_only"
+    }
+  ]
+}

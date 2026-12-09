@@ -1,0 +1,62 @@
+[
+  {
+    "id": "01",
+    "score": 10,
+    "label": "INSERT 样例基础按趟输出",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "SHELL 课件经典序列 (d=4,2,1)",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "INSERT 单元素边界 (n=1)",
+    "visibility": "hint"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "SHELL 单元素边界 (n=1, d=1)",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "INSERT 已有序含重复值",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "INSERT 严格逆序含负数",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "SHELL Hibbard 增量 (7,3,1) 含负数",
+    "visibility": "status_only"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "SHELL 单增量 d=1 退化测试",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "INSERT 满规模随机 (n=100)",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "SHELL 满规模多增量 (n=100)",
+    "visibility": "status_only"
+  }
+]

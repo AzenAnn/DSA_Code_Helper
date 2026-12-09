@@ -3,15 +3,40 @@ import random
 import sys
 
 
-def gen_random_tree(n: int, rng: random.Random):
+def traverse_pre_in(vals, left, right):
+    if not vals:
+        return [], []
+    pre = []
+    st = [0]
+    while st:
+        u = st.pop()
+        pre.append(vals[u])
+        if right[u] != -1:
+            st.append(right[u])
+        if left[u] != -1:
+            st.append(left[u])
+    ino = []
+    st = []
+    cur = 0
+    while cur != -1 or st:
+        while cur != -1:
+            st.append(cur)
+            cur = left[cur]
+        cur = st.pop()
+        ino.append(vals[cur])
+        cur = right[cur]
+    return pre, ino
+
+
+def gen_random_tree(n: int, rng: random.Random, vals=None):
     if n == 0:
         return [], []
-    # Build random binary tree iteratively using available child slots
-    vals = list(range(-n // 2, n - n // 2))
-    rng.shuffle(vals)
+    if vals is None:
+        vals = list(range(-n // 2, n - n // 2))
+        rng.shuffle(vals)
     left = [-1] * n
     right = [-1] * n
-    slots = [(0, 0), (0, 1)]  # (node_idx, 0=left/1=right)
+    slots = [(0, 0), (0, 1)]
     for idx in range(1, n):
         pick = rng.randrange(len(slots))
         parent, side = slots[pick]
@@ -23,31 +48,7 @@ def gen_random_tree(n: int, rng: random.Random):
             right[parent] = idx
         slots.append((idx, 0))
         slots.append((idx, 1))
-
-    # Iterative preorder
-    pre = []
-    st = [0]
-    while st:
-        u = st.pop()
-        pre.append(vals[u])
-        if right[u] != -1:
-            st.append(right[u])
-        if left[u] != -1:
-            st.append(left[u])
-
-    # Iterative inorder
-    ino = []
-    st = []
-    cur = 0
-    while cur != -1 or st:
-        while cur != -1:
-            st.append(cur)
-            cur = left[cur]
-        cur = st.pop()
-        ino.append(vals[cur])
-        cur = right[cur]
-
-    return pre, ino
+    return traverse_pre_in(vals, left, right)
 
 
 def format_case(pre, ino) -> str:
@@ -62,34 +63,59 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     rng = random.Random(20260601)
 
-    # 01: Basic small tree
-    c1_pre = [1, 2, 4, 5, 3, 6]
-    c1_in = [4, 2, 5, 1, 3, 6]
+    # 01: basic small tree
+    c1 = ([1, 2, 4, 5, 3, 6], [4, 2, 5, 1, 3, 6])
 
-    # 02: Empty tree boundary
-    c2_pre, c2_in = [], []
+    # 02: empty tree
+    c2 = ([], [])
 
-    # 03: Left-skewed + right-skewed chain (n=2000)
-    # Build a zigzag / skewed tree of depth 2000
-    n3 = 2000
-    vals3 = [i * 3 - 3000 for i in range(1, n3 + 1)]
-    # Pure right-skewed: pre == in
-    c3_pre = vals3[:]
-    c3_in = vals3[:]
+    # 03: single node
+    c3 = ([42], [42])
 
-    # 04: Large random binary tree (n=50000)
-    c4_pre, c4_in = gen_random_tree(50000, rng)
+    # 04: perfect binary tree (63 nodes) with extreme & negative values (strictly distinct)
+    n4 = 63
+    vals4 = [-1000000000, 1000000000, 0] + [i * 100 - 3001 for i in range(1, n4 - 2)]
+    l4 = [2 * i + 1 if 2 * i + 1 < n4 else -1 for i in range(n4)]
+    r4 = [2 * i + 2 if 2 * i + 2 < n4 else -1 for i in range(n4)]
+    c4 = traverse_pre_in(vals4, l4, r4)
+
+    # 05: pure left-skewed chain (n=2000): pre == reversed(in)
+    vals5 = [i * 2 - 2000 for i in range(1, 2001)]
+    c5 = (vals5[:], vals5[::-1])
+
+    # 06: pure right-skewed chain (n=2000): pre == in
+    vals6 = [i * 3 - 3000 for i in range(1, 2001)]
+    c6 = (vals6[:], vals6[:])
+
+    # 07: zigzag chain (n=3000)
+    n7 = 3000
+    vals7 = list(range(1, n7 + 1))
+    l7 = [-1] * n7
+    r7 = [-1] * n7
+    for i in range(n7 - 1):
+        if i % 2 == 0:
+            l7[i] = i + 1
+        else:
+            r7[i] = i + 1
+    c7 = traverse_pre_in(vals7, l7, r7)
+
+    # 08: medium random tree (n=8000)
+    c8 = gen_random_tree(8000, rng)
+
+    # 09: large extreme-value random tree (n=10000, ~215KB)
+    vals9 = rng.sample(range(-1_000_000_000, 1_000_000_001), 10000)
+    c9 = gen_random_tree(10000, rng, vals=vals9)
+
+    # 10: large random binary tree (n=18000, ~205KB)
+    c10 = gen_random_tree(18000, rng)
 
     cases = [
-        ("01", format_case(c1_pre, c1_in)),
-        ("02", format_case(c2_pre, c2_in)),
-        ("03", format_case(c3_pre, c3_in)),
-        ("04", format_case(c4_pre, c4_in)),
+        ("01", c1), ("02", c2), ("03", c3), ("04", c4), ("05", c5),
+        ("06", c6), ("07", c7), ("08", c8), ("09", c9), ("10", c10),
     ]
-
-    for cid, content in cases:
+    for cid, (pre, ino) in cases:
         with open(os.path.join(out_dir, f"{cid}.in"), "w", encoding="utf-8", newline="\n") as f:
-            f.write(content)
+            f.write(format_case(pre, ino))
 
 
 if __name__ == "__main__":

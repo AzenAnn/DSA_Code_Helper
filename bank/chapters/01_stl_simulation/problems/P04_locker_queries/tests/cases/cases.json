@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础样例（存入与稀疏查询）", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "空柜默认查询（未写入前查询应输出 0）", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "同格多次覆盖、清空（k=0）后再写入", "visibility": "full" },
+  { "id": "04", "score": 10, "label": "坐标与权值极值边界（i/j=10^5, k=10^9）", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "单柜密集格子存取（i=1 集中操作）", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "全柜分散稀疏存取（跨越 10^5 个柜子）", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "高频未命中查询测试（避免 operator[] 膨胀）", "visibility": "hint" },
+  { "id": "08", "score": 10, "label": "大规模随机稀疏存取（n=100000, q=11000）", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大规模热点反复覆盖与清空（q=12000）", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模混合读写综合压力测试（n=100000, q=11000）", "visibility": "status_only" }
+]

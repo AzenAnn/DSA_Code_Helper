@@ -1,0 +1,13 @@
+12
+push 1
+push 2
+pop
+pop
+empty
+push 3
+push 4
+push 5
+top
+pop
+pop
+top

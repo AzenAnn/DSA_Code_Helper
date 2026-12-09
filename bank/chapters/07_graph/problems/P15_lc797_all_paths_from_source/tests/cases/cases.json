@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "力扣官方样例 1（n=4，2 条路径）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "力扣官方样例 2 乱序边（n=5，5 条路径）",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "最小两点直连边界（n=2, m=1）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "无路径可达边界（输出 0）",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "含死胡同分支的 DAG（n=8）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "拓扑序非单调编号 DAG（大编号指向小编号）",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "串联菱形指数路径图（n=13，81 条路径）",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "较密随机 DAG（n=12）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "完全 DAG 满路径测试（n=13，2048 条路径）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "最大顶点数稠密 DAG（n=15，2304 条路径）",
+      "visibility": "status_only"
+    }
+  ]
+}

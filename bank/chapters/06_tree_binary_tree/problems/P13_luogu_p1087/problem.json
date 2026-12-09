@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "06_tree_binary_tree/P13_luogu_p1087",
+  "code": "P0613",
+  "title": "FBI 树",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K06-01",
+    "K06-02"
+  ],
+  "source": "洛谷 P1087",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

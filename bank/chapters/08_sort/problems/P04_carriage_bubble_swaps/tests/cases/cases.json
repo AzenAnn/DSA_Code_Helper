@@ -1,0 +1,62 @@
+[
+  {
+    "id": "01",
+    "score": 10,
+    "label": "样例完全逆序排列 (n=4)",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "已有序序列 (0 次交换)",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "单元素边界 (n=1)",
+    "visibility": "hint"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "两元素逆序含负数",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "全相等元素稳定性检验",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "含负数与重复元素小规模测试",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "基本有序序列局部逆序",
+    "visibility": "status_only"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "随机排列 (n=500)",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "最坏情况完全逆序 (n=2000)",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "满规模负数与重复值随机序列 (n=2000)",
+    "visibility": "status_only"
+  }
+]

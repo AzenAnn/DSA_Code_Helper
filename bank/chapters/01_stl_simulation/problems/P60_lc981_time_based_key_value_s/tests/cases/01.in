@@ -1,0 +1,7 @@
+6
+SET foo bar 1
+GET foo 1
+GET foo 3
+SET foo bar2 4
+GET foo 4
+GET foo 5

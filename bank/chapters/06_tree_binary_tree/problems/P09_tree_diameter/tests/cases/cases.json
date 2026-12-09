@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "直径经过根的基础样例 (n=5)", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "直径不经过根的经典陷阱 (n=7)", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "单结点树边界 (n=1)", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "双结点最小边数树 (n=2)", "visibility": "status_only" },
+  { "id": "05", "score": 10, "label": "完美二叉树 (n=63)", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "左斜单链 (n=500)", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "直径完全位于右子树内部 (n=2000)", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "大规模锯齿单链防爆栈 (n=18000)", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大规模双长链 V 型树 (n=16000)", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模随机二叉树 (n=18000)", "visibility": "status_only" }
+]

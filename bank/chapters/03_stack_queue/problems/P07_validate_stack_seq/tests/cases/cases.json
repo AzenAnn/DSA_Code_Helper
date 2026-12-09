@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础样例（合法与非法各一组）", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "边界规模 n=1 与 n=2 全排列", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "n=3 全部 6 种排列完整检验", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "完全逆序与完全顺序出栈", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "非 1..n 离散大值与乱序入栈序列", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "隐蔽的 231 局部非法模式", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "多组中等规模混合测试", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "随机模拟生成的合法序列集", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "微扰单次交换构造的近似合法序列", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模性能压力测试", "visibility": "status_only" }
+]

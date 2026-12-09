@@ -1,0 +1,76 @@
+5
+14
+query
+size
+pop
+push 1
+push 2
+push 3
+push 4
+push 5
+push 6
+push 7
+push 8
+push 9
+query
+size
+14
+query
+size
+pop
+push 101
+push 102
+push 103
+push 104
+push 105
+push 106
+push 107
+push 108
+push 109
+query
+size
+14
+query
+size
+pop
+push 201
+push 202
+push 203
+push 204
+push 205
+push 206
+push 207
+push 208
+push 209
+query
+size
+14
+query
+size
+pop
+push 301
+push 302
+push 303
+push 304
+push 305
+push 306
+push 307
+push 308
+push 309
+query
+size
+14
+query
+size
+pop
+push 401
+push 402
+push 403
+push 404
+push 405
+push 406
+push 407
+push 408
+push 409
+query
+size

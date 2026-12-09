@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础样例与重复元素去重", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "无序多元素交集", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "两数组无交集（输出 EMPTY）", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "单侧空数组边界", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "双空数组边界（n=0, m=0）", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "负数与 32 位整型极值", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "高重复度交集测试", "visibility": "hint" },
+  { "id": "08", "score": 10, "label": "两数组元素完全相同（n=m=2000）", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "极端长度悬殊（n=6, m=20000）", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模随机性能测试（n=m=15000）", "visibility": "status_only" }
+]

@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "经典多组样例保序去重",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "负数与 32 位极值 INT_MIN / INT_MAX 查重",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "单组单元素 n=1 与全员相同元素边界",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "逆序输入且无重复（鉴别误用排序去重）",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "多组之间包含重叠数字（检验每组清空集合）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "交替回文重复模式保序去重",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "最大组数 T=50 小规模密集多组测试",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "中等规模高重复率测试（T=5, Σn=8000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "中等规模低重复率大值域测试（T=4, Σn=15000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "大规模综合保序去重压测（T=5, Σn=18000）",
+      "visibility": "status_only"
+    }
+  ]
+}

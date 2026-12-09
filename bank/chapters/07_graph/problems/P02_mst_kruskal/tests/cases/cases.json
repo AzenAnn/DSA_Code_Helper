@@ -1,6 +1,62 @@
 [
-  { "id": "01", "score": 20, "label": "基础连通图含重边与自环", "visibility": "hint" },
-  { "id": "02", "score": 20, "label": "非连通图判定 (-1)", "visibility": "hint" },
-  { "id": "03", "score": 30, "label": "大边权防溢出测试 (long long)", "visibility": "hint" },
-  { "id": "04", "score": 30, "label": "大规模稀疏图 (n=100000, m=200000)", "visibility": "status_only" }
+  {
+    "id": "01",
+    "score": 10,
+    "label": "基础连通图含重边与自环",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "非连通图判定（-1）",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "单点零边边界（n=1，答案 0）",
+    "visibility": "full"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "零权边与全相等边权连通图",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "边数大于 n-1 但仍非连通（孤立点陷阱）",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "大边权防溢出测试（n=5000, long long）",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "长链加密集重边环边（测试并查集路径压缩）",
+    "visibility": "hint"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "大规模非连通稀疏图（n=10000，仅缺 1 桥）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "大规模全值域防溢出图（n=6000, m=10000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "大规模 Kruskal 性能压测（n=10000, m=15000）",
+    "visibility": "status_only"
+  }
 ]

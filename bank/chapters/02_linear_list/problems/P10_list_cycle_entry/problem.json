@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "02_linear_list/P10_list_cycle_entry",
+  "code": "P0210",
+  "title": "环形链表检测与环入口定位",
+  "difficulty": "medium",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K02-02"
+  ],
+  "source": "力扣 141 / 142",
+  "judge_mode": "function",
+  "languages": [
+    "cpp"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": "harness/driver.cpp",
+      "target_filename": "solution.cpp"
+    }
+  }
+}

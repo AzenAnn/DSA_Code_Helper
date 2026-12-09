@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "NOIP 经典样例（n=10，答案 3）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "单结点边界测试（n=1，答案 1）",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "整树对称的满二叉树（n=7，答案 7）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "结构完全对称但点权不对称陷阱（答案 1）",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "根不对称但内部含完整对称子树（n=31）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "含多棵不同大小对称子树取最大值（n=120）",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "左右镜像深双链对称树（n=2001，答案 2001）",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "全同权值满二叉树（n=8191，测试 O(n log n)）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "全同权值满树单叶子权值破坏（n=8191，答案 4095）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "大规模混合随机与嵌入大对称子树（n=12000）",
+      "visibility": "status_only"
+    }
+  ]
+}

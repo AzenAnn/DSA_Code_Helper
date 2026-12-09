@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "02_linear_list/P26_lc82_remove_duplicates_from",
+  "code": "P0226",
+  "title": "删除排序链表中的重复元素 II",
+  "difficulty": "medium",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K02-02"
+  ],
+  "source": "力扣 82 / 2.2.7 删除冗余结点（去重）",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

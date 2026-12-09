@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "01_stl_simulation/P55_luogu_p1886",
+  "code": "P0155",
+  "title": "滑动窗口 / 单调队列",
+  "difficulty": "medium",
+  "exam_frequency": "medium",
+  "knowledge_points": [
+    "K01-02",
+    "K03-03"
+  ],
+  "source": "洛谷 P1886 / 数据结构机试手册 1.5.4",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

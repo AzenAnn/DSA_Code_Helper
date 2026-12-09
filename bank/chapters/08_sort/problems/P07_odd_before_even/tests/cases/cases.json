@@ -1,0 +1,62 @@
+[
+  {
+    "id": "01",
+    "score": 10,
+    "label": "样例含负奇数与 0 测试",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "单元素负奇数边界",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "单元素偶数 0 边界",
+    "visibility": "hint"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "全奇数正负交错",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "全偶数含 0 与负数",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "已有序分组保持原样",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "先全偶后全奇稳定性专项测试",
+    "visibility": "status_only"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "极值边界与正负奇偶混合",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "大值域压力测试 (n=18000)",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "满规模 O(n) 稳定性性能测试 (n=45000)",
+    "visibility": "status_only"
+  }
+]

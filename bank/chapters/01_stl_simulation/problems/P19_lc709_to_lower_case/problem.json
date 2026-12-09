@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "01_stl_simulation/P19_lc709_to_lower_case",
+  "code": "P0119",
+  "title": "转换成小写字母",
+  "source": "力扣 709 转换成小写字母 (https://leetcode.cn/problems/to-lower-case/)",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K01-01"
+  ],
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 128,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

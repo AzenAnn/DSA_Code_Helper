@@ -1,7 +1,62 @@
 [
-  { "id": "01", "score": 15, "label": "基础样例与小整数测试", "visibility": "full" },
-  { "id": "02", "score": 20, "label": "边界情况（相等、含1、整除关系）", "visibility": "hint" },
-  { "id": "03", "score": 20, "label": "大数防溢出（LCM 接近 10^18）", "visibility": "hint" },
-  { "id": "04", "score": 20, "label": "斐波那契相邻项（最坏辗转步数）", "visibility": "hint" },
-  { "id": "05", "score": 25, "label": "大规模性能与快读测试（T=100000）", "visibility": "status_only" }
+  {
+    "id": "01",
+    "score": 10,
+    "label": "基础样例与小整数测试",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "边界情况（相等、含1、整除关系）",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "互质与大素数对测试",
+    "visibility": "full"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "大数防溢出（LCM 接近 10^18）",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "斐波那契相邻项（最坏辗转步数）",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "2 的幂次与高复合数整除链",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "大公因数与 32 位溢出陷阱测试",
+    "visibility": "hint"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "中等规模混合分布测试（T=3000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "反暴力连续检测压测（T=6000，全互质大数）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "大规模性能与快读测试（T=10000）",
+    "visibility": "status_only"
+  }
 ]

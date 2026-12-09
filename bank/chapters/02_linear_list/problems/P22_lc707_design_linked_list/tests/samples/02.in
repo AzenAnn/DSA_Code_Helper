@@ -1,0 +1,9 @@
+8
+get 0
+addAtIndex -3 10
+addAtIndex 2 20
+addAtIndex 1 30
+get 0
+get 1
+deleteAtIndex 0
+get 0

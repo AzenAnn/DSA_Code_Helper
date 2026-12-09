@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础样例（16进制转2进制）", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "数值 0 边界特判", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "同进制恒等转换（含大写字母）", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "64位无符号最大值（2进制转16进制）", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "64位无符号最大值（16进制转2进制）", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "64位十进制最大值转16进制", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "非常见进制互转（7进制转13进制）", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "15进制含字母转3进制", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "幂次边界（含大量末尾零）", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大数值跨进制综合测试（11转15）", "visibility": "status_only" }
+]

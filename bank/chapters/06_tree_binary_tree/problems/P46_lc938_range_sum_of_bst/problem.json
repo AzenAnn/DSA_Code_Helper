@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "06_tree_binary_tree/P46_lc938_range_sum_of_bst",
+  "code": "P0646",
+  "title": "二叉搜索树的范围和",
+  "source": "力扣 938 二叉搜索树的范围和 (https://leetcode.cn/problems/range-sum-of-bst/)",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K06-03",
+    "K06-02"
+  ],
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

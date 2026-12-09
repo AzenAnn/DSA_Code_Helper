@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "经典小规模完全图", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "单顶点边界 (n=1)", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "非连通图判定 (-1)", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "含无边 (-1) 的连通稀疏矩阵", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "多条相等边权图", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "含孤立顶点导致不连通", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "大边权防 32 位溢出 (long long)", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "退化轻链与重干扰边", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大规模双团非连通矩阵 (n=180)", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "满规模稠密完全图 (n=200)", "visibility": "status_only" }
+]

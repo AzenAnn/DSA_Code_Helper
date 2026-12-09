@@ -1,6 +1,6 @@
 {
     "name":  "@dsa/desktop-electron",
-    "version":  "2.0.0",
+    "version":  "3.0.0",
     "description":  "Electron Desktop Shell \u0026 Packaging for DSA_Code_Helper (Separate User \u0026 Private Admin Executables)",
     "main":  "dist/main-user.js",
     "private":  true,

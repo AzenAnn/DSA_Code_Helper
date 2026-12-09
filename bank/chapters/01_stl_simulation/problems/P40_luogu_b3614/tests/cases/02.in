@@ -1,0 +1,20 @@
+1
+18
+push 0
+query
+push 9223372036854775807
+query
+push 9223372036854775808
+query
+push 18446744073709551615
+query
+size
+pop
+query
+pop
+query
+pop
+query
+pop
+query
+pop

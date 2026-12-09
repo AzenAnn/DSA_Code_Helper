@@ -1,0 +1,7 @@
+1 6
+push 0 1
+push 0 2
+pop 0
+pop 0
+pop 0
+isEmpty 0

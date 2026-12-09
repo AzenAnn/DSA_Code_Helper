@@ -1,7 +1,62 @@
 [
-  { "id": "01", "score": 15, "label": "基础淘汰与刷新顺序", "visibility": "full" },
-  { "id": "02", "score": 20, "label": "容量为 1 的边界行为", "visibility": "hint" },
-  { "id": "03", "score": 20, "label": "重复 PUT 更新与负数键值", "visibility": "hint" },
-  { "id": "04", "score": 20, "label": "高频未命中与热键保留", "visibility": "hint" },
-  { "id": "05", "score": 25, "label": "O(1) 大规模性能压测（C=50000, Q=200000）", "visibility": "status_only" }
+  {
+    "id": "01",
+    "score": 10,
+    "label": "基础淘汰与刷新顺序",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "容量为 1 的边界行为",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "重复 PUT 更新、负数键值与值为 -1 陷阱",
+    "visibility": "full"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "容量极大永不淘汰与全未命中边界",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "GET 刷新保活与连续淘汰链测试",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "交替淘汰回填与热点键抖动（C=50, Q=3000）",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "高频未命中与热键保留（C=100, Q=5000）",
+    "visibility": "hint"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "中等容量密集更新压测（C=2000, Q=10000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "全新键顺序淘汰压测（C=5000, Q=16000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "O(1) 综合性能压测（C=8000, Q=20000）",
+    "visibility": "status_only"
+  }
 ]

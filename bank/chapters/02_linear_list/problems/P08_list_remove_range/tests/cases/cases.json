@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础无序链表区间删除", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "全部结点被删除（输出 EMPTY）", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "空链表边界（n=0）", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "连续删除表头结点", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "连续删除表尾结点", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "单点区间 mink == maxk（力扣 203 模型）", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "空区间 mink > maxk（原样保留）", "visibility": "hint" },
+  { "id": "08", "score": 10, "label": "负数与 32 位边界值", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "有序链表区间删除（n=5000）", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模随机删除测试（n=40000）", "visibility": "status_only" }
+]

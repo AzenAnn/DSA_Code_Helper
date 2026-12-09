@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "06_tree_binary_tree/P43_luogu_p5076",
+  "code": "P0643",
+  "title": "普通二叉树（简化版）",
+  "source": "洛谷 P5076 【深基16.例7】普通二叉树（简化版） (https://www.luogu.com.cn/problem/P5076)",
+  "difficulty": "medium",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K06-03"
+  ],
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

@@ -53,25 +53,78 @@ def main() -> None:
     ids = ["2", "10", "010", "02", "100", "001", "11", "3", "20", "03", "002", "19"]
     for idx, sid in enumerate(ids):
         if idx < 4:
-            cn, ma, en = 90, 90, 90  # total 270, cn 90
+            cn, ma, en = 90, 90, 90
         elif idx < 8:
-            cn, ma, en = 85, 95, 90  # total 270, cn 85
+            cn, ma, en = 85, 95, 90
         else:
-            cn, ma, en = 80, 80, 80  # total 240, cn 80
+            cn, ma, en = 80, 80, 80
         c04.append((sid, f"Stu_{idx}", cn, ma, en))
     write_case(out_dir, "04", 10, c04)
 
-    # 05: large scale n = 100000, k = 3000
-    c05 = []
-    for i in range(100_000):
-        sid = f"{i:06d}"
+    # 05: n=1 single student boundary
+    write_case(out_dir, "05", 1, [("000000", "OnlyOne", 0, 0, 0)])
+
+    # 06: K=n full output with jumping ranks (1, 1, 3, 4, 4, 4, 7) + extremes 0 & 100
+    c06 = [
+        ("A100", "Top1", 100, 100, 100),
+        ("A099", "Top2", 100, 100, 100),
+        ("B001", "Mid1", 90, 80, 70),
+        ("C003", "Tie3", 50, 50, 50),
+        ("C001", "Tie1", 60, 40, 50),
+        ("C002", "Tie2", 40, 60, 50),
+        ("Z999", "Zero", 0, 0, 0),
+    ]
+    write_case(out_dir, "06", len(c06), c06)
+
+    # 07: identical total and Chinese score -> purely ID lexicographical tie-break
+    c07 = []
+    id_list = ["9", "80", "080", "0080", "100", "10", "01", "1", "A1", "a1", "09", "8"]
+    for idx, sid in enumerate(id_list):
+        c07.append((sid, f"N{idx}", 88, 70 + (idx % 5), 82 - (idx % 5)))
+    write_case(out_dir, "07", 7, c07)
+
+    # 08: reversed order & repeated score buckets (n=4000, K=1500)
+    c08 = []
+    for i in range(4000):
+        bucket = i // 100  # ascending total -> reverse of desired order
+        cn = 40 + (bucket % 50)
+        ma = 30 + (bucket % 40)
+        en = 20 + (bucket % 30)
+        c08.append((f"{99999 - i:05d}", f"R{i % 200}", cn, ma, en))
+    write_case(out_dir, "08", 1500, c08)
+
+    # 09: high tie density right at K boundary (n=8000, K=2000)
+    c09 = []
+    for i in range(8000):
+        sid = f"S{i:05d}"
+        name = f"P{i % 500}"
+        if i < 1500:
+            cn, ma, en = 95, 95, 95
+        elif i < 2500:
+            # 1000 students tied right across K=2000!
+            cn = rng.randint(60, 100)
+            rem = 240 - cn
+            ma = min(100, rem // 2)
+            en = rem - ma
+        else:
+            cn = rng.randint(0, 70)
+            ma = rng.randint(0, 70)
+            en = rng.randint(0, 70)
+        c09.append((sid, name, cn, ma, en))
+    rng.shuffle(c09)
+    write_case(out_dir, "09", 2000, c09)
+
+    # 10: large scale n = 10000, k = 3000 (compact <= 230KB)
+    c10 = []
+    for i in range(10000):
+        sid = f"{i:05d}"
         name = f"U{i % 997}"
         cn = rng.randint(0, 100)
         ma = rng.randint(0, 100)
         en = rng.randint(0, 100)
-        c05.append((sid, name, cn, ma, en))
-    rng.shuffle(c05)
-    write_case(out_dir, "05", 3000, c05)
+        c10.append((sid, name, cn, ma, en))
+    rng.shuffle(c10)
+    write_case(out_dir, "10", 3000, c10)
 
 
 if __name__ == "__main__":

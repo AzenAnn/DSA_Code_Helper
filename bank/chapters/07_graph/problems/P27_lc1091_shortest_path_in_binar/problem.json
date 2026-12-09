@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "07_graph/P27_lc1091_shortest_path_in_binar",
+  "code": "P0727",
+  "title": "二进制矩阵中的最短路径（力扣 1091）",
+  "difficulty": "medium",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K07-01",
+    "K03-03"
+  ],
+  "source": "力扣 1091 二进制矩阵中的最短路径 (https://leetcode.cn/problems/shortest-path-in-binary-matrix/)",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

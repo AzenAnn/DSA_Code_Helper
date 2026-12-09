@@ -1,0 +1,40 @@
+39
+SET k val1 3
+SET k val2 6
+SET k val3 9
+SET k val4 12
+SET k val0 15
+SET k val1 18
+SET k val2 21
+SET k val3 24
+SET k val4 27
+SET k val0 30
+SET k val1 33
+SET k val2 36
+SET k val3 39
+SET k val4 42
+SET k val0 45
+SET k val1 48
+SET k val2 51
+SET k val3 54
+SET k val4 57
+SET k val0 60
+SET k val1 63
+SET k val2 66
+SET k val3 69
+SET k val4 72
+SET k val0 75
+SET k val1 78
+SET k val2 81
+SET k val3 84
+SET k val4 87
+SET k val0 90
+GET k 1
+GET k 2
+GET k 3
+GET k 4
+GET k 30
+GET k 31
+GET k 89
+GET k 90
+GET k 91

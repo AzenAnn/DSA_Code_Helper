@@ -6,7 +6,6 @@ PAIRS = [("(", ")"), ("[", "]"), ("{", "}")]
 
 
 def gen_valid(n_pairs: int, rng: random.Random) -> str:
-    # Iterative Dyck word generation using a stack to avoid recursion depth limits
     res = []
     st = []
     opened = 0
@@ -32,7 +31,7 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     rng = random.Random(20260301)
 
-    # Case 01: basic
+    # 01: basic
     write_case(out_dir, "01", [
         "()[]{}",
         "([{}])",
@@ -42,26 +41,14 @@ def main() -> None:
         "{[()()]}",
     ])
 
-    # Case 02: single char, extra left/right, leading right
+    # 02: single char, extra left/right, leading right
     write_case(out_dir, "02", [
-        "(",
-        ")",
-        "[",
-        "]",
-        "{",
-        "}",
-        ")(",
-        "())",
-        "(()",
-        "[]]",
-        "[[]",
-        "{{}}",
-        "}{",
-        "()()()()",
-        "(((())))",
+        "(", ")", "[", "]", "{", "}",
+        ")(", "())", "(()", "[]]", "[[]", "{{}}", "}{",
+        "()()()()", "(((())))",
     ])
 
-    # Case 03: deep nesting and subtle mismatches
+    # 03: deep nesting and subtle mismatches
     deep_ok = "(" * 1000 + "[" * 1000 + "{" * 1000 + "}" * 1000 + "]" * 1000 + ")" * 1000
     deep_bad_mid = "(" * 1000 + "[" * 999 + "{" + "}" + "]" * 1000 + ")" * 1000
     deep_bad_end = "(" * 1000 + "[" * 1000 + "]" * 1000 + ")" * 999 + "]"
@@ -77,35 +64,82 @@ def main() -> None:
         "([{}])([{}])[({})]{[(])}",
     ])
 
-    # Case 04: random mixed 50 cases
-    c4 = []
+    # 04: all-open, all-close, wrong-order crosses (detects naive counter-only bug!)
+    write_case(out_dir, "04", [
+        "(" * 200,
+        ")" * 200,
+        "([)]" * 50,
+        "{[}]" * 50,
+        "(()]" + "[]" * 10,
+        "({)}" + "()" * 10,
+        "(([]{}))" * 20,
+        "(([]{})" + ")",
+        "([{()}])",
+        "([{())}])",
+    ])
+
+    # 05: alternating valid & single-swap invalid (T=30)
+    c5 = []
+    for i in range(30):
+        s = list(gen_valid(rng.randint(20, 200), rng))
+        if i % 2 == 1:
+            pos = rng.randrange(len(s) - 1)
+            if s[pos] != s[pos + 1]:
+                s[pos], s[pos + 1] = s[pos + 1], s[pos]
+            else:
+                s[pos] = ")" if s[pos] != ")" else "("
+        c5.append("".join(s))
+    write_case(out_dir, "05", c5)
+
+    # 06: random mixed 50 cases
+    c6 = []
     for _ in range(50):
         n_pairs = rng.randint(5, 500)
         s = list(gen_valid(n_pairs, rng))
         mode = rng.randint(0, 3)
         if mode == 1:
-            # flip one character to mismatch
             idx = rng.randrange(len(s))
             s[idx] = rng.choice("()[]{}")
         elif mode == 2:
-            # swap two adjacent differing brackets
             for i in range(len(s) - 1):
                 if s[i] != s[i + 1]:
                     s[i], s[i + 1] = s[i + 1], s[i]
                     break
         elif mode == 3:
-            # delete one char
             s.pop(rng.randrange(len(s)))
-        c4.append("".join(s))
-    write_case(out_dir, "04", c4)
+        c6.append("".join(s))
+    write_case(out_dir, "06", c6)
 
-    # Case 05: large stress test (total length ~ 400,000)
-    big1 = gen_valid(50000, rng)
-    big2 = list(gen_valid(50000, rng))
+    # 07: max T=100 boundary
+    c7 = []
+    for i in range(100):
+        s = list(gen_valid(rng.randint(10, 300), rng))
+        if i % 3 == 0:
+            s.append(rng.choice("([{"))
+        elif i % 3 == 1:
+            s.insert(0, rng.choice(")]}"))
+        c7.append("".join(s))
+    write_case(out_dir, "07", c7)
+
+    # 08: long valid + mid-corrupted (sum ~ 100KB)
+    v8a = gen_valid(25000, rng)
+    v8b = list(gen_valid(25000, rng))
+    mid = len(v8b) // 2
+    v8b[mid] = "}" if v8b[mid] != "}" else "]"
+    write_case(out_dir, "08", [v8a, "".join(v8b)])
+
+    # 09: max single string length 100000 x 2 (deep stack, ~200KB)
+    s9a = "(" * 50000 + ")" * 50000
+    s9b = "[" * 49999 + "{}" + "]" * 49999  # valid 100000
+    write_case(out_dir, "09", [s9a, s9b])
+
+    # 10: large stress test (4 strings, total ~220KB)
+    big1 = gen_valid(27500, rng)
+    big2 = list(gen_valid(27500, rng))
     big2[-1] = ")" if big2[-1] != ")" else "]"
-    big3 = "(" * 50000 + ")" * 50000
-    big4 = "[" * 49999 + "{}" + "]" * 50000
-    write_case(out_dir, "05", [big1, "".join(big2), big3, big4])
+    big3 = "(" * 27500 + ")" * 27500
+    big4 = "[" * 27499 + "{}" + "]" * 27500
+    write_case(out_dir, "10", [big1, "".join(big2), big3, big4])
 
 
 if __name__ == "__main__":

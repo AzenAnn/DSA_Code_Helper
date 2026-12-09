@@ -1,0 +1,16 @@
+5 15
+isEmpty
+isFull
+deleteFront
+deleteLast
+getFront
+getRear
+insertFront 0
+getFront
+getRear
+deleteFront
+deleteFront
+deleteLast
+getFront
+getRear
+isEmpty

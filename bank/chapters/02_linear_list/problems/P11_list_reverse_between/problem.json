@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "02_linear_list/P11_list_reverse_between",
+  "code": "P0211",
+  "title": "反转单链表指定区间 [left, right]",
+  "difficulty": "medium",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K02-02"
+  ],
+  "source": "力扣 92",
+  "judge_mode": "function",
+  "languages": [
+    "cpp"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": "harness/driver.cpp",
+      "target_filename": "solution.cpp"
+    }
+  }
+}

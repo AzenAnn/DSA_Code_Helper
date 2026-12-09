@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础样例 N=6（4组解）", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "极小边界 N=1（仅1组解）", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "无解边界 N=2", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "无解边界 N=3", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "解数不足 3 个边界 N=4（2组解）", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "小规模检验 N=5（10组解）", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "经典八皇后 N=8（92组解）", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "中等规模 N=10（724组解）", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "较大规模 N=12（14200组解）", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "最大规模性能测试 N=13（73712组解）", "visibility": "status_only" }
+]

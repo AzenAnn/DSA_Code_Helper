@@ -1,0 +1,71 @@
+70
+put 13 7
+put 782 107
+put 1551 207
+put 2320 307
+put 3089 407
+put 3858 507
+remove 782
+remove 1551
+get 13
+get 782
+get 1551
+get 2320
+get 3089
+get 3858
+put 13 7
+put 1022 107
+put 2031 207
+put 3040 307
+put 4049 407
+put 5058 507
+remove 1022
+remove 2031
+get 13
+get 1022
+get 2031
+get 3040
+get 4049
+get 5058
+put 13 7
+put 10020 107
+put 20027 207
+put 30034 307
+put 40041 407
+put 50048 507
+remove 10020
+remove 20027
+get 13
+get 10020
+get 20027
+get 30034
+get 40041
+get 50048
+put 13 7
+put 20024 107
+put 40035 207
+put 60046 307
+put 80057 407
+put 100068 507
+remove 20024
+remove 40035
+get 13
+get 20024
+get 40035
+get 60046
+get 80057
+get 100068
+put 13 7
+put 65550 107
+put 131087 207
+put 196624 307
+put 262161 407
+put 327698 507
+remove 65550
+remove 131087
+get 13
+get 65550
+get 131087
+get 196624
+get 262161
+get 327698

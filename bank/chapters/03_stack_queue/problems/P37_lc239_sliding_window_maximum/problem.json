@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "03_stack_queue/P37_lc239_sliding_window_maximum",
+  "code": "P0337",
+  "title": "滑动窗口最大值",
+  "source": "力扣 239 滑动窗口最大值 (https://leetcode.cn/problems/sliding-window-maximum/)",
+  "difficulty": "hard",
+  "exam_frequency": "medium",
+  "knowledge_points": [
+    "K03-03"
+  ],
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

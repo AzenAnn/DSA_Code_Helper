@@ -65,22 +65,80 @@ def main() -> None:
         " ".join(["1000000000"] * 100),
     ])
 
-    # 05: large scale 2000 lines, ~60k ints total
-    c05 = []
+    # 05: single line, all zeros, negative zero traps, 1-element extremes
+    write_case(out_dir, "05", [
+        "0",
+        "-1000000000",
+        "1000000000",
+        "-1 1",
+        "-1000000000 1000000000",
+        "  0   0   0  ",
+        "-1 -1 -1",
+        "1 2 2",
+    ])
+
+    # 06: very long single line (5000 ints) + empty lines around
+    nums06 = avoid_halfway_tie([rng.randint(-1_000_000_000, 1_000_000_000) for _ in range(5000)])
+    write_case(out_dir, "06", [
+        "",
+        " ".join(str(x) for x in nums06),
+        "   ",
+    ])
+
+    # 07: dense empty / whitespace lines interspersed (anti cin >> ws)
+    c07 = []
+    for i in range(200):
+        if i % 3 == 0:
+            c07.append("")
+        elif i % 3 == 1:
+            c07.append(" " * ((i % 7) + 1) + ("\t" if i % 2 == 0 else ""))
+        else:
+            nums = avoid_halfway_tie([rng.randint(-5000, 5000) for _ in range(rng.randint(1, 8))])
+            c07.append("  " + "   ".join(str(x) for x in nums) + "  ")
+    write_case(out_dir, "07", c07)
+
+    # 08: cancellation & large sum precision (500 lines)
+    c08 = []
+    for i in range(500):
+        if i % 5 == 0:
+            half = [rng.randint(500_000_000, 1_000_000_000) for _ in range(6)]
+            nums = half + [-x for x in half]
+            rng.shuffle(nums)
+        else:
+            k = rng.randint(3, 15)
+            nums = avoid_halfway_tie([rng.randint(-1_000_000_000, 1_000_000_000) for _ in range(k)])
+        c08.append(" ".join(str(x) for x in nums))
+    write_case(out_dir, "08", c08)
+
+    # 09: mixed format random stress (1200 lines)
+    c09 = []
+    for i in range(1200):
+        if i % 25 == 0:
+            c09.append("")
+        elif i % 25 == 1:
+            c09.append("   \t   ")
+        else:
+            k = rng.randint(1, 20)
+            nums = avoid_halfway_tie([rng.randint(-100_000, 100_000) for _ in range(k)])
+            sep = "  " if i % 4 == 0 else " "
+            c09.append((" " if i % 3 == 0 else "") + sep.join(str(x) for x in nums))
+    write_case(out_dir, "09", c09)
+
+    # 10: large scale 2000 lines (~16000 ints, compact <= 200KB)
+    c10 = []
     for i in range(2000):
         if i % 40 == 0:
-            c05.append("")
+            c10.append("")
         elif i % 40 == 1:
-            c05.append("    ")
+            c10.append("    ")
         else:
-            k = rng.randint(1, 60)
-            nums = [rng.randint(-1_000_000_000, 1_000_000_000) for _ in range(k)]
-            nums = avoid_halfway_tie(nums)
-            sep = "  " if i % 3 == 0 else " "
-            prefix = "  " if i % 5 == 0 else ""
-            suffix = "   " if i % 7 == 0 else ""
-            c05.append(prefix + sep.join(str(v) for v in nums) + suffix)
-    write_case(out_dir, "05", c05)
+            k = rng.randint(1, 15)
+            nums = avoid_halfway_tie([rng.randint(-1_000_000_000, 1_000_000_000) for _ in range(k)])
+            sep = "  " if i % 5 == 0 else " "
+            prefix = "  " if i % 7 == 0 else ""
+            suffix = "  " if i % 11 == 0 else ""
+            c10.append(prefix + sep.join(str(v) for v in nums) + suffix)
+    write_case(out_dir, "10", c10)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础大整数乘法样例", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "乘数为零输出单个0", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "全零与前导零边界", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "十的幂次与前导零输入", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "单一位数乘千位大数", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "大量前导零与特殊因子", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "中等不等长随机大数相乘", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "500位全1平方连续进位", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "1000位全9相乘极限进位", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "满规模千位随机大数相乘", "visibility": "status_only" }
+]

@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础小图含重边（洛谷经典模型）", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "单顶点无边边界 (n=1, m=0)", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "非连通图与不可达点输出 0", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "大量重边与自环混合图", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "串联菱形指数级最短路取模", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "完全分层无向图高计数取模", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "二维网格图最短路组合数计数", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "长链与旁路捷径混合测试", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "中等随机稀疏图含非连通分量", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模图压力测试", "visibility": "status_only" }
+]

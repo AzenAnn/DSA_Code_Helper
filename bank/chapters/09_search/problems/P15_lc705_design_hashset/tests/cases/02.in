@@ -1,0 +1,10 @@
+9
+contains 0
+remove 0
+remove 1000000
+add 42
+add 42
+remove 42
+contains 42
+remove 42
+contains 42

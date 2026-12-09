@@ -25,21 +25,38 @@ def main() -> None:
     # 02: both empty
     write_case(out_dir, "02", [], [])
 
-    # 03: one empty
+    # 03: A empty, B non-empty
     write_case(out_dir, "03", [], [-10, 0, 0, 5, 99])
 
-    # 04: duplicates, negatives, disjoint ranges
+    # 04: A non-empty, B empty
+    write_case(out_dir, "04", [-1000000000, 0, 1000000000], [])
+
+    # 05: duplicates, negatives, disjoint ranges
     write_case(
         out_dir,
-        "04",
+        "05",
         [-1000000000, -50, -50, -1, 0, 0, 0, 7],
         [7, 7, 100, 200, 1000000000, 1000000000],
     )
 
-    # 05: large scale n = 100000, m = 100000
-    a05 = sorted(rng.randint(-1_000_000_000, 1_000_000_000) for _ in range(100_000))
-    b05 = sorted(rng.randint(-1_000_000_000, 1_000_000_000) for _ in range(100_000))
-    write_case(out_dir, "05", a05, b05)
+    # 06: extreme imbalance (n=1, m=5000) with duplicates
+    write_case(out_dir, "06", [500], [i // 5 for i in range(5000)])
+
+    # 07: perfectly interleaved evens & odds
+    write_case(out_dir, "07", [2 * i for i in range(5000)], [2 * i + 1 for i in range(5000)])
+
+    # 08: completely disjoint (all of A > all of B)
+    write_case(out_dir, "08", list(range(10000, 20000)), list(range(-10000, 0)))
+
+    # 09: large full-range random (n=10000, m=10000, ~215KB)
+    a09 = sorted(rng.randint(-1_000_000_000, 1_000_000_000) for _ in range(10000))
+    b09 = sorted(rng.randint(-1_000_000_000, 1_000_000_000) for _ in range(10000))
+    write_case(out_dir, "09", a09, b09)
+
+    # 10: large scale n=25000, m=25000 (compact <= 230KB)
+    a10 = sorted(rng.randint(-999, 999) for _ in range(25000))
+    b10 = sorted(rng.randint(-999, 999) for _ in range(25000))
+    write_case(out_dir, "10", a10, b10)
 
 
 if __name__ == "__main__":

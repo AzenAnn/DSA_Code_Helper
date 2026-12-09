@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "01_stl_simulation/P67_lc2349_design_a_number_contai",
+  "code": "P0167",
+  "title": "设计数字容器系统",
+  "difficulty": "medium",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K01-02",
+    "K01-03"
+  ],
+  "source": "力扣 2349 (https://leetcode.cn/problems/design-a-number-container-system/)",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

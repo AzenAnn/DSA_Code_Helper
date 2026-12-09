@@ -1,0 +1,301 @@
+3 300
+isEmpty 2
+peek 1
+peek 1
+pop 1
+push 2 7
+peek 0
+push 1 7
+push 0 35
+push 2 21
+pop 0
+push 0 32
+push 2 20
+push 2 3
+pop 0
+pop 2
+push 0 33
+pop 2
+push 0 43
+push 0 22
+push 2 47
+pop 0
+peek 2
+push 1 28
+pop 1
+push 0 31
+peek 0
+pop 2
+push 2 29
+push 1 34
+push 2 43
+peek 0
+pop 1
+isEmpty 0
+pop 1
+push 2 31
+isEmpty 1
+push 1 41
+push 1 5
+pop 1
+push 1 11
+push 2 16
+push 2 29
+isEmpty 1
+push 0 37
+peek 0
+pop 1
+peek 2
+push 1 42
+pop 0
+push 0 6
+pop 0
+push 1 46
+push 1 45
+pop 0
+isEmpty 1
+peek 0
+pop 2
+pop 0
+push 1 44
+peek 0
+pop 2
+push 1 16
+push 2 44
+push 2 29
+push 2 43
+pop 0
+push 0 13
+push 0 16
+pop 2
+push 2 16
+pop 1
+push 2 35
+push 1 21
+pop 1
+push 0 46
+push 1 27
+pop 0
+push 2 8
+pop 1
+peek 0
+isEmpty 1
+peek 1
+pop 2
+pop 0
+pop 2
+push 0 38
+pop 0
+pop 1
+push 2 40
+isEmpty 0
+isEmpty 1
+push 0 37
+push 0 6
+isEmpty 0
+push 1 24
+push 2 40
+push 1 29
+pop 1
+push 2 45
+pop 2
+isEmpty 1
+push 1 39
+push 1 47
+peek 0
+push 2 2
+push 2 26
+pop 2
+isEmpty 0
+pop 0
+push 2 48
+push 2 17
+pop 0
+push 0 11
+peek 1
+push 1 0
+peek 0
+push 2 28
+peek 2
+push 0 1
+pop 2
+push 0 41
+pop 1
+peek 1
+pop 2
+pop 2
+peek 2
+pop 0
+peek 0
+push 2 16
+push 2 50
+push 2 30
+push 2 28
+push 1 25
+isEmpty 2
+push 1 45
+pop 0
+pop 0
+push 2 14
+pop 1
+push 0 3
+isEmpty 2
+pop 1
+pop 2
+pop 1
+push 0 24
+pop 1
+pop 1
+push 0 24
+pop 0
+pop 0
+push 2 38
+push 2 36
+push 2 49
+push 2 34
+push 2 39
+pop 1
+push 1 46
+push 2 28
+push 0 18
+push 2 33
+push 2 17
+push 2 22
+peek 2
+pop 2
+pop 2
+push 1 21
+pop 1
+pop 1
+push 0 34
+isEmpty 0
+push 2 37
+isEmpty 1
+push 0 49
+push 1 41
+peek 2
+pop 0
+push 0 5
+peek 2
+push 1 10
+push 0 50
+peek 0
+push 2 22
+push 2 32
+push 1 20
+push 0 15
+push 1 4
+push 0 7
+push 1 2
+pop 1
+push 2 46
+pop 2
+isEmpty 0
+push 1 14
+pop 0
+push 2 15
+peek 0
+pop 1
+push 0 40
+push 1 40
+isEmpty 0
+pop 2
+pop 0
+push 0 41
+push 2 36
+isEmpty 2
+pop 1
+isEmpty 1
+push 1 15
+peek 1
+pop 0
+isEmpty 2
+pop 0
+peek 0
+push 0 16
+push 0 34
+peek 0
+pop 0
+push 0 45
+push 2 31
+pop 0
+push 0 17
+pop 2
+pop 0
+push 1 38
+push 0 13
+push 1 19
+pop 1
+pop 1
+push 2 13
+push 1 47
+isEmpty 0
+peek 1
+isEmpty 2
+pop 1
+push 2 21
+push 1 17
+peek 2
+push 0 7
+pop 1
+pop 2
+push 0 3
+peek 1
+peek 0
+push 1 36
+pop 1
+peek 2
+peek 1
+isEmpty 2
+push 0 22
+pop 0
+pop 2
+push 2 12
+push 0 19
+push 2 36
+push 2 45
+pop 2
+push 2 19
+push 0 46
+isEmpty 2
+push 2 48
+push 2 0
+push 2 36
+push 1 35
+push 0 11
+pop 2
+isEmpty 2
+push 2 18
+peek 2
+peek 1
+peek 1
+pop 0
+peek 1
+push 1 18
+push 2 9
+push 2 6
+pop 2
+isEmpty 0
+push 2 2
+push 2 24
+push 1 8
+isEmpty 0
+peek 0
+push 2 13
+push 1 46
+push 2 29
+isEmpty 0
+push 1 7
+push 0 16
+peek 1
+push 1 3
+peek 1
+pop 1
+peek 1
+pop 0
+isEmpty 0
+push 0 31
+pop 1
+peek 1
+pop 1
+push 2 1

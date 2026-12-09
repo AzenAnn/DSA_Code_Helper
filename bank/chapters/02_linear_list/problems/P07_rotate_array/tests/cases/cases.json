@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础循环左移（n=7, p=3）", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "p > n 需取模（n=5, p=7）", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "p = 0 不移动边界", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "p 为 n 的整数倍", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "单元素数组配超大 p", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "p = n - 1（等价循环右移 1 位）", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "负数与 32 位整型极值", "visibility": "hint" },
+  { "id": "08", "score": 10, "label": "超大 p 值防超时（p=10^9）", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大规模奇数长度与大质数 p", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "满规模性能测试（n=50000）", "visibility": "status_only" }
+]

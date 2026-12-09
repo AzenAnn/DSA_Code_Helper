@@ -1,0 +1,12 @@
+11
+addAtHead 42
+get 0
+deleteAtIndex 0
+get 0
+addAtTail 77
+get 0
+deleteAtIndex 1
+deleteAtIndex 0
+get 0
+addAtIndex 0 99
+get 0

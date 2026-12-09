@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "01_stl_simulation/P20_luogu_p5015",
+  "code": "P0120",
+  "title": "标题统计",
+  "source": "洛谷 P5015 [NOIP 2018 普及组] 标题统计 (https://www.luogu.com.cn/problem/P5015)",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K01-01"
+  ],
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 128,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

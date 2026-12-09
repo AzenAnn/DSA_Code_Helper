@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础多分支汇合 DAG", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "单任务无依赖边界 (n=1, m=0)", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "全并行无依赖（取最大耗时）", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "纯串行任务链（取耗时总和）", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "重复依赖边与多连通分量 DAG", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "乱序编号菱形关键路径切换", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "大耗时链防 32 位溢出 (long long)", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "中等随机乱序编号 DAG", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "多子工程复杂 DAG", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模 DAG 压力测试", "visibility": "status_only" }
+]

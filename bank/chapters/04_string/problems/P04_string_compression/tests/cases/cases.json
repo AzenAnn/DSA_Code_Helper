@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础压缩样例", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "压缩等长保持原串边界", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "单字符最短串边界", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "压缩后变长输出原串", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "大小写敏感交替压缩", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "全不相邻最坏膨胀情况", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "超长单字符多位数计数", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "中等长度精确等长临界点", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "20万长度不可压缩大串", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "20万长度多级游程压测", "visibility": "status_only" }
+]

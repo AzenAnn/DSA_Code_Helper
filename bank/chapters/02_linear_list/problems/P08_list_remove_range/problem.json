@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "02_linear_list/P08_list_remove_range",
+  "code": "P0208",
+  "title": "删除单链表值在 [mink, maxk] 内的结点",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K02-02"
+  ],
+  "source": "课件 2.2.6 / 力扣 203",
+  "judge_mode": "function",
+  "languages": [
+    "cpp"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": "harness/driver.cpp",
+      "target_filename": "solution.cpp"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础有环链表（pos=1）", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "基础无环链表（pos=-1）", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "空链表边界（n=0）", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "单结点无环链表", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "单结点自环（n=1, pos=0）", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "全链表成环（表头即入口）", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "尾结点自环（环长为 1）", "visibility": "hint" },
+  { "id": "08", "score": 10, "label": "全表相同结点值（测地址判重）", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "长链尾短环（n=30000, pos=29990）", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模有环链表（n=45000, pos=12345）", "visibility": "status_only" }
+]

@@ -1,0 +1,16 @@
+15
+push 1
+push 2
+push 3
+pop
+push 4
+push 5
+pop
+pop
+pop
+empty
+pop
+empty
+push 10
+peek
+pop

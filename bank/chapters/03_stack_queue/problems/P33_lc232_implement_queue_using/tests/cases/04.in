@@ -1,0 +1,10 @@
+9
+push -1000000000
+push 0
+push 1000000000
+peek
+pop
+pop
+peek
+pop
+pop

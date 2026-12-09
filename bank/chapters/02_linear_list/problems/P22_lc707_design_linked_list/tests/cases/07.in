@@ -1,0 +1,15 @@
+14
+addAtHead -1000000000
+addAtTail 1000000000
+addAtIndex 1 0
+addAtIndex -100000 -999999999
+addAtIndex 4 999999999
+addAtIndex 100000 123
+get 0
+get 1
+get 2
+get 3
+get 4
+get 5
+deleteAtIndex 2
+get 2

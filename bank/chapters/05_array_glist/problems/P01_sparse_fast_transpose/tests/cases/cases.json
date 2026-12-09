@@ -1,7 +1,62 @@
 [
-  { "id": "01", "score": 20, "label": "基础稀疏矩阵样例", "visibility": "hint" },
-  { "id": "02", "score": 20, "label": "全零矩阵 t=0 边界", "visibility": "hint" },
-  { "id": "03", "score": 20, "label": "单行/单列与极值元素", "visibility": "hint" },
-  { "id": "04", "score": 20, "label": "多列空缺与同列多非零元", "visibility": "status_only" },
-  { "id": "05", "score": 20, "label": "1e5x1e5 与 2e5 非零元性能测试", "visibility": "status_only" }
+  {
+    "id": "01",
+    "score": 10,
+    "label": "基础稀疏矩阵样例",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "全零矩阵 t=0 边界",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "单列矩阵与极值元素",
+    "visibility": "full"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "单行矩阵与 1x1 最小边界",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "主对角与反对角矩阵稳定性验证",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "稠密小矩阵全非零元转置（20x30）",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "多列空缺与同列多非零元（500x1000, t=1200）",
+    "visibility": "hint"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "极宽矩阵反 O(cols*t) 压测（rows=50, cols=100000, t=12000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "大规模全值域稀疏转置（1e5x1e5, t=10000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "1e5x1e5 快速转置综合性能压测（t=14000）",
+    "visibility": "status_only"
+  }
 ]

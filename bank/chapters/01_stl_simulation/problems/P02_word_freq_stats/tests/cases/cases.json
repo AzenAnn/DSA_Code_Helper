@@ -1,7 +1,62 @@
 [
-  { "id": "01", "score": 15, "label": "基础多行文本与标点大小写", "visibility": "full" },
-  { "id": "02", "score": 20, "label": "特殊分隔符（连字符/数字/撇号/文件尾无换行）", "visibility": "hint" },
-  { "id": "03", "score": 20, "label": "无有效单词边界（EMPTY）", "visibility": "hint" },
-  { "id": "04", "score": 20, "label": "K 大于不同单词数与大量同频字典序", "visibility": "hint" },
-  { "id": "05", "score": 25, "label": "大规模文本性能测试（约30万字符）", "visibility": "status_only" }
+  {
+    "id": "01",
+    "score": 10,
+    "label": "基础多行文本与标点大小写",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "特殊分隔符（连字符/数字/撇号/文件尾无换行）",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "无有效单词边界（EMPTY）",
+    "visibility": "full"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "K 大于不同单词数与大量同频字典序",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "K=1 边界与全大小写混合归并",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "单字母词与超长单词（长度 1000）",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "跨行断词与密集噪声标点测试",
+    "visibility": "hint"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "中等规模同频词典排序压测（约 60KB）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "多样词汇 Zipf 分布测试（约 140KB）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "大规模文本性能测试（约 210KB）",
+    "visibility": "status_only"
+  }
 ]

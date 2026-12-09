@@ -1,0 +1,62 @@
+[
+  {
+    "id": "01",
+    "score": 10,
+    "label": "样例旋转数组定位与查找",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "单元素数组边界 (n=1)",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "两元素旋转数组边界 (mid==l 检验)",
+    "visibility": "hint"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "完全未旋转有序数组 (k=0)",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "右旋 1 位拐点在下标 1",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "右旋 n-1 位拐点在末尾",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "负数与极值边界查询",
+    "visibility": "status_only"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "拐点附近密集查询 (n=500, q=200)",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "大值域压力测试 (n=10000, q=10000)",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "高查询量性能测试 (n=25000, q=12000)",
+    "visibility": "status_only"
+  }
+]

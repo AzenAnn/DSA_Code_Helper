@@ -15,21 +15,42 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     rng = random.Random(20260801)
 
-    # 01: 基础含重复元素
+    # 01: basic with duplicates
     write_case(out_dir, "01", 9, 4, [3, 2, 3, 1, 2, 4, 5, 5, 6])
 
-    # 02: 边界与负数（求最小元素 k = n）
+    # 02: negatives & extremes
     arr2 = [-1000000000, 1000000000, 0, -5, 7, -5, 42, -999999999]
     write_case(out_dir, "02", len(arr2), len(arr2) - 1, arr2)
 
-    # 03: 已排序且大量重复元素（反制朴素首元素基准快排）
-    arr3 = [i // 400 - 25 for i in range(20000)]
-    write_case(out_dir, "03", len(arr3), 12345, arr3)
+    # 03: n=1 single element boundary
+    write_case(out_dir, "03", 1, 1, [-1000000000])
 
-    # 04: 大规模随机性能测试
-    n4 = 100000
-    arr4 = [rng.randint(-10**9, 10**9) for _ in range(n4)]
-    write_case(out_dir, "04", n4, 37219, arr4)
+    # 04: strictly ascending (anti naive first-pivot quickselect)
+    arr4 = list(range(-10000, 10000))
+    write_case(out_dir, "04", len(arr4), 10000, arr4)
+
+    # 05: sorted with heavy duplicates
+    arr5 = [i // 400 - 25 for i in range(20000)]
+    write_case(out_dir, "05", len(arr5), 12345, arr5)
+
+    # 06: organ-pipe array (ascending then descending), median query
+    arr6 = list(range(1, 15001)) + list(range(15000, 0, -1))
+    write_case(out_dir, "06", len(arr6), 15000, arr6)
+
+    # 07: only two distinct values (n=50000, kills 2-way partition)
+    arr7 = [rng.choice([0, 1]) for _ in range(50000)]
+    write_case(out_dir, "07", len(arr7), 25000, arr7)
+
+    # 08: all identical values (n=100000, ~200KB, ultimate 3-way partition test)
+    write_case(out_dir, "08", 100000, 50000, [7] * 100000)
+
+    # 09: large full-range random (n=21000, ~220KB)
+    arr9 = [rng.randint(-10**9, 10**9) for _ in range(21000)]
+    write_case(out_dir, "09", 21000, 7891, arr9)
+
+    # 10: large scale O(n) stress test (n=55000, compact <= 220KB)
+    arr10 = [rng.randint(-99, 99) for _ in range(55000)]
+    write_case(out_dir, "10", 55000, 27182, arr10)
 
 
 if __name__ == "__main__":

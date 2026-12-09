@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "经典样例模型（中转点逐步解锁更新最短路）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "端点未修复与同点自查边界（x==y 时仍需 t>=t_x）",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "多村庄同时刻修复（t_i 含大量相等值）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "零时刻全修复静态多源最短路",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "永久不连通分量判定（全修复仍为 -1）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "链式倒序修复（中间点最后修复才打通）",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "中等稠密图多阶段查询（N=80, M=1500, Q=3000）",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "大规模多阶段解锁图（N=150, M=4000, Q=5000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "满点数稀疏图高频查询（N=200, M=2000, Q=8000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "满点数稠密图综合压测（N=200, M=6000, Q=5000）",
+      "visibility": "status_only"
+    }
+  ]
+}

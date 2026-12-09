@@ -1,0 +1,529 @@
+12 528
+insertFront 0
+getFront
+getRear
+insertFront 1
+insertFront 2
+insertFront 3
+getFront
+getRear
+insertFront 4
+insertFront 5
+insertFront 6
+getFront
+getRear
+insertFront 7
+insertFront 8
+insertFront 9
+getFront
+getRear
+insertFront 10
+deleteLast
+insertFront 11
+deleteLast
+insertFront 12
+getFront
+getRear
+deleteLast
+insertFront 13
+deleteLast
+insertFront 14
+deleteLast
+insertFront 15
+getFront
+getRear
+deleteLast
+insertFront 16
+deleteLast
+insertFront 17
+deleteLast
+insertFront 18
+getFront
+getRear
+deleteLast
+insertFront 19
+deleteLast
+insertFront 20
+deleteLast
+insertFront 21
+getFront
+getRear
+deleteLast
+insertFront 22
+deleteLast
+insertFront 23
+deleteLast
+insertFront 24
+getFront
+getRear
+deleteLast
+insertFront 25
+deleteLast
+insertFront 26
+deleteLast
+insertFront 27
+getFront
+getRear
+deleteLast
+insertFront 28
+deleteLast
+insertFront 29
+deleteLast
+insertFront 30
+getFront
+getRear
+deleteLast
+insertFront 31
+deleteLast
+insertFront 32
+deleteLast
+insertFront 33
+getFront
+getRear
+deleteLast
+insertFront 34
+deleteLast
+insertFront 35
+deleteLast
+insertFront 36
+getFront
+getRear
+deleteLast
+insertFront 37
+deleteLast
+insertFront 38
+deleteLast
+insertFront 39
+getFront
+getRear
+deleteLast
+insertFront 40
+deleteLast
+insertFront 41
+deleteLast
+insertFront 42
+getFront
+getRear
+deleteLast
+insertFront 43
+deleteLast
+insertFront 44
+deleteLast
+insertFront 45
+getFront
+getRear
+deleteLast
+insertFront 46
+deleteLast
+insertFront 47
+deleteLast
+insertFront 48
+getFront
+getRear
+deleteLast
+insertFront 49
+deleteLast
+insertFront 50
+deleteLast
+insertFront 51
+getFront
+getRear
+deleteLast
+insertFront 52
+deleteLast
+insertFront 53
+deleteLast
+insertFront 54
+getFront
+getRear
+deleteLast
+insertFront 55
+deleteLast
+insertFront 56
+deleteLast
+insertFront 57
+getFront
+getRear
+deleteLast
+insertFront 58
+deleteLast
+insertFront 59
+deleteLast
+insertFront 60
+getFront
+getRear
+deleteLast
+insertFront 61
+deleteLast
+insertFront 62
+deleteLast
+insertFront 63
+getFront
+getRear
+deleteLast
+insertFront 64
+deleteLast
+insertFront 65
+deleteLast
+insertFront 66
+getFront
+getRear
+deleteLast
+insertFront 67
+deleteLast
+insertFront 68
+deleteLast
+insertFront 69
+getFront
+getRear
+deleteLast
+insertFront 70
+deleteLast
+insertFront 71
+deleteLast
+insertFront 72
+getFront
+getRear
+deleteLast
+insertFront 73
+deleteLast
+insertFront 74
+deleteLast
+insertFront 75
+getFront
+getRear
+deleteLast
+insertFront 76
+deleteLast
+insertFront 77
+deleteLast
+insertFront 78
+getFront
+getRear
+deleteLast
+insertFront 79
+deleteLast
+insertFront 80
+deleteLast
+insertFront 81
+getFront
+getRear
+deleteLast
+insertFront 82
+deleteLast
+insertFront 83
+deleteLast
+insertFront 84
+getFront
+getRear
+deleteLast
+insertFront 85
+deleteLast
+insertFront 86
+deleteLast
+insertFront 87
+getFront
+getRear
+deleteLast
+insertFront 88
+deleteLast
+insertFront 89
+deleteLast
+insertFront 90
+getFront
+getRear
+deleteLast
+insertFront 91
+deleteLast
+insertFront 92
+deleteLast
+insertFront 93
+getFront
+getRear
+deleteLast
+insertFront 94
+deleteLast
+insertFront 95
+deleteLast
+insertFront 96
+getFront
+getRear
+deleteLast
+insertFront 97
+deleteLast
+insertFront 98
+deleteLast
+insertFront 99
+getFront
+getRear
+deleteLast
+insertFront 100
+deleteLast
+insertFront 101
+deleteLast
+insertFront 102
+getFront
+getRear
+deleteLast
+insertFront 103
+deleteLast
+insertFront 104
+deleteLast
+insertFront 105
+getFront
+getRear
+deleteLast
+insertFront 106
+deleteLast
+insertFront 107
+deleteLast
+insertFront 108
+getFront
+getRear
+deleteLast
+insertFront 109
+deleteLast
+insertFront 110
+deleteLast
+insertFront 111
+getFront
+getRear
+deleteLast
+insertFront 112
+deleteLast
+insertFront 113
+deleteLast
+insertFront 114
+getFront
+getRear
+deleteLast
+insertFront 115
+deleteLast
+insertFront 116
+deleteLast
+insertFront 117
+getFront
+getRear
+deleteLast
+insertFront 118
+deleteLast
+insertFront 119
+deleteLast
+insertFront 120
+getFront
+getRear
+deleteLast
+insertFront 121
+deleteLast
+insertFront 122
+deleteLast
+insertFront 123
+getFront
+getRear
+deleteLast
+insertFront 124
+deleteLast
+insertFront 125
+deleteLast
+insertFront 126
+getFront
+getRear
+deleteLast
+insertFront 127
+deleteLast
+insertFront 128
+deleteLast
+insertFront 129
+getFront
+getRear
+deleteLast
+insertFront 130
+deleteLast
+insertFront 131
+deleteLast
+insertFront 132
+getFront
+getRear
+deleteLast
+insertFront 133
+deleteLast
+insertFront 134
+deleteLast
+insertFront 135
+getFront
+getRear
+deleteLast
+insertFront 136
+deleteLast
+insertFront 137
+deleteLast
+insertFront 138
+getFront
+getRear
+deleteLast
+insertFront 139
+deleteLast
+insertFront 140
+deleteLast
+insertFront 141
+getFront
+getRear
+deleteLast
+insertFront 142
+deleteLast
+insertFront 143
+deleteLast
+insertFront 144
+getFront
+getRear
+deleteLast
+insertFront 145
+deleteLast
+insertFront 146
+deleteLast
+insertFront 147
+getFront
+getRear
+deleteLast
+insertFront 148
+deleteLast
+insertFront 149
+deleteLast
+insertFront 150
+getFront
+getRear
+deleteLast
+insertFront 151
+deleteLast
+insertFront 152
+deleteLast
+insertFront 153
+getFront
+getRear
+deleteLast
+insertFront 154
+deleteLast
+insertFront 155
+deleteLast
+insertFront 156
+getFront
+getRear
+deleteLast
+insertFront 157
+deleteLast
+insertFront 158
+deleteLast
+insertFront 159
+getFront
+getRear
+deleteLast
+insertFront 160
+deleteLast
+insertFront 161
+deleteLast
+insertFront 162
+getFront
+getRear
+deleteLast
+insertFront 163
+deleteLast
+insertFront 164
+deleteLast
+insertFront 165
+getFront
+getRear
+deleteLast
+insertFront 166
+deleteLast
+insertFront 167
+deleteLast
+insertFront 168
+getFront
+getRear
+deleteLast
+insertFront 169
+deleteLast
+insertFront 170
+deleteLast
+insertFront 171
+getFront
+getRear
+deleteLast
+insertFront 172
+deleteLast
+insertFront 173
+deleteLast
+insertFront 174
+getFront
+getRear
+deleteLast
+insertFront 175
+deleteLast
+insertFront 176
+deleteLast
+insertFront 177
+getFront
+getRear
+deleteLast
+insertFront 178
+deleteLast
+insertFront 179
+deleteLast
+insertFront 180
+getFront
+getRear
+deleteLast
+insertFront 181
+deleteLast
+insertFront 182
+deleteLast
+insertFront 183
+getFront
+getRear
+deleteLast
+insertFront 184
+deleteLast
+insertFront 185
+deleteLast
+insertFront 186
+getFront
+getRear
+deleteLast
+insertFront 187
+deleteLast
+insertFront 188
+deleteLast
+insertFront 189
+getFront
+getRear
+deleteLast
+insertFront 190
+deleteLast
+insertFront 191
+deleteLast
+insertFront 192
+getFront
+getRear
+deleteLast
+insertFront 193
+deleteLast
+insertFront 194
+deleteLast
+insertFront 195
+getFront
+getRear
+deleteLast
+insertFront 196
+deleteLast
+insertFront 197
+deleteLast
+insertFront 198
+getFront
+getRear
+deleteLast
+insertFront 199
+deleteLast
+isFull
+isEmpty
+getFront
+getRear

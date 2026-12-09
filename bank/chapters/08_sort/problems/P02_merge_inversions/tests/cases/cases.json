@@ -1,26 +1,62 @@
 [
   {
     "id": "01",
-    "score": 20,
+    "score": 10,
     "label": "基础含重复值逆序对测试",
     "visibility": "full"
   },
   {
     "id": "02",
-    "score": 25,
+    "score": 10,
     "label": "全相等零逆序边界测试",
-    "visibility": "hint"
+    "visibility": "full"
   },
   {
     "id": "03",
-    "score": 25,
-    "label": "中等规模含负数与重复元素测试",
-    "visibility": "hint"
+    "score": 10,
+    "label": "单元素与已升序零逆序边界",
+    "visibility": "full"
   },
   {
     "id": "04",
-    "score": 30,
-    "label": "大规模严格降序防 int 溢出测试 (n=70000)",
+    "score": 10,
+    "label": "负数极值与局部重复降序测试",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "中等规模含负数与重复元素测试（n=5000）",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "两段有序块拼接最大跨段逆序（n=20000）",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "锯齿交替与中等随机混合（n=30000）",
+    "visibility": "hint"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "大规模全值域随机性能测试（n=21000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "大规模严格降序性能测试（n=40000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "超大规模防 32 位溢出压测（n=100000，逆序对 4.5e9）",
     "visibility": "status_only"
   }
 ]

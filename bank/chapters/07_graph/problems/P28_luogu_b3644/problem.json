@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "07_graph/P28_luogu_b3644",
+  "code": "P0728",
+  "title": "【模板】拓扑排序 / 家谱树（洛谷 B3644）",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K07-04"
+  ],
+  "source": "洛谷 B3644 【模板】拓扑排序 / 家谱树 (https://www.luogu.com.cn/problem/B3644)",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "spj",
+    "float_eps": null,
+    "spj_script": "checker/spj.py"
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

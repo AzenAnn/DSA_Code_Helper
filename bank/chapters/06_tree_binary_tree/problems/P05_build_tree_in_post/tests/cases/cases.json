@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础二叉树样例 (n=6)", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "空树边界测试 (n=0)", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "单结点与极小负值 (n=1)", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "满二叉树重构 (n=15)", "visibility": "status_only" },
+  { "id": "05", "score": 10, "label": "纯左斜链测试 (n=500)", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "纯右斜链测试 (n=500)", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "锯齿形单链与负权值 (n=2000)", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "大规模左斜链防爆栈与卡 O(n^2) (n=15000)", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大规模随机二叉树 (n=15000)", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模随机树含 int 极值 (n=15000)", "visibility": "status_only" }
+]

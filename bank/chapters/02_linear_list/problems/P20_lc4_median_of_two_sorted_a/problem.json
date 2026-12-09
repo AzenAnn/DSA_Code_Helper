@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "02_linear_list/P20_lc4_median_of_two_sorted_a",
+  "code": "P0220",
+  "title": "寻找两个正序数组的中位数",
+  "difficulty": "hard",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K02-01",
+    "K09-01"
+  ],
+  "source": "力扣 4",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "float_eps",
+    "float_eps": 1e-05,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

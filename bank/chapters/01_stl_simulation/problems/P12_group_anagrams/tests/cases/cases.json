@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础样例与组内/组间字典序排序", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "单元素边界 n=1 与单字符单词", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "含完全相同重复单词（需保留重复）", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "相同字符集但频次不同（aab vs abb）", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "全部互为异位词（仅 1 组）", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "两两互不为异位词（共 n 组，验证按首词而非规范键排序）", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "长单词（长度 50）与全 26 字母异位词", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "中等规模混合长度异位词 n=2000", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大分组高冲突测试 n=8000", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "极限规模综合性能测试 n=15000", "visibility": "status_only" }
+]

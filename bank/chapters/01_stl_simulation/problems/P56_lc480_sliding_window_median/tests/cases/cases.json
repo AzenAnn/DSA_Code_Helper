@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "经典奇数窗口样例（k=3）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "经典偶数窗口样例（含 .5 与重复元素）",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "32位极值求和防溢出专项（INT_MAX / INT_MIN, k=2）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "k=1 单元素窗口与 k=n 全序列单窗口边界",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "全员相同元素与零值中位数（检验无 -0.0）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "严格降序偶数窗口滑动测试",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "高重复率跨集合删除边界测试",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "中等规模奇数窗口压测（n=5000, k=501）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "中等规模偶数窗口压测（n=10000, k=1000）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "大规模对顶 multiset 综合压测（n=15000, k=3000）",
+      "visibility": "status_only"
+    }
+  ]
+}

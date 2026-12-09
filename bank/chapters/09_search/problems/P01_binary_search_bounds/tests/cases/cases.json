@@ -1,26 +1,62 @@
 [
   {
     "id": "01",
-    "score": 20,
+    "score": 10,
     "label": "基础多重复值与不存在值查询",
     "visibility": "full"
   },
   {
     "id": "02",
-    "score": 25,
+    "score": 10,
     "label": "全相等数组与首尾边界查询",
-    "visibility": "hint"
+    "visibility": "full"
   },
   {
     "id": "03",
-    "score": 25,
+    "score": 10,
     "label": "负数与极值防溢出查询",
-    "visibility": "hint"
+    "visibility": "full"
   },
   {
     "id": "04",
-    "score": 30,
-    "label": "大规模查询性能测试 (n=50000, q=30000)",
+    "score": 10,
+    "label": "单元素数组全场景边界（n=1）",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "严格递增无重复数组查询",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "首尾超长重复段与中间孤立点（n=5000）",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "全值域极值区间高频查询（n=10000, q=8000）",
+    "visibility": "hint"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "极少种类高密度重复反线性扫描压测（n=30000, q=12000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "大规模无重复全值域二分压测（n=13000, q=8500）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "大规模综合查询性能压测（n=25000, q=14000）",
     "visibility": "status_only"
   }
 ]

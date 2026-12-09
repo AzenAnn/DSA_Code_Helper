@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "02_linear_list/P13_lc922_sort_array_by_parity_i",
+  "code": "P0213",
+  "title": "按奇偶排序数组 II",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K02-01"
+  ],
+  "source": "力扣 922",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "spj",
+    "float_eps": null,
+    "spj_script": "checker/spj.py"
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

@@ -1,6 +1,62 @@
 [
-  { "id": "01", "score": 20, "label": "基础增删查与双孩子删根", "visibility": "hint" },
-  { "id": "02", "score": 20, "label": "删空树与极端整数边界", "visibility": "hint" },
-  { "id": "03", "score": 30, "label": "有序插入斜树删除测试", "visibility": "hint" },
-  { "id": "04", "score": 30, "label": "随机大规模混合操作 (Q=3000)", "visibility": "status_only" }
+  {
+    "id": "01",
+    "score": 10,
+    "label": "基础增删查与双孩子删根",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "删空树与极端整数边界",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "重复插入忽略与删除不存在结点边界",
+    "visibility": "full"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "删除四类情形全覆盖（叶/单左/单右/双孩子）",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "连续删除根结点（直接右孩子与深层后继）",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "有序升序插入斜树删除测试（Q=1200）",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "有序降序插入左斜树删除测试（Q=1500）",
+    "visibility": "hint"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "反复清空重建与热点高频增删（Q=2000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "极端值域密集查找与交替增删（Q=2500）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "随机大规模混合操作压测（Q=3000）",
+    "visibility": "status_only"
+  }
 ]

@@ -17,7 +17,7 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     rng = random.Random(20260303)
 
-    # Case 01: basic sample
+    # 01: basic sample
     write_grid(out_dir, "01", 0, 0, 3, 4, [
         [0, 0, 1, 0, 0],
         [1, 0, 0, 0, 1],
@@ -25,7 +25,7 @@ def main() -> None:
         [0, 1, 0, 0, 0],
     ])
 
-    # Case 02: unreachable (blocked wall)
+    # 02: unreachable (blocked wall)
     write_grid(out_dir, "02", 0, 0, 4, 4, [
         [0, 0, 0, 1, 0],
         [0, 1, 0, 1, 0],
@@ -34,7 +34,7 @@ def main() -> None:
         [0, 0, 0, 1, 0],
     ])
 
-    # Case 03: start == end (open)
+    # 03: start == end (open) -> 0
     write_grid(out_dir, "03", 2, 2, 2, 2, [
         [1, 1, 1, 1, 1],
         [1, 1, 1, 1, 1],
@@ -42,24 +42,59 @@ def main() -> None:
         [1, 1, 1, 1, 1],
     ])
 
-    # Case 04: snake corridor 41 x 41
+    # 04: start == end but blocked (wall) -> -1
+    write_grid(out_dir, "04", 1, 1, 1, 1, [
+        [0, 0, 0],
+        [0, 1, 0],
+        [0, 0, 0],
+    ])
+
+    # 05: 1xN corridor from right to left (tests reversed direction & boundary)
+    write_grid(out_dir, "05", 0, 49, 0, 0, [[0] * 50])
+
+    # 06: end is wall (unreachable even if adjacent to open cells)
+    write_grid(out_dir, "06", 0, 0, 5, 5, [
+        [0, 0, 0, 0, 0, 0],
+        [0, 1, 1, 1, 1, 0],
+        [0, 0, 0, 0, 0, 0],
+        [0, 1, 1, 0, 1, 0],
+        [0, 0, 0, 0, 0, 0],
+        [0, 0, 0, 0, 0, 1],
+    ])
+
+    # 07: snake corridor 41 x 41
     r, c = 41, 41
-    g4 = [[0] * c for _ in range(r)]
+    g7 = [[0] * c for _ in range(r)]
     for i in range(1, r, 2):
         for j in range(c):
-            g4[i][j] = 1
+            g7[i][j] = 1
         if (i // 2) % 2 == 0:
-            g4[i][c - 1] = 0
+            g7[i][c - 1] = 0
         else:
-            g4[i][0] = 0
-    write_grid(out_dir, "04", 0, 0, r - 1, c - 1, g4)
+            g7[i][0] = 0
+    write_grid(out_dir, "07", 0, 0, r - 1, c - 1, g7)
 
-    # Case 05: 500 x 500 random sparse grid with guaranteed corridor
-    r, c = 500, 500
-    g5 = [[1 if rng.random() < 0.28 else 0 for _ in range(c)] for _ in range(r)]
-    # Clear a winding path to guarantee reachability
+    # 08: wide open 300 x 300 grid (kills mark-on-pop BFS!)
+    g8 = [[0] * 300 for _ in range(300)]
+    write_grid(out_dir, "08", 299, 299, 0, 0, g8)
+
+    # 09: 340 x 340 snake corridor (huge shortest path length ~58000, ~231KB)
+    r, c = 340, 340
+    g9 = [[0] * c for _ in range(r)]
+    for i in range(1, r - 1, 2):
+        for j in range(c):
+            g9[i][j] = 1
+        if (i // 2) % 2 == 0:
+            g9[i][c - 1] = 0
+        else:
+            g9[i][0] = 0
+    write_grid(out_dir, "09", 0, 0, r - 1, 0, g9)
+
+    # 10: 340 x 340 random sparse grid with guaranteed winding path (~231KB)
+    r, c = 340, 340
+    g10 = [[1 if rng.random() < 0.28 else 0 for _ in range(c)] for _ in range(r)]
     x, y = 0, 0
-    g5[x][y] = 0
+    g10[x][y] = 0
     while x < r - 1 or y < c - 1:
         if x == r - 1:
             y += 1
@@ -69,10 +104,10 @@ def main() -> None:
             x += 1
         else:
             y += 1
-        g5[x][y] = 0
-    g5[0][0] = 0
-    g5[r - 1][c - 1] = 0
-    write_grid(out_dir, "05", 0, 0, r - 1, c - 1, g5)
+        g10[x][y] = 0
+    g10[0][0] = 0
+    g10[r - 1][c - 1] = 0
+    write_grid(out_dir, "10", 0, 0, r - 1, c - 1, g10)
 
 
 if __name__ == "__main__":

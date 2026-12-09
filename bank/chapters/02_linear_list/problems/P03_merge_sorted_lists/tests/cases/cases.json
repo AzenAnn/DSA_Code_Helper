@@ -1,7 +1,62 @@
 [
-  { "id": "01", "score": 15, "label": "基础交错归并测试", "visibility": "full" },
-  { "id": "02", "score": 20, "label": "双空链表边界（EMPTY）", "visibility": "hint" },
-  { "id": "03", "score": 20, "label": "一空一非空链表边界", "visibility": "hint" },
-  { "id": "04", "score": 20, "label": "重复元素、负数与不相交区间", "visibility": "hint" },
-  { "id": "05", "score": 25, "label": "大规模链表归并（n=50000, m=50000）", "visibility": "status_only" }
+  {
+    "id": "01",
+    "score": 10,
+    "label": "基础交错归并测试",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "双空链表边界（EMPTY）",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "一空一非空链表边界（l2 为空）",
+    "visibility": "full"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "另一空一非空边界（l1 为空）与单结点合并",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "重复元素、极值与不相交区间",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "全相等双链表与头尾衔接测试",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "极端失衡链表（n=2, m=5000）",
+    "visibility": "hint"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "严格交错锯齿归并（n=8000, m=8000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "大规模全值域随机链表归并（n=10000, m=10000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "大规模防爆栈链表归并（n=25000, m=25000）",
+    "visibility": "status_only"
+  }
 ]

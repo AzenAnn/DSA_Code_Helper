@@ -1,6 +1,62 @@
 [
-  { "id": "01", "score": 20, "label": "多解 DAG + 重边与孤立点", "visibility": "hint" },
-  { "id": "02", "score": 20, "label": "含环与自环判定", "visibility": "hint" },
-  { "id": "03", "score": 30, "label": "大规模隐藏环图 (n=50000)", "visibility": "hint" },
-  { "id": "04", "score": 30, "label": "大规模随机 DAG (n=100000)", "visibility": "status_only" }
+  {
+    "id": "01",
+    "score": 10,
+    "label": "多解 DAG + 重边与孤立点",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "含环与自环判定",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "零边全孤立点与单点边界",
+    "visibility": "full"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "唯一拓扑序长链（逆序编号，n=1000）",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "纯自环与二元互指环判定",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "多连通分量混合（DAG 分量 + 隐蔽小环）",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "重边密集汇点 DAG（检验重边入度计数）",
+    "visibility": "hint"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "大规模隐藏环图（n=12000, m=18000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "大规模分层宽 DAG（n=15000, m=18000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "大规模随机 DAG 性能测试（n=20000, m=18000）",
+    "visibility": "status_only"
+  }
 ]

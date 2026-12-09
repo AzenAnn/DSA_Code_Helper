@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "06_tree_binary_tree/P31_lc111_minimum_depth_of_binar",
+  "code": "P0631",
+  "title": "二叉树的最小深度",
+  "source": "力扣 111 二叉树的最小深度 (https://leetcode.cn/problems/minimum-depth-of-binary-tree/)",
+  "difficulty": "easy",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K06-02",
+    "K00-03"
+  ],
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

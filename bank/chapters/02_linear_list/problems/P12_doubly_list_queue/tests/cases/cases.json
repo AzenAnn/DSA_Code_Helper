@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "洛谷经典样例（含重复删除忽略）", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "全部出列变空队列（输出 EMPTY）", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "单人队列边界（N=1, M=0）", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "连续删除队头与队尾", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "全左插逆序建队", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "全右插顺序建队", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "高频重复删除同一同学", "visibility": "hint" },
+  { "id": "08", "score": 10, "label": "中等规模随机插删（N=2000）", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "高频队头插入压测（N=15000）", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模随机插删压测（N=20000）", "visibility": "status_only" }
+]

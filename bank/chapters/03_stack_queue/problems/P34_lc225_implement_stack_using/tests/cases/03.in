@@ -1,0 +1,10 @@
+9
+push 7
+top
+empty
+pop
+empty
+top
+push -7
+pop
+empty

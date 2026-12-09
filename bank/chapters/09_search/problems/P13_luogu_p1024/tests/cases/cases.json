@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "NOIP 2001 官方样例（整数根 -2, 2, 5）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "负首项系数 a<0 与非整数实根",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "端点边界根 -100.00、0.00、100.00（防漏 100 与 -0.00）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "相邻根间距恰为 1.00 的紧凑实根",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "经典无理数根（-sqrt(3), 0, sqrt(3)）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "小数系数方程与混合正负非整数根",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "三个根全部为负数",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "三个根全部为正数",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "零点附近对称整数根（-1, 0, 1）与负首项",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "大系数陡峭曲线近边界非整数根",
+      "visibility": "status_only"
+    }
+  ]
+}

@@ -1,26 +1,62 @@
 [
   {
     "id": "01",
-    "score": 20,
-    "label": "课件经典 10 元素建堆与堆排序",
+    "score": 10,
+    "label": "课件经典例题（10 个元素）",
     "visibility": "full"
   },
   {
     "id": "02",
-    "score": 25,
-    "label": "课件含重复关键字序列测试",
-    "visibility": "hint"
+    "score": 10,
+    "label": "课件第二组含重复元素例题",
+    "visibility": "full"
   },
   {
     "id": "03",
-    "score": 25,
-    "label": "升序含负数建堆筛选测试 (n=1000)",
-    "visibility": "hint"
+    "score": 10,
+    "label": "单元素与双元素极简边界",
+    "visibility": "full"
   },
   {
     "id": "04",
-    "score": 30,
-    "label": "大规模随机性能测试 (n=50000)",
+    "score": 10,
+    "label": "严格降序（已是大根堆）与全相等序列",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "含负数与已升序序列（n=1000，最大筛选）",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "满二叉树结点数奇偶边界（n=1023）",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "大量重复值含 0 与极值测试（n=5000）",
+    "visibility": "hint"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "大规模严格升序建堆筛选压测（n=18000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "大规模全值域随机堆排序（n=11000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "大规模堆排序综合性能压测（n=25000）",
     "visibility": "status_only"
   }
 ]

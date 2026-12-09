@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "基础跨小时借位样例（12:50 -> 19:10）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "无需借位普通区间（08:15 -> 10:45）",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "同一小时内计时（14:10 -> 14:55）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "跨整点仅差 1 分钟（09:59 -> 10:00）",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "全天最大跨度（00:00 -> 23:59）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "整点到整点无余数（00:00 -> 12:00）",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "零时刻起跨一小时借位（00:05 -> 01:02）",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "末尾分钟均为 59 跨多小时（01:59 -> 23:59）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "起止时刻完全相同零时长边界（10:20 -> 10:20）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "深夜最后两分钟区间（23:58 -> 23:59）",
+      "visibility": "status_only"
+    }
+  ]
+}

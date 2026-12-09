@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础归并与零项消去样例", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "全部元素正负抵消为零矩阵", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "单方为空矩阵边界", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "双方均为空矩阵边界", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "完全不相交行列交错归并", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "单行大列宽与64位整数溢出测试", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "单列大行高部分抵消测试", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "高重叠率大规模抵消合并", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "两矩阵区间完全分离归并", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "十万维稀疏矩阵综合压测", "visibility": "status_only" }
+]

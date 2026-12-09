@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "跨午夜最小差 23:59 与 00:00", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "最大可能答案 720（00:00 与 12:00）", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "含重复时间点（答案为 0）", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "非零点跨午夜最小差（23:40 与 00:15）", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "最小差出现在中间相邻时刻（乱序输入）", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "均匀分布时间点（每隔 45 分钟）", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "中等规模随机无重复时刻 n=500", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "全天 1440 个不重复时刻乱序（鸽巢边界前）", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "鸽巢原理临界点 n=1441（必有重复，答案为 0）", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模鸽巢原理剪枝性能测试 n=40000", "visibility": "status_only" }
+]

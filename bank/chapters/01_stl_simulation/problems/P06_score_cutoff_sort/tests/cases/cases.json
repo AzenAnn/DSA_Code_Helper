@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础样例（分数线处并列扩招）", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "最小边界（n=1, m=1 与 floor(1.5)=1）", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "奇数 m 向下取整检验（m=5 -> k=7）", "visibility": "full" },
+  { "id": "04", "score": 10, "label": "全员同分（所有人进入面试，纯按报名号升序）", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "所有成绩互不相同（无并列，恰好录取 k 人）", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "分数线处大规模同分并列（远超 k 人进入面试）", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "满员录取与零分边界（floor(m*1.5)=n，含 0 分）", "visibility": "hint" },
+  { "id": "08", "score": 10, "label": "逆序输入与同分逆序报名号（n=10000）", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大规模窄分域密集同分测试（n=15000）", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模综合随机性能测试（n=18000）", "visibility": "status_only" }
+]

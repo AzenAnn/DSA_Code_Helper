@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础非方阵旋转样例", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "3x3标准方阵旋转", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "1x1单元素矩阵边界", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "单行矩阵旋转为单列", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "单列矩阵旋转为单行", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "正负十亿极值非方阵测试", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "奇数阶方阵中心不动点测试", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "30x200宽矩形旋转测试", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "200x30高矩形旋转测试", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "200x200满规模方阵压测", "visibility": "status_only" }
+]

@@ -1,0 +1,7 @@
+6
+push 1
+push 2
+top
+pop
+empty
+pop

@@ -1,0 +1,36 @@
+1
+34
+pop
+query
+pop
+size
+query
+pop
+query
+pop
+size
+query
+pop
+query
+pop
+size
+query
+pop
+query
+pop
+size
+query
+pop
+query
+pop
+size
+query
+push 999
+size
+query
+pop
+pop
+query
+push 12345678901234567890
+query
+size

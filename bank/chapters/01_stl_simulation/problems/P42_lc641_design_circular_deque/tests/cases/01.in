@@ -1,0 +1,10 @@
+3 9
+insertLast 1
+insertLast 2
+insertFront 3
+insertFront 4
+getRear
+isFull
+deleteLast
+insertFront 4
+getFront

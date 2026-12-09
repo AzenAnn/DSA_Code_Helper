@@ -1,0 +1,10 @@
+0 9
+push 0 5
+push 1 6
+push 2 7
+isEmpty 0
+isEmpty 1
+isEmpty 2
+pop 0
+peek 1
+pop 2

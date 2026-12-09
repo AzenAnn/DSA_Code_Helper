@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "06_tree_binary_tree/P27_lc199_binary_tree_right_side",
+  "code": "P0627",
+  "title": "二叉树的右视图",
+  "source": "力扣 199 二叉树的右视图 (https://leetcode.cn/problems/binary-tree-right-side-view/)",
+  "difficulty": "medium",
+  "exam_frequency": "medium",
+  "knowledge_points": [
+    "K06-01",
+    "K06-02"
+  ],
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

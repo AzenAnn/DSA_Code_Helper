@@ -1,0 +1,6 @@
+5
+GET x 1
+GET y 100
+GET z 1000000000
+SET x only 1
+GET x 1

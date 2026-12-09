@@ -1,0 +1,124 @@
+10 123
+push 0 0
+push 0 1
+push 0 2
+push 0 3
+push 0 4
+push 0 5
+push 0 6
+push 0 7
+push 0 8
+push 0 9
+push 0 10
+push 0 11
+push 0 12
+push 0 13
+push 0 14
+push 1 100
+push 1 101
+push 1 102
+push 1 103
+push 1 104
+push 1 105
+push 1 106
+push 1 107
+push 1 108
+push 1 109
+push 1 110
+push 1 111
+push 1 112
+push 1 113
+push 1 114
+push 2 200
+push 2 201
+push 2 202
+push 2 203
+push 2 204
+push 2 205
+push 2 206
+push 2 207
+push 2 208
+push 2 209
+push 2 210
+push 2 211
+push 2 212
+push 2 213
+push 2 214
+isEmpty 0
+peek 0
+pop 0
+peek 0
+pop 0
+peek 0
+pop 0
+peek 0
+pop 0
+peek 0
+pop 0
+peek 0
+pop 0
+peek 0
+pop 0
+peek 0
+pop 0
+peek 0
+pop 0
+peek 0
+pop 0
+peek 0
+pop 0
+peek 0
+pop 0
+isEmpty 0
+isEmpty 1
+peek 1
+pop 1
+peek 1
+pop 1
+peek 1
+pop 1
+peek 1
+pop 1
+peek 1
+pop 1
+peek 1
+pop 1
+peek 1
+pop 1
+peek 1
+pop 1
+peek 1
+pop 1
+peek 1
+pop 1
+peek 1
+pop 1
+peek 1
+pop 1
+isEmpty 1
+isEmpty 2
+peek 2
+pop 2
+peek 2
+pop 2
+peek 2
+pop 2
+peek 2
+pop 2
+peek 2
+pop 2
+peek 2
+pop 2
+peek 2
+pop 2
+peek 2
+pop 2
+peek 2
+pop 2
+peek 2
+pop 2
+peek 2
+pop 2
+peek 2
+pop 2
+isEmpty 2

@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础样例（含重复正整数排序去重）", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "最小边界（单元素 n=1）", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "全相等元素（n=100 全部相同，去重后仅 1 个）", "visibility": "full" },
+  { "id": "04", "score": 10, "label": "严格降序无重复输入", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "负数、零与 32 位边界值（-10^9 至 10^9）", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "小值域高重复率测试（n=5000，值域 [-50, 50]）", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "交替重复模式（1 2 1 2... 与三元组循环）", "visibility": "hint" },
+  { "id": "08", "score": 10, "label": "大规模全不重复大值域测试（n=20000）", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大规模高重复率性能测试（n=35000）", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模正负混合综合压力测试（n=22000）", "visibility": "status_only" }
+]

@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础嵌套解码与深度样例", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "无方括号纯字母串深度为0", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "并列括号组合最大深度为1", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "多位数重复次数解析", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "重复次数为1的多层嵌套", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "不对称多分支最大深度判定", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "50层超深嵌套展开测试", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "指数倍增短串展开测试", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "随机多层复杂嵌套综合测试", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "接近5万字符解码上限压测", "visibility": "status_only" }
+]

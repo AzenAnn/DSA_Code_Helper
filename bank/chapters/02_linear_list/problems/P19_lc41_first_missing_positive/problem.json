@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "02_linear_list/P19_lc41_first_missing_positive",
+  "code": "P0219",
+  "title": "缺失的第一个正数",
+  "difficulty": "hard",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K02-01"
+  ],
+  "source": "力扣 41",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

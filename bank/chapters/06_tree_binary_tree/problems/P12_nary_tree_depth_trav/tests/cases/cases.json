@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "多叉树基础样例 (n=7)", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "单结点树边界 (n=1)", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "星形树测试 (n=10)", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "满三叉树测试 (n=40)", "visibility": "status_only" },
+  { "id": "05", "score": 10, "label": "打乱编号与孩子顺序的随机多叉树 (n=20)", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "退化长链测试 (n=500)", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "超宽星形树测试 (n=5000)", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "极端长链防爆栈测试 (n=15000)", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大规模低分支随机多叉树 (n=15000)", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模高分支随机多叉树 (n=15000)", "visibility": "status_only" }
+]

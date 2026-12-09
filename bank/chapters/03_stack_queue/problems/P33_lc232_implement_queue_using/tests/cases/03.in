@@ -1,0 +1,10 @@
+9
+push 42
+empty
+peek
+pop
+empty
+pop
+push 99
+pop
+empty

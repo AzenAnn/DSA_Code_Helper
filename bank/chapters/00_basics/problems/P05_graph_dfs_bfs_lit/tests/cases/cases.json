@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础样例（8 点 9 边有向图）", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "最小边界（单节点无边 n=1, m=0）", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "孤立起点与不可达连通分量", "visibility": "full" },
+  { "id": "04", "score": 10, "label": "自环、大量重边与乱序输入边", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "含多重有向环的强连通图（防死循环）", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "DFS 与 BFS 顺序显著分叉（逆序边建图）", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "稠密小图（n=60, m=1200，检验邻接表排序）", "visibility": "hint" },
+  { "id": "08", "score": 10, "label": "长有向链防爆栈测试（n=15000）", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大规模稀疏随机有向图含重边自环（n=15000, m=20000）", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模分层 DAG 加回边压力测试（n=16000, m=20000）", "visibility": "status_only" }
+]

@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "合法 BST 求第 k 小样例 (YES, n=5)", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "跨层子树越界非法 BST (NO, n=5)", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "含 INT_MIN 与 INT_MAX 极值边界 (YES, n=3)", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "含相等重复值的非法 BST (NO, n=4)", "visibility": "status_only" },
+  { "id": "05", "score": 10, "label": "违规出现在第 k 小之后防早停 (NO, n=15)", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "单结点极小值边界 (YES, n=1)", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "退化链式合法 BST (YES, n=2000)", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "大规模单链防爆栈合法 BST (YES, n=10000)", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大规模随机合法 BST (YES, n=10000)", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模末尾微调违规非法 BST (NO, n=10000)", "visibility": "status_only" }
+]

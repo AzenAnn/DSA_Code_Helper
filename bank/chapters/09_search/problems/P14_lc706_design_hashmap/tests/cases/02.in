@@ -1,0 +1,9 @@
+8
+get 0
+remove 0
+remove 999999
+get 1000000
+put 5 50
+remove 5
+remove 5
+get 5

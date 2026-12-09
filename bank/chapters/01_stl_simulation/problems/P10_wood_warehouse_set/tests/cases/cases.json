@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础进货、等距取短与空仓出货", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "重复进货 Already Exist 与删后再插", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "前驱/后继边界（小于最小值与大于最大值）", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "精确命中、略偏左与略偏右全方位对比", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "连续空仓查询与频繁清空再重建", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "大数值 10^9 边界与大差值比较", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "中等规模随机混合操作 m=3000", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "高冲突密集值域（高频 Already Exist）m=10000", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大值域随机性能测试 m=18000", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "极限操作数性能测试 m=28000", "visibility": "status_only" }
+]

@@ -1,0 +1,1001 @@
+100 1000
+pop 0
+push 2 32022
+push 2 2854
+pop 2
+isEmpty 1
+push 2 19184
+push 2 11981
+isEmpty 0
+peek 2
+pop 0
+push 2 68237
+push 2 87699
+push 2 39528
+push 2 17595
+pop 1
+pop 2
+push 2 43680
+pop 2
+push 1 71229
+push 0 38827
+push 0 47790
+pop 1
+push 0 93617
+push 1 70227
+isEmpty 1
+pop 1
+peek 2
+pop 0
+pop 2
+peek 1
+pop 2
+push 0 23943
+push 0 20146
+push 2 22634
+push 2 94996
+push 0 99315
+push 2 35311
+isEmpty 2
+push 2 70570
+push 2 78786
+pop 0
+push 1 58450
+pop 0
+peek 2
+pop 2
+push 2 69168
+push 1 55545
+pop 0
+peek 1
+peek 2
+isEmpty 0
+pop 2
+pop 0
+pop 1
+peek 0
+push 2 4630
+peek 0
+push 2 13738
+push 2 91413
+isEmpty 2
+peek 0
+push 2 40196
+push 0 44989
+push 2 55480
+push 2 9270
+peek 1
+peek 2
+push 1 82386
+peek 2
+push 2 56170
+push 1 53661
+push 1 17429
+pop 1
+push 0 27779
+push 1 50910
+push 0 22824
+push 1 32321
+push 0 4463
+pop 0
+pop 1
+peek 1
+pop 1
+pop 1
+pop 0
+pop 2
+push 2 11577
+push 2 91811
+peek 1
+isEmpty 2
+pop 0
+push 1 94215
+pop 2
+isEmpty 2
+push 0 9250
+push 1 49495
+pop 2
+pop 0
+peek 0
+pop 1
+isEmpty 2
+push 0 9770
+isEmpty 0
+push 2 36308
+isEmpty 2
+pop 2
+push 0 29644
+push 1 25164
+isEmpty 0
+isEmpty 0
+push 1 78687
+push 2 13813
+isEmpty 1
+push 1 32685
+pop 0
+push 1 70693
+pop 2
+pop 1
+pop 1
+pop 2
+push 1 74807
+pop 0
+push 2 40104
+push 0 42863
+isEmpty 0
+pop 1
+push 1 55426
+pop 0
+push 0 9060
+pop 1
+pop 0
+pop 1
+pop 2
+pop 0
+pop 0
+isEmpty 2
+pop 2
+push 1 5243
+pop 1
+push 0 85225
+push 1 1171
+push 0 62542
+push 1 88158
+pop 2
+pop 2
+pop 1
+push 2 45856
+push 0 98735
+pop 2
+isEmpty 1
+pop 0
+isEmpty 2
+pop 2
+push 0 63957
+push 1 66514
+push 2 59598
+peek 2
+push 0 53226
+push 1 23655
+push 1 37784
+push 1 97917
+pop 2
+pop 0
+push 2 35366
+isEmpty 0
+push 2 2327
+peek 0
+push 1 74488
+pop 2
+pop 0
+peek 1
+push 1 75335
+push 0 3588
+push 1 44522
+pop 2
+push 2 47353
+pop 0
+push 0 41765
+push 0 39665
+push 2 35589
+push 2 40964
+pop 0
+push 2 30509
+push 0 22860
+push 0 30508
+pop 0
+pop 0
+push 0 15569
+push 1 61413
+push 2 89565
+push 0 8981
+peek 1
+peek 2
+pop 0
+push 0 6821
+push 2 39995
+peek 0
+peek 2
+peek 2
+push 2 83261
+push 1 55294
+pop 0
+push 2 55071
+push 2 2221
+push 0 93777
+push 0 43163
+push 0 71623
+push 2 51444
+pop 1
+push 2 48520
+peek 2
+push 1 98846
+push 0 88667
+push 0 30318
+push 2 9631
+peek 2
+push 2 32392
+push 0 66908
+push 2 69535
+peek 2
+pop 1
+pop 2
+peek 1
+push 2 89993
+push 1 98651
+push 1 21940
+peek 1
+pop 2
+pop 1
+push 0 37791
+push 0 74808
+pop 1
+push 2 86249
+push 2 70455
+pop 0
+pop 0
+push 0 73780
+push 0 18123
+push 0 30064
+push 2 49331
+push 0 58907
+push 0 53110
+isEmpty 0
+pop 0
+pop 0
+pop 0
+push 0 97815
+isEmpty 1
+pop 0
+push 2 74863
+push 0 92050
+push 1 3823
+push 1 52482
+pop 0
+push 2 6195
+push 0 68727
+peek 1
+isEmpty 1
+pop 0
+pop 2
+isEmpty 1
+push 2 36722
+push 0 10335
+peek 0
+push 0 44894
+push 2 34858
+pop 2
+push 2 43029
+push 1 50255
+push 1 71867
+peek 0
+push 0 44569
+pop 2
+push 0 7650
+push 2 44058
+peek 1
+pop 2
+isEmpty 2
+isEmpty 0
+isEmpty 2
+peek 2
+pop 0
+isEmpty 2
+pop 0
+push 0 43864
+push 2 6063
+pop 0
+push 2 94428
+pop 1
+push 2 73619
+push 1 86406
+pop 1
+pop 0
+pop 0
+push 1 58556
+peek 0
+pop 2
+isEmpty 2
+peek 2
+peek 0
+push 1 24446
+push 1 86016
+pop 0
+push 2 5663
+peek 1
+push 2 89913
+push 1 86569
+push 1 93067
+push 1 93935
+push 1 99641
+pop 0
+pop 1
+pop 0
+push 1 32101
+push 0 90393
+push 1 61496
+peek 0
+pop 0
+push 1 95039
+push 2 43560
+push 1 49269
+peek 2
+peek 0
+push 2 44823
+peek 2
+push 0 70262
+pop 0
+isEmpty 1
+pop 2
+pop 0
+push 2 9213
+push 0 71800
+push 2 21860
+push 0 96119
+push 2 71836
+pop 1
+pop 0
+push 1 58101
+push 1 45350
+pop 2
+push 1 38097
+pop 1
+pop 0
+push 1 72494
+peek 2
+push 2 42731
+push 0 91272
+push 2 18063
+push 2 69913
+push 2 93384
+pop 0
+pop 0
+push 2 42852
+pop 1
+isEmpty 0
+push 0 66262
+isEmpty 0
+peek 2
+push 2 35994
+peek 0
+peek 0
+pop 1
+pop 2
+pop 0
+push 0 9042
+push 0 33076
+push 2 92957
+peek 2
+peek 2
+pop 1
+peek 1
+pop 0
+push 0 78622
+isEmpty 0
+push 1 61982
+pop 2
+peek 0
+push 2 41874
+push 1 40069
+isEmpty 0
+push 2 51627
+push 2 60370
+pop 2
+pop 0
+push 1 39129
+pop 2
+push 1 77067
+push 0 92223
+peek 2
+pop 0
+push 2 35257
+push 2 51548
+push 0 49365
+push 0 84063
+push 0 86681
+peek 2
+pop 1
+pop 0
+isEmpty 2
+push 2 28155
+pop 1
+push 2 52970
+push 1 85304
+push 1 59427
+push 1 81292
+peek 2
+pop 2
+push 2 69531
+pop 0
+peek 2
+push 2 97009
+push 0 8602
+push 1 88696
+push 2 71497
+push 2 13918
+pop 0
+isEmpty 1
+pop 2
+push 2 86406
+pop 2
+peek 0
+isEmpty 2
+peek 1
+push 1 67733
+pop 1
+push 0 92003
+pop 0
+push 0 89482
+push 2 67541
+push 2 18963
+push 2 52275
+push 1 97544
+peek 0
+isEmpty 0
+isEmpty 0
+pop 2
+push 1 31170
+push 0 59902
+push 0 46654
+push 0 94931
+push 0 83554
+push 2 83854
+push 1 83343
+push 0 70743
+push 2 50077
+push 0 96886
+pop 1
+peek 0
+isEmpty 2
+push 1 72030
+pop 0
+pop 0
+isEmpty 0
+push 0 21500
+push 0 21050
+push 0 10803
+push 2 72140
+push 0 53600
+pop 2
+pop 0
+pop 2
+push 0 32233
+push 0 16629
+isEmpty 2
+push 0 98581
+push 1 92462
+push 1 93410
+push 0 61203
+isEmpty 0
+pop 0
+push 1 37020
+pop 1
+pop 0
+isEmpty 1
+isEmpty 1
+push 2 35535
+push 0 97405
+pop 2
+peek 0
+push 2 20557
+pop 1
+peek 1
+push 0 81249
+pop 0
+pop 1
+push 2 90269
+pop 2
+push 0 15133
+isEmpty 1
+pop 0
+peek 2
+pop 2
+peek 0
+push 1 33997
+push 0 86042
+pop 0
+pop 0
+pop 0
+pop 1
+push 2 99585
+push 1 5356
+push 2 28820
+pop 2
+push 1 11595
+peek 1
+push 2 72134
+push 0 47391
+peek 1
+push 1 12900
+pop 1
+peek 0
+push 2 46816
+peek 0
+push 1 74553
+pop 1
+pop 2
+pop 2
+push 2 75952
+pop 2
+push 1 64869
+pop 1
+push 1 75720
+pop 1
+push 2 23306
+push 1 922
+push 0 39054
+pop 2
+push 1 94901
+push 2 64174
+pop 1
+pop 0
+peek 0
+pop 0
+pop 2
+pop 1
+push 1 72153
+pop 0
+push 0 4986
+pop 1
+push 1 27972
+push 1 81820
+pop 1
+push 0 39465
+push 1 40860
+pop 2
+peek 0
+isEmpty 2
+push 1 7919
+push 1 51857
+peek 2
+push 2 84694
+isEmpty 2
+pop 0
+push 2 14730
+pop 2
+pop 1
+push 1 91805
+pop 2
+push 2 82303
+push 0 17601
+push 1 50090
+push 2 40573
+push 2 85144
+peek 2
+pop 0
+push 2 4297
+peek 1
+pop 0
+isEmpty 0
+peek 0
+push 0 81383
+isEmpty 2
+push 2 61089
+peek 0
+push 2 64699
+push 1 17774
+push 0 4270
+push 1 65698
+pop 2
+peek 0
+peek 1
+push 2 14907
+push 0 58490
+pop 0
+peek 1
+pop 2
+pop 2
+pop 1
+pop 1
+push 1 89666
+pop 0
+isEmpty 2
+pop 1
+push 0 22442
+push 1 95437
+push 2 10857
+push 0 60148
+pop 0
+push 2 12458
+push 0 80500
+push 2 25342
+peek 1
+push 2 73344
+pop 2
+push 0 24813
+push 0 19488
+isEmpty 2
+isEmpty 0
+push 2 59257
+pop 0
+pop 2
+pop 2
+push 0 82480
+push 0 25106
+push 0 89318
+peek 2
+isEmpty 0
+push 2 39777
+isEmpty 0
+push 1 48160
+pop 0
+pop 2
+pop 0
+push 0 59209
+pop 2
+push 2 73629
+pop 2
+push 1 35493
+pop 1
+pop 0
+pop 0
+push 0 24524
+peek 1
+peek 0
+push 2 14262
+pop 0
+isEmpty 0
+push 2 84428
+isEmpty 2
+push 1 98157
+peek 1
+push 0 36154
+push 1 19978
+push 0 15100
+push 2 30953
+peek 2
+push 2 10965
+push 1 44447
+pop 1
+push 2 47385
+pop 0
+peek 1
+pop 1
+push 2 24031
+push 0 62314
+peek 0
+push 0 5851
+push 1 65115
+push 1 5301
+push 0 34466
+pop 1
+isEmpty 0
+push 2 53853
+push 2 95636
+push 0 33405
+push 2 2743
+push 0 50857
+push 0 30612
+push 1 53888
+pop 1
+push 0 42373
+push 0 50921
+isEmpty 1
+push 0 88251
+pop 0
+push 1 1942
+push 1 27860
+peek 2
+pop 1
+pop 1
+pop 1
+isEmpty 1
+pop 1
+push 1 88403
+push 1 2022
+pop 2
+pop 2
+push 1 86473
+peek 0
+pop 1
+pop 2
+push 0 33351
+isEmpty 2
+push 0 59636
+isEmpty 2
+pop 2
+pop 2
+peek 0
+push 1 18580
+isEmpty 0
+pop 1
+push 2 13652
+peek 2
+pop 2
+push 0 18070
+isEmpty 0
+push 2 36122
+push 2 87460
+push 1 80713
+push 0 77128
+peek 1
+push 0 96420
+push 2 61174
+push 2 45785
+peek 1
+push 1 45336
+push 1 85573
+pop 1
+push 1 91378
+push 1 43545
+pop 1
+pop 0
+peek 1
+pop 2
+peek 0
+push 2 14672
+push 0 72330
+push 1 55425
+push 2 86113
+pop 1
+peek 0
+push 1 70520
+push 1 60094
+pop 0
+push 2 3086
+peek 0
+peek 1
+push 2 32851
+peek 2
+pop 2
+peek 1
+push 0 57634
+peek 2
+push 2 65339
+pop 1
+push 2 64124
+push 1 67634
+push 2 18163
+push 0 81230
+push 2 84141
+peek 2
+pop 2
+push 0 73799
+peek 2
+isEmpty 1
+pop 1
+push 2 26139
+peek 1
+isEmpty 1
+pop 0
+push 2 39029
+push 0 37339
+peek 1
+pop 1
+pop 2
+push 1 42968
+push 1 76216
+peek 0
+peek 0
+push 2 59556
+peek 1
+push 2 89785
+push 0 57722
+pop 1
+push 2 11387
+pop 0
+pop 1
+peek 2
+push 0 92724
+peek 1
+push 1 1305
+push 0 69423
+peek 2
+push 2 78078
+push 0 37377
+push 1 163
+push 2 58788
+pop 0
+peek 0
+push 1 90365
+peek 0
+pop 0
+push 0 13120
+push 2 27646
+push 2 46997
+pop 0
+push 1 97740
+pop 0
+push 0 62138
+peek 0
+pop 2
+isEmpty 1
+pop 1
+push 1 91866
+push 2 57869
+isEmpty 1
+push 2 30486
+push 1 9418
+peek 2
+pop 1
+push 1 70580
+pop 0
+push 2 11300
+pop 0
+push 2 8701
+push 2 78412
+push 0 89784
+push 0 94194
+push 1 47682
+peek 2
+peek 1
+push 2 26522
+push 2 48425
+push 2 79549
+isEmpty 2
+peek 1
+push 0 56658
+peek 0
+peek 2
+push 0 48069
+push 1 15339
+pop 2
+peek 0
+push 2 61303
+pop 2
+push 2 62060
+push 0 80224
+push 1 79516
+push 1 32598
+push 1 53909
+push 2 87779
+isEmpty 0
+push 1 4519
+push 1 94505
+isEmpty 2
+isEmpty 0
+push 2 97192
+push 2 31756
+pop 2
+push 2 61889
+push 1 37944
+isEmpty 2
+push 1 20320
+push 1 73577
+push 0 21811
+push 1 79557
+peek 1
+push 1 7172
+push 2 65733
+pop 1
+push 1 87808
+pop 2
+isEmpty 1
+push 2 50950
+pop 1
+push 0 16046
+push 0 69164
+isEmpty 1
+pop 1
+push 0 45131
+push 2 45012
+push 0 93342
+peek 0
+pop 2
+peek 2
+peek 2
+push 1 46508
+push 2 15506
+peek 0
+push 2 33358
+pop 1
+pop 1
+isEmpty 0
+push 0 7911
+push 2 48909
+isEmpty 1
+pop 0
+push 0 96671
+push 1 60292
+push 0 31390
+push 1 67868
+isEmpty 1
+pop 0
+push 2 26490
+push 2 88770
+push 2 93998
+push 0 48014
+push 0 91922
+pop 1
+pop 1
+push 2 4382
+pop 1
+peek 1
+peek 2
+push 0 1859
+peek 2
+peek 1
+push 2 60498
+isEmpty 0
+push 2 4936
+push 2 11079
+isEmpty 2
+pop 0
+pop 2
+peek 1
+push 0 16395
+pop 0
+push 2 47273
+push 0 31845
+push 1 58568
+push 2 70222
+push 1 1432
+push 1 18783
+push 1 52965
+push 2 37218
+pop 1
+peek 0
+push 1 10030
+pop 0
+push 0 73930
+push 1 59199
+push 0 43638
+isEmpty 0
+push 2 46606
+push 1 41390
+push 1 31358
+pop 1
+push 2 84338
+pop 2
+push 2 66794
+pop 2
+pop 0
+pop 0
+pop 0
+push 2 33748
+push 2 8178
+push 2 56805
+pop 1
+push 1 76622
+peek 2
+push 2 68755
+push 0 24870
+push 0 63579
+push 2 55305
+pop 1
+pop 0
+push 2 30985
+pop 2
+push 0 60193
+pop 1
+push 2 86720
+push 2 40880
+isEmpty 0
+push 0 92129
+push 1 40687
+pop 2
+pop 1
+peek 1
+pop 2
+push 1 57062
+pop 1
+pop 2
+push 0 44662
+push 1 17455
+push 2 20992
+pop 0
+push 0 94709
+peek 2
+peek 2
+push 0 81948
+push 1 63834
+pop 0
+push 0 51556
+push 0 87574
+push 2 90318
+push 1 43945
+push 2 15212
+push 1 86466
+pop 2
+push 2 84424
+push 1 69325
+pop 1
+peek 2
+peek 2
+isEmpty 0
+push 2 7629
+pop 1
+pop 2
+pop 2
+pop 2
+pop 1

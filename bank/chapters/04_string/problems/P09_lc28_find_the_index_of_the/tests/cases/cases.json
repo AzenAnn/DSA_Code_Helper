@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "基础样例：开头与后部多次匹配返回首次下标",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "无匹配情况返回 -1",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "模式串长于主串的边界（返回 -1）",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "单字符匹配与末尾精确匹配边界",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "主串与模式串完全相等",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "重叠前缀回溯陷阱（mississippi / issip）",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "重复前缀失配测试（aabaaabaaac / aabaaac）",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "中等规模随机文本末尾命中（|S|=5000, |T|=200）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "周期重复串最坏退化检验（|S|=10000, |T|=3000，末尾命中）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "周期重复串最坏无匹配检验（|S|=10000, |T|=5000）",
+      "visibility": "status_only"
+    }
+  ]
+}

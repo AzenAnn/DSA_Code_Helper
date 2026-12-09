@@ -1,0 +1,12 @@
+1 11
+get 0
+put 0 100
+get 0
+put 0 200
+get 0
+put 1 300
+get 0
+get 1
+put 2 0
+get 1
+get 2

@@ -1,0 +1,8 @@
+7
+addAtHead 1
+addAtTail 3
+addAtIndex 1 2
+get 1
+deleteAtIndex 1
+get 1
+get 5

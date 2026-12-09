@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础中间区间反转", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "单结点链表（n=1, left=right=1）", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "空链表边界（n=0）", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "区间长度为 1（left == right）", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "从表头开始反转（left == 1）", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "反转到表尾（right == n）", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "整表反转（left=1, right=n）", "visibility": "hint" },
+  { "id": "08", "score": 10, "label": "相邻两结点反转与极值测试", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "大规模表头区间反转（n=30000）", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模中间区间反转（n=45000）", "visibility": "status_only" }
+]

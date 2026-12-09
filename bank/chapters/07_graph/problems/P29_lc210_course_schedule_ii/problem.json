@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "07_graph/P29_lc210_course_schedule_ii",
+  "code": "P0729",
+  "title": "课程表 II（力扣 210）",
+  "difficulty": "medium",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K07-04"
+  ],
+  "source": "力扣 210 课程表 II (https://leetcode.cn/problems/course-schedule-ii/)",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "spj",
+    "float_eps": null,
+    "spj_script": "checker/spj.py"
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

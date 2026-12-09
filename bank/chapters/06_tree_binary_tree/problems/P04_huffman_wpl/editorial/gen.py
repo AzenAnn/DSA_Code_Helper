@@ -12,15 +12,26 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     rng = random.Random(20260604)
 
+    # 05: Fibonacci sequence up to 10^9
+    fib = [1, 1]
+    while fib[-1] + fib[-2] <= 1_000_000_000:
+        fib.append(fib[-1] + fib[-2])
+
     cases = [
-        ("01", format_case([5, 7, 2, 4])),
-        ("02", format_case([1000000000])),
-        ("03", format_case([1000000000] * 100)),
-        ("04", format_case([rng.randint(1, 1000000000) for _ in range(100000)])),
+        ("01", [5, 7, 2, 4]),
+        ("02", [1000000000]),
+        ("03", [100] * 16),
+        ("04", [1000000000] * 100),
+        ("05", fib),
+        ("06", [1000000000] + [1] * 5000),
+        ("07", [1 << (i % 20) for i in range(4096)]),
+        ("08", [rng.randint(900_000_000, 1_000_000_000) for _ in range(10000)]),
+        ("09", [rng.randint(1, 1_000_000_000) for _ in range(22000)]),
+        ("10", [rng.randint(1, 999) for _ in range(55000)]),
     ]
-    for cid, content in cases:
+    for cid, arr in cases:
         with open(os.path.join(out_dir, f"{cid}.in"), "w", encoding="utf-8", newline="\n") as f:
-            f.write(content)
+            f.write(format_case(arr))
 
 
 if __name__ == "__main__":

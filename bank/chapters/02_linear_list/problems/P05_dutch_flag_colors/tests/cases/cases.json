@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础混合序列", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "单元素边界（n=1）", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "单一颜色数组", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "仅含 0 与 2（缺少 1）", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "已有序数组", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "完全逆序数组", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "周期交替序列（2 1 0 重复）", "visibility": "hint" },
+  { "id": "08", "score": 10, "label": "中等规模随机测试（n=2000）", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "极端倾斜分布（n=50000）", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模随机性能测试（n=100000）", "visibility": "status_only" }
+]

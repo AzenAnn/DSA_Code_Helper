@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "经典样例模拟", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "FIFO 与 LRU 差异专项鉴别用例", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "最小容量 M=1 与含 0 号单词边界", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "内存充足 M >= N（永不淘汰，仅去重计数）", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "全篇同一单词（仅查 1 次）与大单词 ID 10^5", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "周期 M+1 颠簸序列（100% 缓存未命中）", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "周期 M 恰好全部命中序列", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "中等规模随机访问 M=50, N=5000", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "热点局部性访问模式 M=200, N=20000", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "极限规模性能测试 M=1000, N=50000", "visibility": "status_only" }
+]

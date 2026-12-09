@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "07_graph/P21_lc1584_min_cost_to_connect_al",
+  "code": "P0721",
+  "title": "连接所有点的最小费用（力扣 1584）",
+  "difficulty": "medium",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K07-02"
+  ],
+  "source": "力扣 1584 连接所有点的最小费用 (https://leetcode.cn/problems/min-cost-to-connect-all-points/)",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

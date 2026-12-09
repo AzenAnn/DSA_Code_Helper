@@ -1,0 +1,33 @@
+32
+put 5 10
+put 774 20
+put 1543 30
+remove 774
+put 1543 99
+get 1543
+remove 1543
+get 1543
+put 5 10
+put 1014 20
+put 2023 30
+remove 1014
+put 2023 99
+get 2023
+remove 2023
+get 2023
+put 5 10
+put 10012 20
+put 20019 30
+remove 10012
+put 20019 99
+get 20019
+remove 20019
+get 20019
+put 5 10
+put 65542 20
+put 131079 30
+remove 65542
+put 131079 99
+get 131079
+remove 131079
+get 131079

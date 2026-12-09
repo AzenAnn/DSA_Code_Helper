@@ -1,0 +1,10 @@
+9
+GET love 5
+SET love high 10
+SET love low 20
+GET love 5
+GET love 10
+GET love 15
+GET love 20
+GET love 25
+GET hate 25

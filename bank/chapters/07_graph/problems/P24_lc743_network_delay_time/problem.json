@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "07_graph/P24_lc743_network_delay_time",
+  "code": "P0724",
+  "title": "网络延迟时间（力扣 743）",
+  "difficulty": "medium",
+  "exam_frequency": "high",
+  "knowledge_points": [
+    "K07-03"
+  ],
+  "source": "力扣 743 网络延迟时间 (https://leetcode.cn/problems/network-delay-time/)",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 1024
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

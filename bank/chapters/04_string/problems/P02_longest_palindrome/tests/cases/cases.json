@@ -1,7 +1,62 @@
 [
-  { "id": "01", "score": 20, "label": "基础奇数回文与并列取最早", "visibility": "hint" },
-  { "id": "02", "score": 20, "label": "偶数长度回文子串", "visibility": "hint" },
-  { "id": "03", "score": 20, "label": "单字符与无重复字符边界", "visibility": "hint" },
-  { "id": "04", "score": 20, "label": "大小写敏感与多并列回文", "visibility": "status_only" },
-  { "id": "05", "score": 20, "label": "长度 5000 全相同与长回文压力测试", "visibility": "status_only" }
+  {
+    "id": "01",
+    "score": 10,
+    "label": "基础奇数回文与并列取最早",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "偶数长度回文子串",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "全互异字符边界（答案为首字符）",
+    "visibility": "full"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "大小写敏感与多并列回文",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "单字符与极短边界",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "全相同字符极端扩展压测（长度 5000）",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "交替周期串高密度奇数回文（长度 3000）",
+    "visibility": "hint"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "首尾极端位置最长回文测试（长度 4000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "多段等长长回文并列取最早（长度 4500）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "长度 5000 嵌入长偶回文压力测试",
+    "visibility": "status_only"
+  }
 ]

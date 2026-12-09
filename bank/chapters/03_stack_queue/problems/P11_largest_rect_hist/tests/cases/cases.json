@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础样例", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "单柱与零高边界（n=1）", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "含零分割区间与孤立高柱", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "严格递增柱高（检验末尾清栈）", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "严格递减柱高（检验左边界延伸）", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "等高平台与多零分割", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "山峰形与 V 字形对称柱状图", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "64位 long long 溢出测试（面积超 1e13）", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "30000 规模随机柱状图", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "50000 最大规模性能压力测试", "visibility": "status_only" }
+]

@@ -1,0 +1,12 @@
+2 11
+put 1 10
+put 2 20
+put 1 15
+put 3 30
+get 2
+get 1
+get 3
+put 4 40
+get 1
+get 3
+get 4

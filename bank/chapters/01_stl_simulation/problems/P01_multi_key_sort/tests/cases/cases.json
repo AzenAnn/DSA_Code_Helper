@@ -1,7 +1,62 @@
 [
-  { "id": "01", "score": 15, "label": "基础多关键字排序与名次计算", "visibility": "full" },
-  { "id": "02", "score": 20, "label": "第 K 名并列扩展与前导零学号", "visibility": "hint" },
-  { "id": "03", "score": 20, "label": "全员同分与 n=1/K=n 边界", "visibility": "hint" },
-  { "id": "04", "score": 20, "label": "三级关键字全覆盖（总分/语文/学号）", "visibility": "hint" },
-  { "id": "05", "score": 25, "label": "大规模排序性能测试（n=100000）", "visibility": "status_only" }
+  {
+    "id": "01",
+    "score": 10,
+    "label": "基础多关键字排序与名次计算",
+    "visibility": "full"
+  },
+  {
+    "id": "02",
+    "score": 10,
+    "label": "第 K 名并列扩展与前导零学号",
+    "visibility": "full"
+  },
+  {
+    "id": "03",
+    "score": 10,
+    "label": "全员同分与 K=1 边界",
+    "visibility": "full"
+  },
+  {
+    "id": "04",
+    "score": 10,
+    "label": "三级关键字全覆盖（字符串学号与数字序差异）",
+    "visibility": "hint"
+  },
+  {
+    "id": "05",
+    "score": 10,
+    "label": "n=1 单人边界与满分零分极值",
+    "visibility": "hint"
+  },
+  {
+    "id": "06",
+    "score": 10,
+    "label": "K=n 全员输出与多组并列跳跃名次",
+    "visibility": "hint"
+  },
+  {
+    "id": "07",
+    "score": 10,
+    "label": "总分与语文双同分仅靠学号字典序决胜",
+    "visibility": "hint"
+  },
+  {
+    "id": "08",
+    "score": 10,
+    "label": "逆序与重复分数段排序测试（n=4000, K=1500）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "09",
+    "score": 10,
+    "label": "高并列密度边界扩展压测（n=8000, K=2000）",
+    "visibility": "status_only"
+  },
+  {
+    "id": "10",
+    "score": 10,
+    "label": "大规模多关键字排序性能测试（n=10000, K=3000）",
+    "visibility": "status_only"
+  }
 ]

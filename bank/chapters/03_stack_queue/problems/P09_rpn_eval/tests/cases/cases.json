@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础样例（四则运算与负数）", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "单操作数边界（n=1）", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "减法与除法的非交换操作数顺序", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "负数除法向零截断检验", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "深度嵌套的左右偏斜表达式树", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "64位 long long 溢出边界检验", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "零值与连续负号混合运算", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "中等规模随机后缀表达式", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "较大规模随机四则混合表达式", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模性能压力测试", "visibility": "status_only" }
+]

@@ -1,0 +1,10 @@
+9
+put 0 0
+get 0
+put 1000000 0
+get 1000000
+put 0 1000000
+get 0
+remove 0
+get 0
+get 1000000

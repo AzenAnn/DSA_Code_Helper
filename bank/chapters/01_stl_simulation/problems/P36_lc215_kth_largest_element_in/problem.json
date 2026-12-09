@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "01_stl_simulation/P36_lc215_kth_largest_element_in",
+  "code": "P0136",
+  "title": "数组中的第 K 个最大元素",
+  "difficulty": "medium",
+  "exam_frequency": "medium",
+  "knowledge_points": [
+    "K01-01",
+    "K08-02"
+  ],
+  "source": "力扣 215",
+  "judge_mode": "stdio",
+  "languages": [
+    "cpp",
+    "py"
+  ],
+  "limits": {
+    "time_ms": 1000,
+    "memory_mb": 256,
+    "max_output_kb": 4096
+  },
+  "compare": {
+    "type": "ignore_trailing_whitespace",
+    "float_eps": null,
+    "spj_script": null
+  },
+  "entry_files": {
+    "cpp": {
+      "template": "templates/solution.cpp",
+      "driver": null,
+      "target_filename": "solution.cpp"
+    },
+    "py": {
+      "template": "templates/solution.py",
+      "driver": null,
+      "target_filename": "solution.py"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础子矩阵求和样例", "visibility": "hint" },
+  { "id": "02", "score": 10, "label": "1x1单元素矩阵边界", "visibility": "hint" },
+  { "id": "03", "score": 10, "label": "单行退化为一维前缀和", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "含负数与正负抵消测试", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "四角、单点、整行整列与全矩阵询问", "visibility": "status_only" },
+  { "id": "06", "score": 10, "label": "64位long long溢出专项测试", "visibility": "status_only" },
+  { "id": "07", "score": 10, "label": "棋盘正负交替矩阵校验", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "300x300最大尺寸矩阵测试", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "20000次最大询问量测试", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大子矩阵高频询问反暴力压测", "visibility": "status_only" }
+]

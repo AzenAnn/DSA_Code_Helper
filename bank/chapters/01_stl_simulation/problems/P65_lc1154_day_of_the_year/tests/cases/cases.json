@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": "01",
+      "score": 10,
+      "label": "基础平年样例（1 月与 2 月）",
+      "visibility": "full"
+    },
+    {
+      "id": "02",
+      "score": 10,
+      "label": "普通闰年 2 月 29 日与 3 月 1 日边界",
+      "visibility": "full"
+    },
+    {
+      "id": "03",
+      "score": 10,
+      "label": "世纪平年 1900 与 2100 易错点校验",
+      "visibility": "full"
+    },
+    {
+      "id": "04",
+      "score": 10,
+      "label": "400 倍数世纪闰年 2000 校验",
+      "visibility": "hint"
+    },
+    {
+      "id": "05",
+      "score": 10,
+      "label": "首日与末日边界（平年 365 / 闰年 366）",
+      "visibility": "hint"
+    },
+    {
+      "id": "06",
+      "score": 10,
+      "label": "全年 12 个月末日完整校验（平年与闰年）",
+      "visibility": "hint"
+    },
+    {
+      "id": "07",
+      "score": 10,
+      "label": "闰年 1 月与 2 月不应多加 1 天校验",
+      "visibility": "hint"
+    },
+    {
+      "id": "08",
+      "score": 10,
+      "label": "平年全年 365 天逐日完整遍历（2023 年）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "09",
+      "score": 10,
+      "label": "闰年全年 366 天逐日完整遍历（2024 年）",
+      "visibility": "status_only"
+    },
+    {
+      "id": "10",
+      "score": 10,
+      "label": "大规模跨世纪随机日期压测（T=10000）",
+      "visibility": "status_only"
+    }
+  ]
+}

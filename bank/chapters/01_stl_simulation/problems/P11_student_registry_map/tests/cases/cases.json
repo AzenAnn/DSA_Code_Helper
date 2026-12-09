@@ -1,0 +1,12 @@
+[
+  { "id": "01", "score": 10, "label": "基础增删改查与总数统计", "visibility": "full" },
+  { "id": "02", "score": 10, "label": "修改已有成绩不增加人数", "visibility": "full" },
+  { "id": "03", "score": 10, "label": "零分成绩与查询不存在不污染容器（mp[] 陷阱）", "visibility": "hint" },
+  { "id": "04", "score": 10, "label": "姓名大小写敏感与数字混合姓名", "visibility": "hint" },
+  { "id": "05", "score": 10, "label": "重复删除、空表删除与删后重新插入", "visibility": "hint" },
+  { "id": "06", "score": 10, "label": "极限成绩 0 与 10^9 及长度 20 姓名", "visibility": "hint" },
+  { "id": "07", "score": 10, "label": "中等规模随机增删改查 n=2000", "visibility": "status_only" },
+  { "id": "08", "score": 10, "label": "高频查询不存在姓名后的总数校验 n=6000", "visibility": "status_only" },
+  { "id": "09", "score": 10, "label": "高频覆盖修改与交替删除 n=10000", "visibility": "status_only" },
+  { "id": "10", "score": 10, "label": "大规模综合性能测试 n=15000", "visibility": "status_only" }
+]
