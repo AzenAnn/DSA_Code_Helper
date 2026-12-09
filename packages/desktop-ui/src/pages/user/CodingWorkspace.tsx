@@ -460,15 +460,17 @@ export const CodingWorkspace: React.FC<CodingWorkspaceProps> = ({
             </button>
           </div>
 
-          {/* Reset Template */}
+          {/* Reset Template / Clear Editor */}
           <button
             type="button"
             onClick={() => setConfirmResetOpen(true)}
-            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border border-default bg-subtle hover:bg-rose-500/15 hover:text-rose-400 hover:border-rose-500/30 text-xs text-secondary transition"
-            title="重置为初始模板代码"
+            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border border-default bg-subtle hover:bg-rose-500/15 hover:text-rose-400 hover:border-rose-500/30 text-xs text-secondary transition whitespace-nowrap shrink-0"
+            title={detail.judgeMode === 'function' ? '重置为初始函数模板' : '清空当前代码编辑区'}
           >
-            <RotateCcw className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">重置模板</span>
+            <RotateCcw className="w-3.5 h-3.5 shrink-0" />
+            <span className="hidden sm:inline">
+              {detail.judgeMode === 'function' ? '重置模板' : '清空代码'}
+            </span>
           </button>
         </div>
       </header>
@@ -710,12 +712,12 @@ export const CodingWorkspace: React.FC<CodingWorkspaceProps> = ({
           {/* Action Bar & Drawer */}
           <div className="shrink-0 bg-surface border-t border-default flex flex-col">
             {/* Action Bar + Drawer Tabs */}
-            <div className="h-11 px-3 flex items-center justify-between gap-2 border-b border-default">
-              <div className="flex items-center gap-1">
+            <div className="h-11 px-2.5 flex items-center justify-between gap-2 border-b border-default overflow-x-auto">
+              <div className="flex items-center gap-1 shrink-0">
                 <button
                   type="button"
                   onClick={() => setDrawerOpen((o) => !o)}
-                  className="p-1 rounded-md hover:bg-subtle text-secondary hover:text-primary mr-1"
+                  className="p-1 rounded-md hover:bg-subtle text-secondary hover:text-primary mr-0.5 shrink-0"
                   title={drawerOpen ? '收起控制台' : '展开控制台'}
                 >
                   {drawerOpen ? (
@@ -726,9 +728,9 @@ export const CodingWorkspace: React.FC<CodingWorkspaceProps> = ({
                 </button>
                 {(
                   [
-                    { id: 'custom', label: '自定义输入自测' },
+                    { id: 'custom', label: '自定义自测' },
                     { id: 'samples', label: '样例测试' },
-                    { id: 'judge', label: '正式评测报告' },
+                    { id: 'judge', label: '评测报告' },
                   ] as const
                 ).map((t) => (
                   <button
@@ -738,7 +740,7 @@ export const CodingWorkspace: React.FC<CodingWorkspaceProps> = ({
                       setBottomTab(t.id);
                       setDrawerOpen(true);
                     }}
-                    className={`px-2.5 py-1 rounded-lg text-xs font-medium transition ${
+                    className={`px-2 py-1 rounded-lg text-xs font-medium transition whitespace-nowrap shrink-0 ${
                       bottomTab === t.id && drawerOpen
                         ? 'bg-blue-600/15 text-blue-400'
                         : 'text-secondary hover:text-primary hover:bg-subtle'
@@ -749,17 +751,17 @@ export const CodingWorkspace: React.FC<CodingWorkspaceProps> = ({
                 ))}
               </div>
 
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-1.5 shrink-0">
                 <button
                   type="button"
                   onClick={() => void handleCustomRun()}
                   disabled={customRunning || Boolean(judgingMode)}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-subtle hover:bg-blue-600/15 text-primary border border-default text-xs font-medium transition disabled:opacity-50"
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-subtle hover:bg-blue-600/15 text-primary border border-default text-xs font-medium transition whitespace-nowrap shrink-0 disabled:opacity-50"
                   title="快捷键 Ctrl+Enter"
                 >
-                  <Play className="w-3.5 h-3.5 text-emerald-400" />
+                  <Play className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
                   <span>{customRunning ? '运行中…' : '自定义运行'}</span>
-                  <kbd className="hidden xl:inline text-[10px] font-mono text-muted px-1 rounded bg-surface">
+                  <kbd className="hidden 2xl:inline text-[10px] font-mono text-muted px-1 rounded bg-surface">
                     Ctrl+↵
                   </kbd>
                 </button>
@@ -768,9 +770,9 @@ export const CodingWorkspace: React.FC<CodingWorkspaceProps> = ({
                   type="button"
                   onClick={() => void handleRunJudge('samples')}
                   disabled={customRunning || Boolean(judgingMode)}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-subtle hover:bg-amber-500/15 text-primary border border-default text-xs font-medium transition disabled:opacity-50"
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-subtle hover:bg-amber-500/15 text-primary border border-default text-xs font-medium transition whitespace-nowrap shrink-0 disabled:opacity-50"
                 >
-                  <CheckCircle2 className="w-3.5 h-3.5 text-amber-400" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-amber-400 shrink-0" />
                   <span>{judgingMode === 'samples' ? '测试中…' : '跑样例'}</span>
                 </button>
 
@@ -778,10 +780,10 @@ export const CodingWorkspace: React.FC<CodingWorkspaceProps> = ({
                   type="button"
                   onClick={() => void handleRunJudge('all')}
                   disabled={customRunning || Boolean(judgingMode)}
-                  className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold transition shadow-sm disabled:opacity-50"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold transition shadow-sm whitespace-nowrap shrink-0 disabled:opacity-50"
                   title="快捷键 Ctrl+Shift+Enter"
                 >
-                  <Send className="w-3.5 h-3.5" />
+                  <Send className="w-3.5 h-3.5 shrink-0" />
                   <span>{judgingMode === 'all' ? '评测中…' : '提交评测'}</span>
                 </button>
               </div>

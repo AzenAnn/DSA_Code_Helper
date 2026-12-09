@@ -198,14 +198,24 @@ export function registerCommonIpc(engine: DsaEngine, mode: AppMode): void {
         language
       );
 
+      const entry = detail.meta.entry_files[resolvedLang];
+      const templateRel = entry?.template || path.join('templates', defaultTargetFilename(resolvedLang));
+      const templatePath = path.join(detail.bankDir, templateRel);
+
       try {
         const code = await fs.promises.readFile(filePath, 'utf8');
+        if (detail.meta.judge_mode === 'stdio') {
+          const templateCode = await readTextSafe(templatePath);
+          if (templateCode && code.trim() === templateCode.trim()) {
+            return { filePath, language: resolvedLang, code: '', exists: false };
+          }
+        }
         return { filePath, language: resolvedLang, code, exists: true };
       } catch {
-        // Fallback to template preview if student workspace file does not exist yet
-        const entry = detail.meta.entry_files[resolvedLang];
-        const templateRel = entry?.template || path.join('templates', defaultTargetFilename(resolvedLang));
-        const templatePath = path.join(detail.bankDir, templateRel);
+        // Stdio problems start with a clean blank editor; function-mode problems keep struct/signature template
+        if (detail.meta.judge_mode === 'stdio') {
+          return { filePath, language: resolvedLang, code: '', exists: false };
+        }
         const templateCode = await readTextSafe(templatePath);
         return { filePath, language: resolvedLang, code: templateCode, exists: false };
       }
@@ -234,9 +244,15 @@ export function registerCommonIpc(engine: DsaEngine, mode: AppMode): void {
       problemId: string,
       language: LanguageId
     ): Promise<{ filePath: string; code: string }> => {
-      const filePath = await engine.sync.resetProblemTemplate(problemId, language);
-      const code = await readTextSafe(filePath);
-      return { filePath, code };
+      const { detail, filePath } = await resolveWorkspaceTarget(engine, problemId, language);
+      if (detail.meta.judge_mode === 'stdio') {
+        await fs.promises.mkdir(path.dirname(filePath), { recursive: true });
+        await fs.promises.writeFile(filePath, '', 'utf8');
+        return { filePath, code: '' };
+      }
+      const resetPath = await engine.sync.resetProblemTemplate(problemId, language);
+      const code = await readTextSafe(resetPath);
+      return { filePath: resetPath, code };
     }
   );
 

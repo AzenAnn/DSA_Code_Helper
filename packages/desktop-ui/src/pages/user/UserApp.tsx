@@ -258,7 +258,7 @@ export function UserApp(): JSX.Element {
                 <div className="text-sm font-bold tracking-tight text-primary truncate">
                   DSA 上机助手
                 </div>
-                <div className="text-[10px] font-mono text-muted">STUDENT IDE · v2.0</div>
+                <div className="text-[10px] font-mono text-muted">STUDENT IDE · v3.0</div>
               </div>
             </div>
 

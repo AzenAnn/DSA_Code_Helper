@@ -931,6 +931,11 @@ export class CampusHubServer {
       const langsToInclude = candidateLangs.length > 0 ? candidateLangs : detail.languages;
 
       for (const lang of langsToInclude) {
+        // Stdio problems open with a clean blank editor; function-mode keeps required struct/signature
+        if (detail.judgeMode === 'stdio') {
+          templates[lang] = '';
+          continue;
+        }
         const entryCfg = detail.meta.entry_files[lang];
         if (entryCfg?.template) {
           const tmplPath = path.join(detail.bankDir, entryCfg.template);
