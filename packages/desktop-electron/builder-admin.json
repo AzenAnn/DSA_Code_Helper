@@ -22,8 +22,12 @@
               ],
     "extraResources":  [
                            {
-                               "from":  "staged-bank-admin",
-                               "to":  "bank"
+                               "from":  "staged-bank-admin.tar.gz",
+                               "to":  "bank.tar.gz"
+                           },
+                           {
+                               "from":  "staged-bank-admin-meta.json",
+                               "to":  "bank-meta.json"
                            },
                            {
                                "from":  "../desktop-ui/dist",

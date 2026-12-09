@@ -22,8 +22,12 @@
               ],
     "extraResources":  [
                            {
-                               "from":  "staged-bank-user",
-                               "to":  "bank"
+                               "from":  "staged-bank-user.tar.gz",
+                               "to":  "bank.tar.gz"
+                           },
+                           {
+                               "from":  "staged-bank-user-meta.json",
+                               "to":  "bank-meta.json"
                            },
                            {
                                "from":  "../desktop-ui/dist",

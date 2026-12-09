@@ -28,3 +28,5 @@ __pycache__/
 .DS_Store
 Thumbs.db
 packages/desktop-electron/bundle/
+packages/desktop-electron/staged-bank*.tar.gz
+packages/desktop-electron/staged-bank*-meta.json

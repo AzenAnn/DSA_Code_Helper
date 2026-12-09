@@ -1,16 +1,19 @@
 #!/usr/bin/env node
 /**
  * Release staging script for DSA_Code_Helper Desktop executables.
+ * Packs bank into a single `staged-bank-<mode>.tar.gz` archive so NSIS Portable
+ * unpacks 1 file (~2s) instead of 9,000+ loose files (~150s on Windows Defender)!
  *
  * Usage:
- *   node scripts/prepare-release.js user   -> prepares staged-bank-user/ (STRIPS ALL editorial/ folders!)
- *   node scripts/prepare-release.js admin  -> prepares staged-bank-admin/ (PRIVATE ADMIN BUILD ONLY!)
+ *   node scripts/prepare-release.js user   -> stages staged-bank-user.tar.gz (STRIPS ALL editorial/ folders!)
+ *   node scripts/prepare-release.js admin  -> stages staged-bank-admin.tar.gz (PRIVATE ADMIN BUILD ONLY!)
  */
 
 'use strict';
 
 const fs = require('fs');
 const path = require('path');
+const { execFileSync } = require('child_process');
 const { generateIcons } = require('./gen-icons');
 
 const REPO_ROOT = path.resolve(__dirname, '..');
@@ -78,13 +81,9 @@ function assertNoEditorialPresent(rootDir) {
   }
 }
 
-function removeDirSync(targetDir) {
-  if (!fs.existsSync(targetDir)) return;
-  if (typeof fs.rmSync === 'function') {
-    fs.rmSync(targetDir, { recursive: true, force: true });
-    return;
-  }
-  fs.rmdirSync(targetDir, { recursive: true });
+function removePathSync(targetPath) {
+  if (!fs.existsSync(targetPath)) return;
+  fs.rmSync(targetPath, { recursive: true, force: true });
 }
 
 function main() {
@@ -99,34 +98,64 @@ function main() {
     process.exit(1);
   }
 
-  // 1. Ensure icons (.png + .ico) exist
   console.log('[prepare-release] Generating application icons...');
   generateIcons(REPO_ROOT);
 
-  // 2. Stage problem bank
   const isUser = target === 'user';
   const stagedDir = path.join(ELECTRON_DIR, isUser ? 'staged-bank-user' : 'staged-bank-admin');
+  const archivePath = path.join(ELECTRON_DIR, isUser ? 'staged-bank-user.tar.gz' : 'staged-bank-admin.tar.gz');
+  const metaPath = path.join(ELECTRON_DIR, isUser ? 'staged-bank-user-meta.json' : 'staged-bank-admin-meta.json');
 
-  removeDirSync(stagedDir);
+  removePathSync(stagedDir);
+  removePathSync(archivePath);
+  removePathSync(metaPath);
+
   const stats = { copiedFiles: 0, strippedEditorialDirs: 0 };
   copyFilteredDir(BANK_SRC, stagedDir, isUser, stats);
 
   if (isUser) {
     assertNoEditorialPresent(stagedDir);
-    console.log(`[prepare-release] USER staged bank ready: ${stagedDir}`);
     console.log(
-      `[prepare-release] Copied ${stats.copiedFiles} files; strictly stripped ${stats.strippedEditorialDirs} editorial/ directories.`
+      `[prepare-release] USER staged bank filtered: ${stats.copiedFiles} files; strictly stripped ${stats.strippedEditorialDirs} editorial/ directories.`
     );
     console.log('[prepare-release] Verified: ZERO editorial/ folders in DSA-User.exe resources.');
   } else {
-    console.log(`[prepare-release] ADMIN staged bank ready: ${stagedDir}`);
-    console.log(`[prepare-release] Copied ${stats.copiedFiles} files (full bank with editorials).`);
+    console.log(`[prepare-release] ADMIN staged bank filtered: ${stats.copiedFiles} files (full bank with editorials).`);
     console.log('');
     console.log('========================================================================');
     console.log('⚠️ PRIVATE ADMIN BUILD -> release-admin/ (严禁上传至公开 GitHub Release!)');
     console.log('========================================================================');
     console.log('');
   }
+
+  // Read bank_version from manifest.json
+  let bankVersion = '3.0.0';
+  let problemCount = 0;
+  try {
+    const m = JSON.parse(fs.readFileSync(path.join(stagedDir, 'manifest.json'), 'utf8'));
+    if (m.bank_version) bankVersion = String(m.bank_version);
+    if (m.problems && typeof m.problems === 'object') problemCount = Object.keys(m.problems).length;
+  } catch {
+    // fallback
+  }
+
+  console.log(`[prepare-release] Archiving ${stats.copiedFiles} files into single ${path.basename(archivePath)}...`);
+  const tarExe = process.platform === 'win32' ? 'tar.exe' : 'tar';
+  execFileSync(tarExe, ['-czf', archivePath, '-C', stagedDir, '.'], { stdio: 'inherit' });
+
+  const archiveSizeMB = (fs.statSync(archivePath).size / (1024 * 1024)).toFixed(2);
+  const meta = {
+    bank_version: bankVersion,
+    mode: target,
+    problem_count: problemCount,
+    file_count: stats.copiedFiles,
+    built_at: new Date().toISOString(),
+  };
+  fs.writeFileSync(metaPath, JSON.stringify(meta, null, 2) + '\n', 'utf8');
+
+  // Remove loose staging directory so electron-builder never touches 9,000 loose files
+  removePathSync(stagedDir);
+  console.log(`[prepare-release] Archive ready: ${archivePath} (${archiveSizeMB} MB, v${bankVersion}, ${problemCount} problems)`);
 }
 
 main();
