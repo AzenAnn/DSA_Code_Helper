@@ -1,0 +1,50 @@
+{
+    "appId":  "com.dsahelper.user",
+    "productName":  "DSA上机助手-学生端",
+    "electronVersion":  "33.4.11",
+    "electronDist":  "../../node_modules/electron/dist",
+    "npmRebuild":  false,
+    "directories":  {
+                        "output":  "../../release-user"
+                    },
+    "extraMetadata":  {
+                          "main":  "bundle/main-user.js",
+                          "dependencies":  {
+
+                                           },
+                          "name":  "dsa-helper-user"
+                      },
+    "files":  [
+                  "bundle/main-user.js",
+                  "bundle/preload.js",
+                  "package.json",
+                  "!node_modules/**/*"
+              ],
+    "extraResources":  [
+                           {
+                               "from":  "staged-bank-user",
+                               "to":  "bank"
+                           },
+                           {
+                               "from":  "../desktop-ui/dist",
+                               "to":  "ui"
+                           }
+                       ],
+    "win":  {
+                "icon":  "assets/icon-user.ico",
+                "signAndEditExecutable":  true,
+                "target":  [
+                               {
+                                   "target":  "portable",
+                                   "arch":  [
+                                                "x64"
+                                            ]
+                               }
+                           ],
+                "artifactName":  "DSA-User-${version}-Portable.exe"
+            },
+    "portable":  {
+                     "artifactName":  "DSA-User-${version}-Portable.exe"
+                 },
+    "compression":  "normal"
+}

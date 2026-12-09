@@ -1,0 +1,50 @@
+{
+    "appId":  "com.dsahelper.admin",
+    "productName":  "DSA上机控制台-管理员专用",
+    "electronVersion":  "33.4.11",
+    "electronDist":  "../../node_modules/electron/dist",
+    "npmRebuild":  false,
+    "directories":  {
+                        "output":  "../../release-admin"
+                    },
+    "extraMetadata":  {
+                          "main":  "bundle/main-admin.js",
+                          "dependencies":  {
+
+                                           },
+                          "name":  "dsa-helper-admin"
+                      },
+    "files":  [
+                  "bundle/main-admin.js",
+                  "bundle/preload.js",
+                  "package.json",
+                  "!node_modules/**/*"
+              ],
+    "extraResources":  [
+                           {
+                               "from":  "staged-bank-admin",
+                               "to":  "bank"
+                           },
+                           {
+                               "from":  "../desktop-ui/dist",
+                               "to":  "ui"
+                           }
+                       ],
+    "win":  {
+                "icon":  "assets/icon-admin.ico",
+                "signAndEditExecutable":  true,
+                "target":  [
+                               {
+                                   "target":  "portable",
+                                   "arch":  [
+                                                "x64"
+                                            ]
+                               }
+                           ],
+                "artifactName":  "DSA-Admin-PRIVATE-${version}-Portable.exe"
+            },
+    "portable":  {
+                     "artifactName":  "DSA-Admin-PRIVATE-${version}-Portable.exe"
+                 },
+    "compression":  "normal"
+}

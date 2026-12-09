@@ -1,0 +1,330 @@
+@import 'katex/dist/katex.min.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='dark'] {
+  --bg-app: #0a0f1a;
+  --bg-surface: #111827;
+  --bg-elevated: #162033;
+  --bg-subtle: #1e293b;
+  --border-default: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.28);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+  --accent-soft: rgba(59, 130, 246, 0.14);
+  --code-bg: #0c1220;
+  --code-inline-bg: rgba(148, 163, 184, 0.14);
+  --scrollbar-thumb: rgba(148, 163, 184, 0.22);
+  --scrollbar-thumb-hover: rgba(148, 163, 184, 0.38);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.28);
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  --bg-app: #f4f6fa;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #eef2f6;
+  --border-default: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-soft: rgba(37, 99, 235, 0.1);
+  --code-bg: #f8fafc;
+  --code-inline-bg: rgba(15, 23, 42, 0.07);
+  --scrollbar-thumb: rgba(100, 116, 139, 0.28);
+  --scrollbar-thumb-hover: rgba(100, 116, 139, 0.48);
+  --shadow-card: 0 2px 12px rgba(15, 23, 42, 0.06);
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: Inter, 'PingFang SC', 'Microsoft YaHei UI', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Crisp custom scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--scrollbar-thumb-hover);
+}
+
+/* Utility card/surface helpers */
+.glass-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  box-shadow: var(--shadow-card);
+}
+
+.panel-border {
+  border-color: var(--border-default);
+}
+
+/* Markdown Prose Styling */
+.dsa-markdown {
+  color: var(--text-primary);
+  font-size: 0.9375rem;
+  line-height: 1.72;
+  word-break: break-word;
+}
+
+.dsa-markdown > *:first-child {
+  margin-top: 0;
+}
+
+.dsa-markdown > *:last-child {
+  margin-bottom: 0;
+}
+
+.dsa-markdown h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 1.4rem 0 0.85rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--border-default);
+  color: var(--text-primary);
+}
+
+.dsa-markdown h2 {
+  font-size: 1.18rem;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  margin: 1.35rem 0 0.65rem;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.dsa-markdown h3 {
+  font-size: 1.02rem;
+  font-weight: 600;
+  margin: 1.1rem 0 0.5rem;
+  color: var(--text-primary);
+}
+
+.dsa-markdown h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0.9rem 0 0.4rem;
+  color: var(--text-secondary);
+}
+
+.dsa-markdown p {
+  margin: 0.6rem 0;
+  color: var(--text-primary);
+}
+
+.dsa-markdown ul,
+.dsa-markdown ol {
+  margin: 0.55rem 0;
+  padding-left: 1.45rem;
+}
+
+.dsa-markdown ul {
+  list-style-type: disc;
+}
+
+.dsa-markdown ol {
+  list-style-type: decimal;
+}
+
+.dsa-markdown li {
+  margin: 0.3rem 0;
+}
+
+.dsa-markdown li > p {
+  margin: 0.25rem 0;
+}
+
+.dsa-markdown a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.dsa-markdown hr {
+  border: 0;
+  border-top: 1px solid var(--border-default);
+  margin: 1.25rem 0;
+}
+
+.dsa-markdown blockquote {
+  margin: 0.85rem 0;
+  padding: 0.65rem 1rem;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 0 0.5rem 0.5rem 0;
+  color: var(--text-secondary);
+}
+
+.dsa-markdown blockquote p {
+  margin: 0.2rem 0;
+  color: inherit;
+}
+
+.dsa-markdown code:not(pre code) {
+  font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+  font-size: 0.84em;
+  padding: 0.14rem 0.38rem;
+  border-radius: 0.32rem;
+  background: var(--code-inline-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border-default);
+}
+
+.dsa-markdown .dsa-code-wrapper {
+  position: relative;
+  margin: 0.85rem 0;
+  border-radius: 0.625rem;
+  border: 1px solid var(--border-default);
+  background: var(--code-bg);
+  overflow: hidden;
+}
+
+.dsa-markdown .dsa-code-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.35rem 0.75rem;
+  border-bottom: 1px solid var(--border-default);
+  background: var(--bg-subtle);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-family: 'JetBrains Mono', Consolas, monospace;
+}
+
+.dsa-markdown .dsa-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.18rem 0.52rem;
+  border-radius: 0.35rem;
+  border: 1px solid var(--border-default);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.72rem;
+  font-family: Inter, 'PingFang SC', sans-serif;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.dsa-markdown .dsa-copy-btn:hover {
+  border-color: var(--accent);
+  color: var(--text-primary);
+  background: var(--accent-soft);
+}
+
+.dsa-markdown .dsa-copy-btn[data-copied='true'] {
+  border-color: rgba(16, 185, 129, 0.5);
+  color: #10b981;
+  background: rgba(16, 185, 129, 0.12);
+}
+
+.dsa-markdown pre {
+  margin: 0;
+  padding: 0.85rem 1rem;
+  overflow-x: auto;
+  font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+  font-size: 0.83rem;
+  line-height: 1.58;
+  color: var(--text-primary);
+  background: transparent;
+}
+
+.dsa-markdown pre code {
+  font-family: inherit;
+  background: transparent;
+  padding: 0;
+  border: 0;
+  font-size: inherit;
+}
+
+.dsa-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.9rem 0;
+  font-size: 0.86rem;
+  border: 1px solid var(--border-default);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.dsa-markdown thead {
+  background: var(--bg-subtle);
+}
+
+.dsa-markdown th,
+.dsa-markdown td {
+  padding: 0.55rem 0.78rem;
+  border: 1px solid var(--border-default);
+  text-align: left;
+}
+
+.dsa-markdown th {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.dsa-markdown td {
+  color: var(--text-secondary);
+}
+
+.dsa-markdown .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.45rem 0;
+  margin: 0.6rem 0;
+}
+
+/* Subtle toast entrance */
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-toast-in {
+  animation: toastIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

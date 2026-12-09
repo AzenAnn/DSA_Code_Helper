@@ -2,22 +2,22 @@
 
 # 🧠 DSA Code Helper
 
-**大学《数据结构》期末上机备考系统 · 本地自动评测 · 考点模板库 · VS Code 一体化插件**
+**大学《数据结构》期末上机备考平台 · 桌面独立端 (.exe) · 校园网实时出分考试 · 离线自动评测 · VS Code 插件**
 
+[![Release](https://img.shields.io/github/v/release/AzenAnn/DSA_Code_Helper?label=Download%20DSA-User.exe&color=2ea44f&logo=windows)](https://github.com/AzenAnn/DSA_Code_Helper/releases/latest)
+[![Electron](https://img.shields.io/badge/Desktop-Electron%20%2B%20Monaco%20%2B%20KaTeX-47848F?logo=electron&logoColor=white)](#-三桌面端-exe-快速使用推荐)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![C++17](https://img.shields.io/badge/C%2B%2B-17%20(No%20bits%2Fstdc%2B%2B.h)-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![VS Code Extension](https://img.shields.io/badge/VS%20Code-Extension%20Ready-007ACC?logo=visualstudiocode&logoColor=white)](./packages/vscode-ext)
-[![Chapters](https://img.shields.io/badge/Chapters-10%20%7C%2029%20Problems-2ea44f)](#-四10-大章节与-29-道核心题库总览)
-[![Zero Deps](https://img.shields.io/badge/Core%20Runtime-Zero%20Deps-orange)](#-二系统架构)
+[![Chapters](https://img.shields.io/badge/Chapters-10%20%7C%2029%20Problems-6366f1)](#-五10-大章节与-29-道核心题库总览)
 
-[快速开始](#-三快速开始) · [核心特性](#-一核心特性) · [题库总览](#-四10-大章节与-29-道核心题库总览) · [VS Code 插件](#-五vs-code-使用与插件体验) · [维护与录题](#-六维护者指南增删题目与校验) · [路线图](#-七后续规划)
+[下载学生端 .exe](https://github.com/AzenAnn/DSA_Code_Helper/releases/latest) · [核心特性](#-一核心特性) · [系统架构](#-二系统架构) · [题库总览](#-五10-大章节与-29-道核心题库总览) · [VS Code 插件](#-六vs-code-与命令行模式) · [维护指南](#-七维护者指南)
 
 </div>
 
 ---
 
-> **DSA Code Helper** 是一套专为大学《数据结构》期末上机考试设计的本地化训练工程。  
-> 集 **章节考点笔记、无万能头 C++17 必背模板、离线沙箱自动评测（含 Windows 峰值内存 MLE 监测）、一键断点调试、读写分离安全同步** 与 **VS Code 插件** 于一体，打开编辑器即可专注刷题。
+> **DSA Code Helper v2.0** 现已全面升级为 **单机离线刷题 + 校园网联机实时出分考试** 双模桌面平台！  
+> 学生双击便携版 **`DSA-User-2.0.0-Portable.exe`** 即可开箱使用（离线内置 VS Code 同款 **Monaco Editor** 与 **KaTeX 数学公式**、自定义输入自测、流式沙箱评测、10 大章节 29 道高频机试题与无万能头 C++17 必背模板）；连入校园网后自动接收定时考试通知、参与实时出分排名并一键更新题库。
 
 ---
 
@@ -25,105 +25,105 @@
 
 | 模块 | 能力说明 |
 | :--- | :--- |
-| 📚 **考点 × 模板 × 题目闭环** | 完整覆盖 **第 0～9 章共 10 大知识章节、29 个高频考纲考点、29 道核心机试题**；每章内置 `notes.md`（考点清单、必背代码模板、复杂度对比、易错点）。 |
-| 🛡️ **严格适配学校 OJ 规范** | 全库基于 **C++17**（支持 C / Python），**严禁 `<bits/stdc++.h>` 万能头**，所有模板与标程均按需精确包含标准头文件，编译零警告。 |
-| ⚙️ **三模式离线沙箱评测** | 支持 **`stdio`（标准 IO）**、**`function`（核心函数填空 + 自动拼装 Driver）** 与 **`spj`（Special Judge 多解校验，如拓扑排序）**。 |
-| 📊 **跨平台资源监控与中文诊断** | 支持 **TLE 进程树强杀**、**Windows 原生 JobObject 峰值内存采集与真 MLE 判定**、**OLE 输出截断**、**WA 逐行 Diff** 以及 **RE 段错误/栈溢出/除零中文提示**。 |
-| 🔄 **读写分离与安全热更新** | `bank/`（只读题库）与 `workspace/`（学生答题区）彻底解耦；随时增删题目文件夹一键同步，**绝不覆盖已写代码**（模板变更生成 `.new`，下架题目自动归档至 `_archived/`）。 |
-| 🧩 **零插件 & VS Code 插件双模式** | 零配置支持 `Ctrl+Shift+B` 一键评测与 `F5` 一键断点调试；同时内置完整的 VS Code 插件（侧边栏章节树、顶部 CodeLens、实时 Diff 与薄弱考点 Webview 看板），支持 `esbuild` 单文件打包 `.vsix`。 |
-| ⏱️ **限时模拟考架构预留** | 已预留 `bank/exams/`、`IExamService`、`ds-judge exam` 与插件入口，后续可直接扩展独立窗口的限时整卷模拟训练（如 120 分钟 8 题）。 |
+| 💻 **学生端独立桌面应用 (`DSA-User.exe`)** | 绿色便携单文件，离线内置 **Monaco Editor** 与 **KaTeX**；集成首页做题统计、**考试通知面板**、10 章题库与模板速查、左右分栏做题工作台、**自定义输入实时测试输出**、历史提交代码回看与深/浅色主题切换。 |
+| 🌐 **校园网联机实时出分考试 (IOI 模式)** | 支持局域网 **UDP 自动发现考场** + WebSocket 实时推送通知/广播；**未开考严格防泄题 (HTTP 403)**，开考后服务端多 Worker 并发判题、逐点实时回推得分与排行榜，并支持导出 UTF-8 Excel 成绩表。 |
+| 📚 **考点 × 模板 × 题目完整闭环** | 完整对齐《数据结构机试手册》**第 0～9 章共 10 大知识章节、29 个高频考点、29 道核心机试题**；每章内置 `notes.md`（必背模板、复杂度对照、易错点）。 |
+| 🛡️ **严格适配学校 OJ 规范** | 全库基于 **C++17**（兼容 C / Python），**严禁 `<bits/stdc++.h>` 万能头**，所有模板与标程均按需精确包含标准头文件，编译零警告；公开学生端 Release **严格剥离全部标程答案与管理端代码**。 |
+| ⚙️ **三模式沙箱评测与 Win32 内存监控** | 支持 **`stdio`（标准 IO）**、**`function`（核心函数填空 + 自动拼装 Driver）** 与 **`spj`（Special Judge 多解校验）**；支持 TLE 进程树强杀、**Windows 原生 JobObject 峰值内存采集与真 MLE 判定**、OLE 截断、WA 逐行 Diff 与 RE 中文诊断。 |
+| 🔄 **读写分离与安全热更新** | `bank/`（题库层）与 `workspace/`（学生作答区）彻底解耦；一键同步最新题库**绝不覆盖已写代码**（模板变更生成 `.new`，下架题目自动归档至 `_archived/`）。 |
+| 🧩 **同时保留 CLI 与 VS Code 插件** | 同样支持 VS Code 内 `Ctrl+Shift+B` 一键评测、`F5` 一键断点调试及完整 VS Code 插件体验。 |
 
 ---
 
 ## 🏗️ 二、系统架构
 
-项目采用 **数据层 / 核心引擎层 / 交互层** 三层解耦的 TypeScript Monorepo 架构，核心运行时零外部依赖：
-
 ```mermaid
 flowchart TB
-    subgraph UI["交互层 Presentation"]
-        CLI["CLI 工具<br/>ds-judge / ds-admin"]
-        TASKS["零插件集成<br/>.vscode/tasks.json & launch.json"]
-        EXT["VS Code 插件<br/>侧边栏树 · CodeLens · Webview"]
+    subgraph DESKTOP["桌面双模应用 (Electron + React + Monaco + KaTeX)"]
+        USER["DSA-User.exe (学生端 · 公开分发)<br/>首页看板 · 题库 · 自定义运行 · 考场模式"]
+        ADMIN["DSA-Admin.exe (管理端 · 仅管理员私用)<br/>一键开服 · 定时发考试 · 监考导出 · 题库热发布"]
+    end
+
+    subgraph SERVER["校园网联机引擎 @dsa/server"]
+        HUB["HTTP REST + WebSocket 推送<br/>UDP 局域网自动发现 · IOI 并发判题队列 · 防提前泄题"]
+    end
+
+    subgraph VSC["编辑器 & 命令行入口"]
+        CLI["CLI: ds-judge / ds-admin"]
+        EXT["VS Code 插件 & Tasks/Launch"]
     end
 
     subgraph CORE["核心引擎层 @dsa/core (Zero Runtime Deps)"]
-        SCAN["RepoScanner<br/>动态发现章节/题目/考点"]
-        JUDGE["JudgeEngine & Sandbox<br/>stdio / function / SPJ / Win32 MLE"]
-        SYNC["SyncManager<br/>安全读写分离增量同步"]
-        PROG["ProgressStore & ExamService<br/>进度统计 · 薄弱考点 · 模考预留"]
+        ENG["RepoScanner · JudgeEngine(stdio/function/spj/customRun)<br/>Win32 JobObject MLE · SyncManager · ProgressStore · ExamService"]
     end
 
-    subgraph DATA["本地目录层"]
-        BANK["bank/ (只读题库)<br/>syllabus · notes · templates · tests"]
-        WS["workspace/ (学生作答区)<br/>永不覆写 · 删题自动归档"]
-        STATE[".ds-judge/<br/>config · progress · build_cache"]
-    end
-
-    CLI & TASKS & EXT --> CORE
-    CORE --> BANK & WS & STATE
+    USER -- "校园网 LAN (HTTP / WS / UDP)" --> HUB
+    ADMIN -- "内嵌启停" --> HUB
+    USER & ADMIN & HUB & CLI & EXT --> ENG
 ```
 
-### 目录结构
+### Monorepo 目录结构
 
 ```text
 DSA_Code_Helper/
-├── bank/                         # 【只读题库】按 10 个章节组织，支持直接增删题目文件夹
-│   ├── syllabus.json             # 10 章 29 考点完整考纲（权重、标签、常见踩坑）
-│   ├── manifest.json             # 自动生成的题库版本与 SHA-256 指纹清单
-│   ├── exams/                    # 【预留】限时模拟考试套卷蓝图目录
-│   └── chapters/                 # 00_basics ~ 09_search（每章含 chapter.json / notes.md / problems/）
-├── workspace/                    # 【学生作答区】首次运行 `npm run sync` 自动生成（已加入 .gitignore）
+├── bank/                         # 【题库与考纲】10 大章节 (00_basics ~ 09_search) + syllabus.json + exams/
 ├── packages/
-│   ├── core/                     # @dsa/core       核心扫描、评测、沙箱、同步、进度与管理引擎
-│   ├── cli/                      # @dsa/cli        学生端 ds-judge & 维护端 ds-admin
-│   └── vscode-ext/               # @dsa/vscode-ext VS Code 插件（支持 esbuild 打包 .vsix）
+│   ├── core/                     # @dsa/core             扫描、沙箱评测、customRun、Win32 MLE、同步、进度与管理引擎
+│   ├── server/                   # @dsa/server           校园网 HTTP/WS 服务端、UDP 发现、IOI 判题队列、去答案打包分发
+│   ├── desktop-ui/               # @dsa/desktop-ui       React + Tailwind + 本地 Monaco Editor + KaTeX 前端
+│   ├── desktop-electron/         # @dsa/desktop-electron Electron 双端壳（物理隔离 User / Admin 构建配置）
+│   ├── cli/                      # @dsa/cli              学生端 ds-judge & 维护端 ds-admin
+│   └── vscode-ext/               # @dsa/vscode-ext       VS Code 扩展工程（支持 esbuild 打包 .vsix）
 ├── scripts/
-│   └── regression-test.js        # 核心引擎 10 项端到端回归测试（AC/WA/CE/TLE/MLE/OLE/RE/SPJ/Sync/Exam）
-├── .ds-judge/config.json         # 默认语言、编译器参数与题库同步源配置
-└── .vscode/                      # 开箱即用的评测任务、C++ 一键断点调试与插件 F5 启动配置
+│   ├── regression-test.js        # 核心引擎 10 项回归测试（AC/WA/CE/TLE/MLE/OLE/RE/SPJ/Sync/Exam）
+│   ├── campus-e2e-test.js        # 校园网 7 步全链路 E2E 测试（customRun/防泄题/IOI并发判题/WS广播/CSV/题库包）
+│   ├── gen-icons.js              # 零依赖生成学生端/管理端专属多尺寸 .ico 图标
+│   └── prepare-release.js        # 发布前预处理（学生端严格剥离全部 editorial/ 标程答案）
+└── .vscode/                      # VS Code 零插件评测任务、一键断点调试与插件 F5 配置
 ```
 
 ---
 
-## 🚀 三、快速开始
+## 🚀 三、桌面端 `.exe` 快速使用（推荐）
+
+### 方式 1：直接下载绿色便携版（免配置 Node.js）
+1. 前往本仓库右侧 [**Releases**](https://github.com/AzenAnn/DSA_Code_Helper/releases/latest) 下载 **`DSA-User-2.0.0-Portable.exe`**。
+2. 确保本机已安装 C++ 编译器（如 MinGW-w64 / llvm-mingw / Dev-C++ 的 `g++`，软件「环境与连接」页会自动检测）。
+3. **双击运行**即可自动初始化全部 10 章 29 道题：
+   - **单机刷题**：打开任意题目，在右侧编辑器敲代码，按 **`Ctrl + Enter`** 自定义输入自测，按 **`Ctrl + Shift + Enter`** 提交评测查看逐点状态与 Diff。
+   - **参加校园网定时考试**：打开左侧「环境与连接」-> 点击「扫描校园网服务器」（或输入老师公布的 `http://IP:8765`）填写学号姓名连接即可自动接收考试通知与实时出分排名。
+
+> **安全隔离说明**：公开的 GitHub Release **仅提供学生端 `DSA-User-Portable.exe`**，且构建时已严格剔除全部 `editorial/` 标程答案与管理端代码；管理端产物目录 `release-admin/` 已在 `.gitignore` 中永久屏蔽，仅管理员本机私用。
+
+---
+
+## 🛠️ 四、从源码开发与打包
 
 ### 环境要求
-- **Node.js** >= 18（推荐 20 / 24）
-- **C/C++ 编译器**：`g++` / `gcc`（支持 C++17，如 MinGW-w64 / llvm-mingw / GCC / Clang）
-- **Python 3**（用于 Python 题型、`spj.py` 多解校验与 `gen.py` 造数据）
-
-### 3 步开始刷题
+- **Node.js** >= 20（推荐 24）
+- **C/C++ 编译器**：`g++` / `gcc`（C++17）
+- **Python 3**（用于 Python 题型、`spj.py` 与 `gen.py`）
 
 ```bash
-# 1. 安装开发依赖并编译整个工作区（core + cli + vscode-ext）
+# 1. 安装依赖并全量编译全部 6 个工作区包
 npm install
-npm run build
+npm run build:all
 
-# 2. 初始化本地学生作答区 workspace/（自动拷贝各题初始代码模板）
-npm run sync
+# 2. 启动桌面端开发运行（支持同时双开调试）
+npm run dev:user
+npm run dev:admin
 
-# 3. 查看章节题库与进度
-npm run judge -- list
+# 3. 打包便携版学生端 .exe（输出至 release-user/，自动剥离全部答案与管理端）
+npm run release:user
+
+# 4. 运行自动化回归测试 & 校园网全链路 E2E 测试
+npm run test:regression
+node scripts/campus-e2e-test.js
 ```
-
-完成后，在 VS Code 中打开 `workspace/` 下的任意题目文件（如 `workspace/02_linear_list/P01_reverse_linked_list/solution.cpp`）：
-- 编写代码后直接按 **`Ctrl + Shift + B`**（macOS: `Cmd + Shift + B`），即可一键编译并评测全部测试点！
-- 或在终端运行：
-  ```bash
-  # 评测指定题目全部测试点
-  npm run judge -- run --problem 02_linear_list/P01_reverse_linked_list --mode all
-
-  # 仅运行公开样例
-  npm run judge -- run --problem 02_linear_list/P01_reverse_linked_list --mode samples
-
-  # 查看薄弱考点诊断报告
-  npm run judge -- report --weak-points
-  ```
 
 ---
 
-## 📖 四、10 大章节与 29 道核心题库总览
+## 📖 五、10 大章节与 29 道核心题库总览
 
 > 每章目录下均配有 `notes.md`（原版无万能头必背代码模板 + 易错点清单），当前考纲覆盖 **28 / 29（97%）**，全库标程通过 `ds-admin verify` 100% 校验。
 
@@ -142,81 +142,40 @@ npm run judge -- list
 
 ---
 
-## 🧩 五、VS Code 使用与插件体验
+## 🧩 六、VS Code 与命令行模式
 
-### 方式 A：零插件直接刷题
-- **一键全量评测**：打开 `workspace/.../solution.cpp`，按 `Ctrl + Shift + B`。
-- **更多快捷任务**：`Ctrl + Shift + P` -> `Tasks: Run Task`：
-  - `DSA: 仅运行公开样例`
-  - `DSA: 一键更新最新题库`
-  - `DSA: 查看考点薄弱报告`
-  - `DSA: 准备当前题目断点调试 (编译 -g)`
-- **一键断点调试 C++**：打开题目代码并打好断点，在左侧 **运行和调试**（`Ctrl + Shift + D`）选择 **`DSA: 断点调试当前题目 (自动重定向样例输入)`** 按 `F5`，系统会自动以 `-g -O0` 编译（含 `function` 题 Driver 自动拼接）并重定向 `tests/samples/01.in` 进入调试。
+除独立桌面 `.exe` 外，本工程同样保留完整的 VS Code 与命令行刷题体验：
 
-### 方式 B：启动 / 打包 VS Code 插件
-1. **立即体验（Extension Development Host）**：在左侧运行调试面板选择 **`DSA: 运行/调试 VS Code 插件`** 后按 **`F5`**，即可在新窗口中体验：
-   - 左侧 **「数据结构上机」** 活动栏：按章节浏览考点笔记（Markdown 预览）与题目状态图标（AC / WA / 未做）。
-   - 编辑器顶部 **CodeLens 悬浮操作栏**：`▶ 运行样例` | `✔ 提交评测` | `📖 查看题面` | `↺ 重置模板`。
-   - **Webview 可视化面板**：题面展示、流式实时评测表格与左右对照 WA Diff、期末薄弱考点看板。
-   - 底部状态栏：实时 AC 进度统计与一键更新题库按钮。
-2. **独立打包 `.vsix` 安装**：
-   ```bash
-   # 使用 esbuild 将扩展与 @dsa/core 打包为单文件 dist/extension.js
-   npm run bundle:ext
+```bash
+# 初始化本地 workspace/ 并查看题目列表
+npm run sync
+npm run judge -- list
 
-   # 打包生成可分发的 .vsix 安装包
-   npm run package:vsix -w @dsa/vscode-ext
-   ```
+# 评测单题 / 查看薄弱考点
+npm run judge -- run --problem 02_linear_list/P01_reverse_linked_list --mode all
+npm run judge -- report --weak-points
+```
+
+- **零插件**：在 VS Code 打开 `workspace/.../solution.cpp`，按 `Ctrl + Shift + B` 一键评测；在左侧运行调试面板选 `DSA: 断点调试当前题目` 按 `F5` 自动编译 `-g` 并重定向样例输入进调试。
+- **插件模式**：在运行调试面板选 `DSA: 运行/调试 VS Code 插件` 按 `F5` 体验侧边栏、CodeLens 与 Webview；或运行 `npm run bundle:ext && npm run package:vsix -w @dsa/vscode-ext` 打包 `.vsix`。
 
 ---
 
-## 🛠️ 六、维护者指南：增删题目与校验
-
-### 常用维护命令（`ds-admin`）
+## 🔧 七、维护者指南
 
 ```bash
 # 1. 一键生成新题目标准骨架（支持 --mode stdio 或 --mode function）
 npm run admin -- new --chapter 02_linear_list --name P05_cycle_entry --code P0205 \
   --title "环形链表入口检测" --difficulty medium --mode function --kp K02-02
 
-# 2. 写好 editorial/gen.py 与 editorial/std.cpp 后自动批量生成 .in/.out 数据点
+# 2. 自动生成 .in/.out 测试点 & 全量质量门禁校验
 npm run admin -- gen-tests --problem 02_linear_list/P05_cycle_entry
-
-# 3. 质量门禁：全量校验所有题目的 Schema、测试点与标程 100% AC
 npm run verify
 
-# 4. 查看考纲知识点覆盖率，定位尚未配题的考点
+# 3. 查看考纲知识点覆盖率 & 生成最新 manifest.json
 npm run admin -- coverage
-
-# 5. 重新生成 bank/manifest.json 版本指纹清单并同步到 workspace/
-npm run admin -- build-manifest --version 2.0.1 --changelog "新增环形链表入口检测题"
-npm run sync
-
-# 6. 导出学生发行版题库（自动剔除全部 editorial/ 标程与题解，防剧透）
-npm run admin -- export-student --out ./dist-student-bank
+npm run admin -- build-manifest --version 2.0.1 --changelog "新增题目"
 ```
-
-> **直接增删文件夹即生效**：在 `bank/chapters/<章节>/problems/` 下新增或删除符合规范的题目文件夹，执行 `npm run sync` 即可自动完成更新与安全归档。
-
-### 运行自动化回归测试
-
-```bash
-npm run test:regression
-```
-覆盖 `AC`、`WA (Diff)`、`CE`、`TLE`、`MLE (Windows PeakWorkingSetSize)`、`OLE`、`RE (中文诊断)`、`float_eps`、模板 `.new` 冲突保护以及 `ExamService` 全生命周期 10 项核心测试。
-
----
-
-## 🗺️ 七、后续规划
-
-- [x] 10 大章节考纲、无万能头模板笔记与 29 道高频核心机试题
-- [x] 跨平台离线沙箱评测引擎（含 `stdio` / `function` / `spj` 与 Windows 真 MLE 监测）
-- [x] `bank/` vs `workspace/` 读写分离安全同步与管理员出题工具链
-- [x] VS Code 插件完整实现与 `esbuild` 单文件打包配置
-- [x] `exam` 限时模拟考试引擎接口与会话存储预留
-- [ ] **独立窗口限时模拟考试模式**：支持在隔离窗口中限时完成整场模拟卷（如 120 分钟 8 题），统一计分与赛后复盘
-- [ ] **GitHub Actions 自动发布流**：Push 后自动跑 `verify` 与回归测试，并自动发布不含 `editorial/` 的学生端题库包
-- [ ] **题面 Webview 本地 KaTeX 数学公式渲染**
 
 ---
 

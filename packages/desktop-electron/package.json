@@ -1,0 +1,26 @@
+{
+    "name":  "@dsa/desktop-electron",
+    "version":  "2.0.0",
+    "description":  "Electron Desktop Shell \u0026 Packaging for DSA_Code_Helper (Separate User \u0026 Private Admin Executables)",
+    "main":  "dist/main-user.js",
+    "private":  true,
+    "scripts":  {
+                    "build":  "tsc",
+                    "dev:user":  "electron dist/main-user.js",
+                    "dev:admin":  "electron dist/main-admin.js",
+                    "pack:user":  "npm run bundle \u0026\u0026 electron-builder --config builder-user.json --win",
+                    "pack:admin":  "npm run bundle \u0026\u0026 electron-builder --config builder-admin.json --win",
+                    "bundle":  "npx esbuild src/main-user.ts src/main-admin.ts src/preload.ts --bundle --outdir=bundle --platform=node --format=cjs --external:electron --target=node20"
+                },
+    "dependencies":  {
+                         "@dsa/core":  "*",
+                         "@dsa/server":  "*",
+                         "ws":  "^8.18.0"
+                     },
+    "devDependencies":  {
+                            "@types/ws":  "^8.5.13",
+                            "electron":  "^33.2.0",
+                            "electron-builder":  "^25.1.8"
+                        },
+    "author":  "DSA Code Helper"
+}

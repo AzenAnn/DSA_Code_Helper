@@ -9,6 +9,14 @@ workspace/
 .ds-judge/progress.json
 .ds-judge/sync_state.json
 .ds-judge/exams/
+.ds-judge/history.json
+.ds-judge/campus_hub*
+.ds-judge/exam_judge_tmp/
+
+# Desktop release outputs (NOTE: release-admin/ is PRIVATE - NEVER upload to public GitHub Release!)
+release-user/
+release-admin/
+packages/desktop-electron/staged-bank*/
 
 # Compiled binaries & temp files (keep bank/**/tests/**/*.out!)
 *.exe
@@ -19,3 +27,4 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+packages/desktop-electron/bundle/

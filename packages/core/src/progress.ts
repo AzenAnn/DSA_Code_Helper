@@ -1,5 +1,7 @@
+import * as crypto from 'crypto';
 import * as fs from 'fs';
 import * as path from 'path';
+import { SubmissionHistoryEntry } from './campus-types';
 import {
   IProblemRepository,
   IProgressStore,
@@ -10,14 +12,19 @@ import {
   UserProgress,
 } from './types';
 
+const MAX_HISTORY_ENTRIES = 100;
+const MAX_HISTORY_SOURCE_CHARS = 65536;
+
 export class ProgressStore implements IProgressStore {
   private readonly progressPath: string;
+  private readonly historyPath: string;
 
   constructor(
     private readonly rootDir: string,
     private readonly repo: IProblemRepository
   ) {
     this.progressPath = path.join(rootDir, '.ds-judge', 'progress.json');
+    this.historyPath = path.join(rootDir, '.ds-judge', 'history.json');
   }
 
   async getProgress(): Promise<UserProgress> {
@@ -39,7 +46,7 @@ export class ProgressStore implements IProgressStore {
     };
   }
 
-  async recordSubmission(summary: JudgeSummary): Promise<void> {
+  async recordSubmission(summary: JudgeSummary, sourceCode?: string): Promise<void> {
     const progress = await this.getProgress();
     const prev = progress.problems[summary.problemId];
     const isAccepted = summary.verdict === 'AC';
@@ -68,6 +75,16 @@ export class ProgressStore implements IProgressStore {
     progress.problems[summary.problemId] = entry;
     progress.updatedAt = new Date().toISOString();
     await this.saveAtomic(progress);
+
+    await this.appendHistory(summary, sourceCode);
+  }
+
+  async getHistory(limit = 50): Promise<SubmissionHistoryEntry[]> {
+    const entries = await this.readHistoryAll();
+    if (limit <= 0) {
+      return [];
+    }
+    return entries.slice(0, limit);
   }
 
   async markNeedsRejudge(problemIds: string[]): Promise<void> {
@@ -180,16 +197,66 @@ export class ProgressStore implements IProgressStore {
     return results;
   }
 
+  private async readHistoryAll(): Promise<SubmissionHistoryEntry[]> {
+    try {
+      const content = await fs.promises.readFile(this.historyPath, 'utf8');
+      const parsed = JSON.parse(content) as unknown;
+      if (Array.isArray(parsed)) {
+        return parsed.filter(
+          (item): item is SubmissionHistoryEntry =>
+            Boolean(item && typeof item === 'object' && typeof (item as SubmissionHistoryEntry).id === 'string')
+        );
+      }
+    } catch {
+      // Missing or invalid file -> return empty history
+    }
+    return [];
+  }
+
+  private async appendHistory(summary: JudgeSummary, sourceCode?: string): Promise<void> {
+    const existing = await this.readHistoryAll();
+    const safeSource =
+      typeof sourceCode === 'string'
+        ? sourceCode.length <= MAX_HISTORY_SOURCE_CHARS
+          ? sourceCode
+          : sourceCode.slice(0, MAX_HISTORY_SOURCE_CHARS)
+        : '';
+
+    const historyEntry: SubmissionHistoryEntry = {
+      id: `hist_${Date.now()}_${crypto.randomBytes(4).toString('hex')}`,
+      problemId: summary.problemId,
+      code: summary.code,
+      title: summary.title,
+      language: summary.language,
+      verdict: summary.verdict,
+      score: summary.score,
+      maxScore: summary.maxScore,
+      passed: summary.passed,
+      total: summary.total,
+      maxTimeMs: summary.maxTimeMs,
+      maxMemoryKb: summary.maxMemoryKb,
+      sourceCode: safeSource,
+      timestamp: summary.timestamp || new Date().toISOString(),
+    };
+
+    const next = [historyEntry, ...existing].slice(0, MAX_HISTORY_ENTRIES);
+    await this.saveJsonAtomic(this.historyPath, next);
+  }
+
   private async saveAtomic(progress: UserProgress): Promise<void> {
-    const dir = path.dirname(this.progressPath);
+    await this.saveJsonAtomic(this.progressPath, progress);
+  }
+
+  private async saveJsonAtomic(filePath: string, data: unknown): Promise<void> {
+    const dir = path.dirname(filePath);
     await fs.promises.mkdir(dir, { recursive: true });
-    const serialized = JSON.stringify(progress, null, 2) + '\n';
-    const tmpPath = `${this.progressPath}.tmp.${process.pid}.${Date.now()}`;
+    const serialized = JSON.stringify(data, null, 2) + '\n';
+    const tmpPath = `${filePath}.tmp.${process.pid}.${Date.now()}.${crypto.randomBytes(3).toString('hex')}`;
     await fs.promises.writeFile(tmpPath, serialized, 'utf8');
     try {
-      await fs.promises.rename(tmpPath, this.progressPath);
+      await fs.promises.rename(tmpPath, filePath);
     } catch {
-      await fs.promises.writeFile(this.progressPath, serialized, 'utf8');
+      await fs.promises.writeFile(filePath, serialized, 'utf8');
       await fs.promises.rm(tmpPath, { force: true }).catch(() => undefined);
     }
   }

@@ -1,3 +1,5 @@
+import { CustomRunOptions, CustomRunResult, SubmissionHistoryEntry } from './campus-types';
+
 export type LanguageId = 'cpp' | 'c' | 'py';
 
 export type Difficulty = 'easy' | 'medium' | 'hard';
@@ -320,6 +322,7 @@ export interface IJudgeService {
     options: JudgeOptions,
     onEvent?: (event: JudgeEvent) => void
   ): Promise<JudgeSummary>;
+  customRun(options: CustomRunOptions): Promise<CustomRunResult>;
 }
 
 export interface ISyncService {
@@ -330,7 +333,8 @@ export interface ISyncService {
 
 export interface IProgressStore {
   getProgress(): Promise<UserProgress>;
-  recordSubmission(summary: JudgeSummary): Promise<void>;
+  recordSubmission(summary: JudgeSummary, sourceCode?: string): Promise<void>;
+  getHistory(limit?: number): Promise<SubmissionHistoryEntry[]>;
   markNeedsRejudge(problemIds: string[]): Promise<void>;
   getWeakKnowledgePoints(): Promise<KnowledgeMastery[]>;
 }

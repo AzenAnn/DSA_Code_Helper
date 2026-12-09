@@ -1,0 +1,20 @@
+{
+  "name": "@dsa/server",
+  "version": "1.0.0",
+  "description": "Campus LAN Hub HTTP/WebSocket server, IOI exam judge queue, UDP discovery, and bank publisher for DSA_Code_Helper",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "dsa-campus-server": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@dsa/core": "*",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.5.13"
+  }
+}

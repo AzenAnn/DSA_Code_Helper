@@ -1,7 +1,7 @@
 {
-  "bank_version": "2.0.0",
-  "generated_at": "2026-12-09T07:50:02.416Z",
-  "changelog": "完整对齐《数据结构机试手册》10大章节29道核心题，新增Windows MLE内存监测、断点调试、esbuild打包及Exam限时考模式预留",
+  "bank_version": "2.0.0-e2e",
+  "generated_at": "2026-12-09T08:37:52.783Z",
+  "changelog": "E2E 测试发布",
   "chapters": [
     "00_basics",
     "01_stl_simulation",

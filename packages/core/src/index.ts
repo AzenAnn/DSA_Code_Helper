@@ -10,6 +10,7 @@ import { AdminService } from './admin';
 import { ExamService } from './exam';
 
 export * from './types';
+export * from './campus-types';
 export * from './config';
 export * from './scanner';
 export * from './comparator';

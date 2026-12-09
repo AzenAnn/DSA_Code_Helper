@@ -1,6 +1,7 @@
 import * as crypto from 'crypto';
 import * as fs from 'fs';
 import * as path from 'path';
+import { CustomRunOptions, CustomRunResult } from './campus-types';
 import {
   CaseJudgeResult,
   DebugPrepareResult,
@@ -449,6 +450,67 @@ export async function prepareDebugTarget(opts: {
   };
 }
 
+async function readSourceForHistory(filePath: string): Promise<string | undefined> {
+  try {
+    const stat = await fs.promises.stat(filePath);
+    if (stat.isFile() && stat.size <= 64 * 1024) {
+      return await fs.promises.readFile(filePath, 'utf8');
+    }
+  } catch {
+    // ignore
+  }
+  return undefined;
+}
+
+function createStandaloneProblemDetail(language: LanguageId): ProblemDetail {
+  const targetFilename = defaultFilenameForLanguage(language);
+  return {
+    id: '_custom/standalone',
+    chapterId: '_custom',
+    folderName: 'standalone',
+    code: 'CUSTOM',
+    title: 'Custom Run',
+    difficulty: 'easy',
+    examFrequency: 'low',
+    judgeMode: 'stdio',
+    languages: [language],
+    knowledgePoints: [],
+    bankDir: '',
+    workspaceDir: '',
+    readmePath: '',
+    meta: {
+      schema_version: 1,
+      id: '_custom/standalone',
+      code: 'CUSTOM',
+      title: 'Custom Run',
+      difficulty: 'easy',
+      exam_frequency: 'low',
+      knowledge_points: [],
+      judge_mode: 'stdio',
+      languages: [language],
+      limits: {
+        time_ms: 2000,
+        memory_mb: 256,
+        max_output_kb: 1024,
+      },
+      compare: {
+        type: 'exact',
+      },
+      entry_files: {
+        [language]: {
+          template: '',
+          driver: null,
+          target_filename: targetFilename,
+        },
+      },
+    },
+    readmeContent: '',
+    samples: [],
+    cases: [],
+    hasEditorial: false,
+  };
+}
+
 export class JudgeEngine implements IJudgeService {
   constructor(
     private readonly rootDir: string,
@@ -555,73 +617,323 @@ export class JudgeEngine implements IJudgeService {
       language,
     });
 
+    const uniqueBuildSubDir = `${makeSafeBuildFolder(problem.id, language)}_${Date.now()}_${crypto.randomBytes(3).toString('hex')}`;
     const prepared = await prepareAndCompile({
       rootDir: this.rootDir,
       problem,
       sourceFilePath,
       language,
       config,
+      buildSubDir: uniqueBuildSubDir,
       signal: options.signal,
     });
 
-    emit({
-      type: 'compiled',
-      success: prepared.compileSuccess,
-      timeMs: prepared.compileTimeMs,
-      output: prepared.compileOutput || undefined,
-    });
-
-    if (!prepared.compileSuccess) {
-      const verdict: Verdict = prepared.systemError ? 'SE' : 'CE';
-      if (prepared.systemError) {
-        emit({ type: 'error', code: 'COMPILE_SYSTEM_ERROR', message: prepared.systemError });
-      }
-      const summary = makeErrorSummary(
-        verdict,
-        prepared.systemError || prepared.compileOutput,
-        prepared.compileTimeMs
-      );
-      if (options.recordProgress !== false && options.mode === 'all') {
-        await this.progressStore.recordSubmission(summary);
-      }
-      emit({ type: 'finished', summary });
-      return summary;
-    }
-
-    const timeLimitMs = problem.meta.limits?.time_ms || 1000;
-    const memoryLimitMb = problem.meta.limits?.memory_mb || 256;
-    const maxOutputKb = problem.meta.limits?.max_output_kb || 1024;
-    const pythonCmd = config.compilers.py.runCommand || config.compilers.py.command;
-
-    const caseResults: CaseJudgeResult[] = [];
-    let totalTimeMs = 0;
-    let maxTimeMs = 0;
-    let maxMemoryKb = 0;
-
-    for (let i = 0; i < selectedCases.length; i++) {
-      const tc = selectedCases[i];
-      if (options.signal?.aborted) {
-        emit({ type: 'error', code: 'ABORTED', message: '评测已被用户取消' });
-        break;
-      }
-
+    try {
       emit({
-        type: 'case_start',
-        caseId: tc.id,
-        index: i,
-        total: selectedCases.length,
+        type: 'compiled',
+        success: prepared.compileSuccess,
+        timeMs: prepared.compileTimeMs,
+        output: prepared.compileOutput || undefined,
       });
 
-      const actualPath = path.join(prepared.buildDir, `actual_${i}_${tc.id.replace(/[^a-zA-Z0-9_-]/g, '_')}.out`);
+      if (!prepared.compileSuccess) {
+        const verdict: Verdict = prepared.systemError ? 'SE' : 'CE';
+        if (prepared.systemError) {
+          emit({ type: 'error', code: 'COMPILE_SYSTEM_ERROR', message: prepared.systemError });
+        }
+        const summary = makeErrorSummary(
+          verdict,
+          prepared.systemError || prepared.compileOutput,
+          prepared.compileTimeMs
+        );
+        if (options.recordProgress !== false && options.mode === 'all') {
+          const sourceText = await readSourceForHistory(sourceFilePath);
+          await this.progressStore.recordSubmission(summary, sourceText);
+        }
+        emit({ type: 'finished', summary });
+        return summary;
+      }
 
-      const buildCacheDir = path.join(this.rootDir, '.ds-judge', 'build_cache');
+      const timeLimitMs = problem.meta.limits?.time_ms || 1000;
+      const memoryLimitMb = problem.meta.limits?.memory_mb || 256;
+      const maxOutputKb = problem.meta.limits?.max_output_kb || 1024;
+      const pythonCmd = config.compilers.py.runCommand || config.compilers.py.command;
+
+      const caseResults: CaseJudgeResult[] = [];
+      let totalTimeMs = 0;
+      let maxTimeMs = 0;
+      let maxMemoryKb = 0;
+
+      for (let i = 0; i < selectedCases.length; i++) {
+        const tc = selectedCases[i];
+        if (options.signal?.aborted) {
+          emit({ type: 'error', code: 'ABORTED', message: '评测已被用户取消' });
+          break;
+        }
+
+        emit({
+          type: 'case_start',
+          caseId: tc.id,
+          index: i,
+          total: selectedCases.length,
+        });
+
+        const actualPath = path.join(prepared.buildDir, `actual_${i}_${tc.id.replace(/[^a-zA-Z0-9_-]/g, '_')}.out`);
+
+        const buildCacheDir = path.join(this.rootDir, '.ds-judge', 'build_cache');
+        const runRes = await runProcess({
+          command: prepared.runCommand,
+          args: prepared.runArgs,
+          cwd: prepared.runCwd,
+          env: prepared.runEnv,
+          stdinPath: tc.inPath,
+          stdoutPath: actualPath,
+          timeLimitMs,
+          memoryLimitMb,
+          maxOutputKb,
+          signal: options.signal,
+          buildCacheDir,
+          compilerCommand: config.compilers.cpp.command,
+        });
+
+        totalTimeMs += runRes.timeMs;
+        if (runRes.timeMs > maxTimeMs) maxTimeMs = runRes.timeMs;
+        if (runRes.memoryKb > maxMemoryKb) maxMemoryKb = runRes.memoryKb;
+
+        let status: Verdict = 'AC';
+        let score = 0;
+        let diagnostic: string | undefined;
+        let diff: CaseJudgeResult['diff'];
+
+        if (runRes.aborted) {
+          status = 'SE';
+          diagnostic = '评测已被取消';
+        } else if (runRes.spawnError) {
+          status = 'SE';
+          diagnostic = runRes.spawnError;
+        } else if (runRes.timedOut) {
+          status = 'TLE';
+          diagnostic = `运行超时（超过 ${timeLimitMs}ms），请检查算法时间复杂度或是否存在死循环`;
+        } else if (runRes.memoryLimitExceeded) {
+          status = 'MLE';
+          const peakMb = (runRes.memoryKb / 1024).toFixed(1);
+          diagnostic = `内存超限（超过 ${memoryLimitMb}MB，峰值 ${peakMb}MB），请检查数组大小或是否存在内存泄漏`;
+        } else if (runRes.outputLimitExceeded) {
+          status = 'OLE';
+          diagnostic = `输出超限（超过 ${maxOutputKb}KB），疑似死循环持续输出`;
+        } else if (runRes.exitCode !== 0 || runRes.signal !== null) {
+          status = 'RE';
+          diagnostic = diagnoseRuntimeError(runRes.exitCode, runRes.signal, runRes.stderr);
+        } else {
+          const cmp = await compareOutputs({
+            compare: problem.meta.compare,
+            inputPath: tc.inPath,
+            expectedPath: tc.outPath,
+            actualPath,
+            problemDir: problem.bankDir,
+            pythonCommand: pythonCmd,
+          });
+          if (cmp.error) {
+            status = 'SE';
+            diagnostic = cmp.error;
+          } else if (cmp.passed) {
+            status = 'AC';
+            score = tc.score;
+          } else {
+            status = 'WA';
+            diff = cmp.diff;
+            diagnostic = cmp.diff?.message || '答案错误';
+          }
+        }
+
+        const caseResult: CaseJudgeResult = {
+          caseId: tc.id,
+          isSample: tc.isSample,
+          status,
+          score,
+          maxScore: tc.score,
+          timeMs: runRes.timeMs,
+          memoryKb: runRes.memoryKb,
+          label: tc.label,
+          visibility: tc.visibility,
+        };
+
+        if (tc.visibility !== 'status_only') {
+          if (diagnostic) {
+            caseResult.diagnostic = diagnostic;
+          }
+          if (diff) {
+            caseResult.diff = diff;
+          }
+          if (runRes.stderr && runRes.stderr.trim().length > 0 && status !== 'AC') {
+            caseResult.stderr = truncateText(runRes.stderr.trim(), 500, 12);
+          }
+          if (tc.visibility === 'full' && status !== 'AC') {
+            caseResult.inputPreview = await readPreview(tc.inPath);
+          }
+        }
+
+        caseResults.push(caseResult);
+        emit({ type: 'case_result', result: caseResult });
+
+        // Remove temporary output file to save disk space
+        await fs.promises.rm(actualPath, { force: true }).catch(() => undefined);
+      }
+
+      const passed = caseResults.filter((c) => c.status === 'AC').length;
+      const total = selectedCases.length;
+      const score = caseResults.reduce((sum, c) => sum + c.score, 0);
+      const maxScore = selectedCases.reduce((sum, c) => sum + c.score, 0);
+
+      let overallVerdict: Verdict = 'AC';
+      if (caseResults.length < total) {
+        overallVerdict = 'SE';
+      } else {
+        const firstFail = caseResults.find((c) => c.status !== 'AC');
+        if (firstFail) {
+          overallVerdict = firstFail.status;
+        }
+      }
+
+      const summary: JudgeSummary = {
+        problemId: problem.id,
+        code: problem.code,
+        title: problem.title,
+        language,
+        sourceFilePath,
+        mode: options.mode,
+        verdict: overallVerdict,
+        passed,
+        total,
+        score,
+        maxScore,
+        totalTimeMs,
+        maxTimeMs,
+        maxMemoryKb,
+        compileTimeMs: prepared.compileTimeMs,
+        compileOutput: prepared.compileOutput || undefined,
+        cases: caseResults,
+        timestamp: new Date().toISOString(),
+      };
+
+      if (options.recordProgress !== false && options.mode === 'all' && !options.signal?.aborted) {
+        const sourceText = await readSourceForHistory(sourceFilePath);
+        await this.progressStore.recordSubmission(summary, sourceText);
+      }
+
+      emit({ type: 'finished', summary });
+      return summary;
+    } finally {
+      await fs.promises.rm(prepared.buildDir, { recursive: true, force: true }).catch(() => undefined);
+    }
+  }
+
+  async customRun(options: CustomRunOptions): Promise<CustomRunResult> {
+    const config = await loadConfig(this.rootDir);
+    const language = options.language;
+    const timeLimitMs = options.timeLimitMs ?? 2000;
+    const memoryLimitMb = options.memoryLimitMb ?? 256;
+    const maxOutputKb = options.maxOutputKb ?? 1024;
+
+    if (typeof options.sourceCode !== 'string' && !options.sourceFilePath) {
+      return {
+        status: 'SE',
+        stdout: '',
+        stderr: '',
+        exitCode: null,
+        timeMs: 0,
+        memoryKb: 0,
+        compileTimeMs: 0,
+        diagnostic: '未提供源代码或源文件路径',
+      };
+    }
+
+    let problem: ProblemDetail;
+    if (options.problemId) {
+      try {
+        problem = await this.repo.getProblemDetail(options.problemId);
+      } catch (err) {
+        return {
+          status: 'SE',
+          stdout: '',
+          stderr: '',
+          exitCode: null,
+          timeMs: 0,
+          memoryKb: 0,
+          compileTimeMs: 0,
+          diagnostic: err instanceof Error ? err.message : String(err),
+        };
+      }
+    } else {
+      problem = createStandaloneProblemDetail(language);
+    }
+
+    const hashSeed = `${options.problemId ?? 'standalone'}:${language}:${Date.now()}:${crypto.randomBytes(4).toString('hex')}`;
+    const hash = crypto.createHash('sha1').update(hashSeed).digest('hex').slice(0, 12);
+    const customSubFolder = `custom_${hash}`;
+    const buildCacheDir = path.join(this.rootDir, '.ds-judge', 'build_cache');
+    const customDir = path.join(buildCacheDir, customSubFolder);
+
+    await fs.promises.mkdir(customDir, { recursive: true });
+
+    try {
+      let resolvedSourcePath: string;
+      if (typeof options.sourceCode === 'string') {
+        const entryCfg = problem.meta.entry_files[language];
+        const filename = entryCfg?.target_filename || defaultFilenameForLanguage(language);
+        resolvedSourcePath = path.join(customDir, filename);
+        await fs.promises.writeFile(resolvedSourcePath, options.sourceCode, 'utf8');
+      } else {
+        resolvedSourcePath = path.resolve(options.sourceFilePath!);
+        try {
+          await fs.promises.access(resolvedSourcePath);
+        } catch {
+          return {
+            status: 'SE',
+            stdout: '',
+            stderr: '',
+            exitCode: null,
+            timeMs: 0,
+            memoryKb: 0,
+            compileTimeMs: 0,
+            diagnostic: `源文件不存在: ${resolvedSourcePath}`,
+          };
+        }
+      }
+
+      const prepared = await prepareAndCompile({
+        rootDir: this.rootDir,
+        problem,
+        sourceFilePath: resolvedSourcePath,
+        language,
+        config,
+        buildSubDir: path.join(customSubFolder, 'build'),
+        signal: options.signal,
+      });
+
+      if (!prepared.compileSuccess) {
+        return {
+          status: prepared.systemError ? 'SE' : 'CE',
+          stdout: '',
+          stderr: '',
+          exitCode: null,
+          timeMs: 0,
+          memoryKb: 0,
+          compileTimeMs: prepared.compileTimeMs,
+          compileOutput: prepared.compileOutput || undefined,
+          diagnostic: prepared.systemError || '编译失败',
+        };
+      }
+
+      const stdinPath = path.join(customDir, 'custom_stdin.txt');
+      await fs.promises.writeFile(stdinPath, options.stdin ?? '', 'utf8');
+
       const runRes = await runProcess({
         command: prepared.runCommand,
         args: prepared.runArgs,
         cwd: prepared.runCwd,
         env: prepared.runEnv,
-        stdinPath: tc.inPath,
-        stdoutPath: actualPath,
+        stdinPath,
         timeLimitMs,
         memoryLimitMb,
         maxOutputKb,
@@ -630,131 +942,43 @@ export class JudgeEngine implements IJudgeService {
         compilerCommand: config.compilers.cpp.command,
       });
 
-      totalTimeMs += runRes.timeMs;
-      if (runRes.timeMs > maxTimeMs) maxTimeMs = runRes.timeMs;
-      if (runRes.memoryKb > maxMemoryKb) maxMemoryKb = runRes.memoryKb;
-
-      let status: Verdict = 'AC';
-      let score = 0;
+      let status: CustomRunResult['status'] = 'OK';
       let diagnostic: string | undefined;
-      let diff: CaseJudgeResult['diff'];
 
       if (runRes.aborted) {
         status = 'SE';
-        diagnostic = '评测已被取消';
+        diagnostic = '运行已取消';
       } else if (runRes.spawnError) {
         status = 'SE';
         diagnostic = runRes.spawnError;
       } else if (runRes.timedOut) {
         status = 'TLE';
-        diagnostic = `运行超时（超过 ${timeLimitMs}ms），请检查算法时间复杂度或是否存在死循环`;
+        diagnostic = `运行超时（超过 ${timeLimitMs}ms）`;
       } else if (runRes.memoryLimitExceeded) {
         status = 'MLE';
         const peakMb = (runRes.memoryKb / 1024).toFixed(1);
-        diagnostic = `内存超限（超过 ${memoryLimitMb}MB，峰值 ${peakMb}MB），请检查数组大小或是否存在内存泄漏`;
+        diagnostic = `内存超限（超过 ${memoryLimitMb}MB，峰值 ${peakMb}MB）`;
       } else if (runRes.outputLimitExceeded) {
         status = 'OLE';
-        diagnostic = `输出超限（超过 ${maxOutputKb}KB），疑似死循环持续输出`;
+        diagnostic = `输出超限（超过 ${maxOutputKb}KB）`;
       } else if (runRes.exitCode !== 0 || runRes.signal !== null) {
         status = 'RE';
         diagnostic = diagnoseRuntimeError(runRes.exitCode, runRes.signal, runRes.stderr);
-      } else {
-        const cmp = await compareOutputs({
-          compare: problem.meta.compare,
-          inputPath: tc.inPath,
-          expectedPath: tc.outPath,
-          actualPath,
-          problemDir: problem.bankDir,
-          pythonCommand: pythonCmd,
-        });
-        if (cmp.error) {
-          status = 'SE';
-          diagnostic = cmp.error;
-        } else if (cmp.passed) {
-          status = 'AC';
-          score = tc.score;
-        } else {
-          status = 'WA';
-          diff = cmp.diff;
-          diagnostic = cmp.diff?.message || '答案错误';
-        }
       }
 
-      const caseResult: CaseJudgeResult = {
-        caseId: tc.id,
-        isSample: tc.isSample,
+      return {
         status,
-        score,
-        maxScore: tc.score,
+        stdout: runRes.stdout,
+        stderr: runRes.stderr,
+        exitCode: runRes.exitCode,
         timeMs: runRes.timeMs,
         memoryKb: runRes.memoryKb,
-        label: tc.label,
-        visibility: tc.visibility,
+        compileTimeMs: prepared.compileTimeMs,
+        compileOutput: prepared.compileOutput || undefined,
+        diagnostic,
       };
-
-      if (tc.visibility !== 'status_only') {
-        if (diagnostic) {
-          caseResult.diagnostic = diagnostic;
-        }
-        if (diff) {
-          caseResult.diff = diff;
-        }
-        if (runRes.stderr && runRes.stderr.trim().length > 0 && status !== 'AC') {
-          caseResult.stderr = truncateText(runRes.stderr.trim(), 500, 12);
-        }
-        if (tc.visibility === 'full' && status !== 'AC') {
-          caseResult.inputPreview = await readPreview(tc.inPath);
-        }
-      }
-
-      caseResults.push(caseResult);
-      emit({ type: 'case_result', result: caseResult });
-
-      // Remove temporary output file to save disk space
-      await fs.promises.rm(actualPath, { force: true }).catch(() => undefined);
+    } finally {
+      await fs.promises.rm(customDir, { recursive: true, force: true }).catch(() => undefined);
     }
-
-    const passed = caseResults.filter((c) => c.status === 'AC').length;
-    const total = selectedCases.length;
-    const score = caseResults.reduce((sum, c) => sum + c.score, 0);
-    const maxScore = selectedCases.reduce((sum, c) => sum + c.score, 0);
-
-    let overallVerdict: Verdict = 'AC';
-    if (caseResults.length < total) {
-      overallVerdict = 'SE';
-    } else {
-      const firstFail = caseResults.find((c) => c.status !== 'AC');
-      if (firstFail) {
-        overallVerdict = firstFail.status;
-      }
-    }
-
-    const summary: JudgeSummary = {
-      problemId: problem.id,
-      code: problem.code,
-      title: problem.title,
-      language,
-      sourceFilePath,
-      mode: options.mode,
-      verdict: overallVerdict,
-      passed,
-      total,
-      score,
-      maxScore,
-      totalTimeMs,
-      maxTimeMs,
-      maxMemoryKb,
-      compileTimeMs: prepared.compileTimeMs,
-      compileOutput: prepared.compileOutput || undefined,
-      cases: caseResults,
-      timestamp: new Date().toISOString(),
-    };
-
-    if (options.recordProgress !== false && options.mode === 'all' && !options.signal?.aborted) {
-      await this.progressStore.recordSubmission(summary);
-    }
-
-    emit({ type: 'finished', summary });
-    return summary;
   }
 }
