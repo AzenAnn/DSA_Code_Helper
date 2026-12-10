@@ -22,6 +22,12 @@ import type {
   ProjectConfig,
 } from '@dsa/core';
 import type { AppInfo, CampusConnectionState } from '../../types/dsaApi';
+import {
+  EDITOR_PALETTES,
+  type EditorPaletteId,
+  getSavedEditorPalette,
+  setSavedEditorPalette,
+} from '../../components/monacoSyntax';
 
 interface SettingsPageProps {
   theme: 'dark' | 'light';
@@ -47,6 +53,14 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({
   const [envStatus, setEnvStatus] = useState<CompilerEnvStatus | null>(null);
   const [detecting, setDetecting] = useState(false);
   const [savingConfig, setSavingConfig] = useState(false);
+  const [editorPalette, setEditorPalette] = useState<EditorPaletteId>(() => getSavedEditorPalette());
+
+  const handlePaletteSelect = (nextPalette: EditorPaletteId) => {
+    setEditorPalette(nextPalette);
+    setSavedEditorPalette(nextPalette);
+    const meta = EDITOR_PALETTES.find((p) => p.id === nextPalette);
+    onNotify('success', '语法高亮配色已更新', `当前已切换为 ${meta?.name ?? nextPalette}`);
+  };
 
   // Campus LAN form
   const [discovered, setDiscovered] = useState<DiscoveredCampusServer[]>([]);
@@ -532,6 +546,49 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({
                 onChange={(e) => onFontSizeChange(Number(e.target.value))}
                 className="w-full accent-blue-500"
               />
+            </div>
+          </div>
+
+          {/* Syntax Highlighting Palette (Dark Mode) */}
+          <div className="rounded-xl border border-default bg-elevated/50 p-4 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div className="text-xs font-medium text-secondary">代码编辑器语法高亮配色（12 类语义分层 + 彩虹括号）</div>
+                <div className="text-[11px] text-muted mt-0.5">
+                  区分控制流、类型声明、STL 容器、函数调用、预处理指令、I/O 流、宏常量、成员属性与转义符；深色模式生效，浅色模式自动启用 Light+ 12 色方案
+                </div>
+              </div>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+              {EDITOR_PALETTES.map((p) => {
+                const active = editorPalette === p.id;
+                return (
+                  <button
+                    key={p.id}
+                    type="button"
+                    onClick={() => handlePaletteSelect(p.id)}
+                    className={`text-left rounded-xl border p-3 transition ${
+                      active
+                        ? 'bg-blue-600/15 border-blue-500 ring-1 ring-blue-500/40'
+                        : 'bg-surface border-default hover:border-slate-500'
+                    }`}
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-xs font-semibold text-primary">{p.name}</span>
+                      <div className="flex items-center gap-1">
+                        {p.swatches.map((hex) => (
+                          <span
+                            key={hex}
+                            className="w-2.5 h-2.5 rounded-full"
+                            style={{ backgroundColor: hex }}
+                          />
+                        ))}
+                      </div>
+                    </div>
+                    <p className="text-[11px] text-muted mt-1.5 leading-relaxed">{p.subtitle}</p>
+                  </button>
+                );
+              })}
             </div>
           </div>
 

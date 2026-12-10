@@ -1,7 +1,15 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import * as monaco from 'monaco-editor';
 import editorWorker from 'monaco-editor/esm/vs/editor/editor.worker?worker';
 import type { LanguageId } from '@dsa/core';
+import {
+  type EditorPaletteId,
+  PALETTE_CHANGE_EVENT,
+  getSavedEditorPalette,
+  mapEnhancedMonacoLanguage,
+  registerEnhancedSyntaxAndThemes,
+  resolveMonacoTheme,
+} from './monacoSyntax';
 
 let monacoInitialized = false;
 
@@ -16,58 +24,7 @@ function ensureMonacoSetup(): void {
     getWorker: () => new editorWorker(),
   };
 
-  monaco.editor.defineTheme('dsa-dark', {
-    base: 'vs-dark',
-    inherit: true,
-    rules: [
-      { token: 'comment', foreground: '64748b', fontStyle: 'italic' },
-      { token: 'keyword', foreground: '60a5fa', fontStyle: 'bold' },
-      { token: 'string', foreground: '34d399' },
-      { token: 'number', foreground: 'f59e0b' },
-      { token: 'type', foreground: 'a78bfa' },
-    ],
-    colors: {
-      'editor.background': '#0d1320',
-      'editor.foreground': '#e2e8f0',
-      'editor.lineHighlightBackground': '#162033',
-      'editor.selectionBackground': '#2563eb44',
-      'editorLineNumber.foreground': '#475569',
-      'editorLineNumber.activeForeground': '#94a3b8',
-      'editorCursor.foreground': '#60a5fa',
-      'editorIndentGuide.background1': '#1e293b',
-      'editorIndentGuide.activeBackground1': '#334155',
-      'editorGutter.background': '#0b101b',
-    },
-  });
-
-  monaco.editor.defineTheme('dsa-light', {
-    base: 'vs',
-    inherit: true,
-    rules: [
-      { token: 'comment', foreground: '64748b', fontStyle: 'italic' },
-      { token: 'keyword', foreground: '2563eb', fontStyle: 'bold' },
-      { token: 'string', foreground: '059669' },
-      { token: 'number', foreground: 'd97706' },
-    ],
-    colors: {
-      'editor.background': '#ffffff',
-      'editor.foreground': '#0f172a',
-      'editor.lineHighlightBackground': '#f1f5f9',
-      'editor.selectionBackground': '#3b82f630',
-      'editorLineNumber.foreground': '#94a3b8',
-      'editorLineNumber.activeForeground': '#334155',
-      'editorGutter.background': '#f8fafc',
-    },
-  });
-}
-
-function mapLanguage(lang: LanguageId | string): string {
-  if (lang === 'cpp') return 'cpp';
-  if (lang === 'c') return 'c';
-  if (lang === 'py' || lang === 'python') return 'python';
-  if (lang === 'json') return 'json';
-  if (lang === 'markdown') return 'markdown';
-  return 'cpp';
+  registerEnhancedSyntaxAndThemes();
 }
 
 export interface CodeEditorProps {
@@ -96,6 +53,7 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
   const containerRef = useRef<HTMLDivElement>(null);
   const editorRef = useRef<monaco.editor.IStandaloneCodeEditor | null>(null);
   const suppressChangeRef = useRef(false);
+  const [palette, setPalette] = useState<EditorPaletteId>(() => getSavedEditorPalette());
 
   const onChangeRef = useRef(onChange);
   const onQuickRunRef = useRef(onQuickRun);
@@ -106,17 +64,26 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
   onSubmitRef.current = onSubmit;
 
   useEffect(() => {
+    const onPaletteChanged = (ev: Event) => {
+      const detail = (ev as CustomEvent<EditorPaletteId>).detail;
+      setPalette(detail || getSavedEditorPalette());
+    };
+    window.addEventListener(PALETTE_CHANGE_EVENT, onPaletteChanged);
+    return () => window.removeEventListener(PALETTE_CHANGE_EVENT, onPaletteChanged);
+  }, []);
+
+  useEffect(() => {
     ensureMonacoSetup();
     if (!containerRef.current) return;
 
     const editor = monaco.editor.create(containerRef.current, {
       value,
-      language: mapLanguage(language),
-      theme: theme === 'light' ? 'dsa-light' : 'dsa-dark',
+      language: mapEnhancedMonacoLanguage(language),
+      theme: resolveMonacoTheme(theme, palette),
       fontSize,
       fontFamily: "'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace",
       fontLigatures: true,
-      lineHeight: 22,
+      lineHeight: Math.round(fontSize * 1.55),
       tabSize: 4,
       insertSpaces: true,
       readOnly,
@@ -127,7 +94,14 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
       cursorBlinking: 'smooth',
       cursorSmoothCaretAnimation: 'on',
       renderLineHighlight: 'all',
+      renderWhitespace: 'selection',
+      matchBrackets: 'always',
+      mouseWheelZoom: true,
       bracketPairColorization: { enabled: true },
+      guides: {
+        bracketPairs: 'active',
+        indentation: true,
+      },
       padding: { top: 12, bottom: 16 },
       overviewRulerBorder: false,
       hideCursorInOverviewRuler: true,
@@ -182,14 +156,14 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
     const editor = editorRef.current;
     const model = editor?.getModel();
     if (model) {
-      monaco.editor.setModelLanguage(model, mapLanguage(language));
+      monaco.editor.setModelLanguage(model, mapEnhancedMonacoLanguage(language));
     }
   }, [language]);
 
-  // Sync theme
+  // Sync theme & syntax palette
   useEffect(() => {
-    monaco.editor.setTheme(theme === 'light' ? 'dsa-light' : 'dsa-dark');
-  }, [theme]);
+    monaco.editor.setTheme(resolveMonacoTheme(theme, palette));
+  }, [theme, palette]);
 
   // Sync fontSize & readOnly
   useEffect(() => {
